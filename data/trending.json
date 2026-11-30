@@ -3311,418 +3311,6 @@
     }
   },
   {
-    "id": "ebfcd2cb02eb3c5c",
-    "title": "thedotmack/claude-mem",
-    "url": "https://github.com/thedotmack/claude-mem",
-    "source": "GitHub",
-    "source_type": "github",
-    "published_at": "2026-11-29T03:40:46Z",
-    "discovered_at": "2026-11-29T04:16:11+00:00",
-    "category": "AGENT",
-    "subcategories": [
-      "CODING",
-      "GITHUB",
-      "OPEN_SOURCE"
-    ],
-    "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
-    "author": "thedotmack",
-    "tags": [
-      "TypeScript"
-    ],
-    "raw_data": {
-      "stars": 120650,
-      "forks": 10496,
-      "language": "TypeScript",
-      "open_issues": 142,
-      "updated_at": "2026-11-29T22:15:41Z",
-      "pushed_at": "2026-11-29T21:22:57Z"
-    },
-    "cluster_id": "ebfcd2cb02eb3c5c",
-    "merged_sources": [
-      "GitHub"
-    ],
-    "merged_urls": [
-      "https://github.com/thedotmack/claude-mem"
-    ],
-    "experiment": {
-      "can_test_free": true,
-      "confidence": "medium",
-      "options": [
-        {
-          "name": "GitHub repo (code + setup)",
-          "type": "github_repo",
-          "url": "https://github.com/thedotmack/claude-mem",
-          "status": "available"
-        }
-      ],
-      "hardware": {
-        "label": "estimated",
-        "cpu": "POSSIBLE",
-        "ram8": "POSSIBLE",
-        "vram8": "POSSIBLE",
-        "vram16": "EASY",
-        "cloud_demo": "POSSIBLE",
-        "params_b": null
-      },
-      "note": ""
-    },
-    "importance_score": 60,
-    "importance_reasons": [
-      "Published in last 24h",
-      "120,650 GitHub stars",
-      "Open-source",
-      "Free demo available"
-    ],
-    "importance_level": "IMPORTANT",
-    "trend_score": 55,
-    "trend_status": "RISING",
-    "trend_basis": "history-compared",
-    "ai": {
-      "summary_en": "thedotmack/claude-mem (AGENT) via GitHub. Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, ",
-      "summary_ar": "رصد رادار الذكاء الاصطناعي: thedotmack/claude-mem عبر GitHub. يمكن تجربته: GitHub repo (code + setup)",
-      "what": "thedotmack/claude-mem — reported by GitHub.",
-      "why": "Categorized as AGENT with importance 60/100: Published in last 24h; 120,650 GitHub stars; Open-source",
-      "whats_new": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
-      "who": "AI builders, students, and content creators following open AI releases.",
-      "can_test": "GitHub repo (code + setup)",
-      "content_score": 66,
-      "content_formats": [
-        "LIVE TEST",
-        "TUTORIAL",
-        "SHORT",
-        "NEWS"
-      ],
-      "video_titles": [
-        "I tested thedotmack/claude-mem so you don't have to",
-        "thedotmack/claude-mem explained in 10 minutes",
-        "Is thedotmack/claude-mem actually good? Honest test"
-      ],
-      "video_angles": [
-        "Potentially useful content angle: live first-test + honest verdict.",
-        "Potentially useful content angle: beginner-friendly setup walkthrough."
-      ],
-      "experiment_ideas": [
-        "Try the free option (GitHub repo (code + setup)) and record what breaks.",
-        "Compare against one well-known baseline on the same prompt."
-      ],
-      "creator_opportunity_score": 77,
-      "content_angle": "Hands-on look at thedotmack/claude-mem: what it does, who it helps, and whether the free option works.",
-      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
-      "experiment_angle": "Run the free option (GitHub repo (code + setup)) on 3 fixed prompts and score the outputs.",
-      "tutorial_angle": "Beginner setup guide: from zero to first working result with thedotmack/claude-mem.",
-      "comparison_angle": "thedotmack/claude-mem vs the best-known alternative on the same task, same prompts.",
-      "ai_model": "deterministic-fallback"
-    }
-  },
-  {
-    "id": "e244e15ce704fcb6",
-    "title": "f/prompts.chat",
-    "url": "https://github.com/f/prompts.chat",
-    "source": "GitHub",
-    "source_type": "github",
-    "published_at": "2026-11-29T03:12:54Z",
-    "discovered_at": "2026-11-29T04:16:11+00:00",
-    "category": "GITHUB",
-    "subcategories": [
-      "OPEN_SOURCE"
-    ],
-    "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-    "author": "f",
-    "tags": [
-      "MDX"
-    ],
-    "raw_data": {
-      "stars": 178803,
-      "forks": 22776,
-      "language": "MDX",
-      "open_issues": 103,
-      "updated_at": "2026-11-29T04:05:21Z",
-      "pushed_at": "2026-11-29T03:12:54Z"
-    },
-    "cluster_id": "e244e15ce704fcb6",
-    "merged_sources": [
-      "GitHub"
-    ],
-    "merged_urls": [
-      "https://github.com/f/prompts.chat"
-    ],
-    "experiment": {
-      "can_test_free": true,
-      "confidence": "medium",
-      "options": [
-        {
-          "name": "GitHub repo (code + setup)",
-          "type": "github_repo",
-          "url": "https://github.com/f/prompts.chat",
-          "status": "available"
-        }
-      ],
-      "hardware": {
-        "label": "estimated",
-        "cpu": "POSSIBLE",
-        "ram8": "POSSIBLE",
-        "vram8": "POSSIBLE",
-        "vram16": "EASY",
-        "cloud_demo": "POSSIBLE",
-        "params_b": null
-      },
-      "note": ""
-    },
-    "importance_score": 60,
-    "importance_reasons": [
-      "Published in last 24h",
-      "178,803 GitHub stars",
-      "Open-source",
-      "Free demo available"
-    ],
-    "importance_level": "IMPORTANT",
-    "trend_score": 55,
-    "trend_status": "RISING",
-    "trend_basis": "history-compared",
-    "ai": {
-      "summary_en": "f/prompts.chat (GITHUB) via GitHub. f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "summary_ar": "رصد رادار الذكاء الاصطناعي: f/prompts.chat عبر GitHub. يمكن تجربته: GitHub repo (code + setup)",
-      "what": "f/prompts.chat — reported by GitHub.",
-      "why": "Categorized as GITHUB with importance 60/100: Published in last 24h; 178,803 GitHub stars; Open-source",
-      "whats_new": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "who": "AI builders, students, and content creators following open AI releases.",
-      "can_test": "GitHub repo (code + setup)",
-      "content_score": 66,
-      "content_formats": [
-        "LIVE TEST",
-        "TUTORIAL",
-        "SHORT",
-        "NEWS"
-      ],
-      "video_titles": [
-        "I tested f/prompts.chat so you don't have to",
-        "f/prompts.chat explained in 10 minutes",
-        "Is f/prompts.chat actually good? Honest test"
-      ],
-      "video_angles": [
-        "Potentially useful content angle: live first-test + honest verdict.",
-        "Potentially useful content angle: beginner-friendly setup walkthrough."
-      ],
-      "experiment_ideas": [
-        "Try the free option (GitHub repo (code + setup)) and record what breaks.",
-        "Compare against one well-known baseline on the same prompt."
-      ],
-      "creator_opportunity_score": 70,
-      "content_angle": "Hands-on look at f/prompts.chat: what it does, who it helps, and whether the free option works.",
-      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
-      "experiment_angle": "Run the free option (GitHub repo (code + setup)) on 3 fixed prompts and score the outputs.",
-      "tutorial_angle": "Beginner setup guide: from zero to first working result with f/prompts.chat.",
-      "comparison_angle": "f/prompts.chat vs the best-known alternative on the same task, same prompts.",
-      "ai_model": "deterministic-fallback"
-    }
-  },
-  {
-    "id": "f22dd7c1d692e7c4",
-    "title": "invoke-ai/InvokeAI",
-    "url": "https://github.com/invoke-ai/InvokeAI",
-    "source": "GitHub",
-    "source_type": "github",
-    "published_at": "2026-11-29T00:23:39Z",
-    "discovered_at": "2026-11-29T04:16:11+00:00",
-    "category": "GITHUB",
-    "subcategories": [
-      "OPEN_SOURCE"
-    ],
-    "description": "Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry-leading application interface, and serves as the foundation for multiple commercial products.",
-    "author": "invoke-ai",
-    "tags": [
-      "TypeScript"
-    ],
-    "raw_data": {
-      "stars": 29189,
-      "forks": 3135,
-      "language": "TypeScript",
-      "open_issues": 299,
-      "updated_at": "2026-11-29T14:08:21Z",
-      "pushed_at": "2026-11-29T14:23:37Z"
-    },
-    "cluster_id": "f22dd7c1d692e7c4",
-    "merged_sources": [
-      "GitHub"
-    ],
-    "merged_urls": [
-      "https://github.com/invoke-ai/InvokeAI"
-    ],
-    "experiment": {
-      "can_test_free": true,
-      "confidence": "medium",
-      "options": [
-        {
-          "name": "GitHub repo (code + setup)",
-          "type": "github_repo",
-          "url": "https://github.com/invoke-ai/InvokeAI",
-          "status": "available"
-        }
-      ],
-      "hardware": {
-        "label": "estimated",
-        "cpu": "POSSIBLE",
-        "ram8": "POSSIBLE",
-        "vram8": "POSSIBLE",
-        "vram16": "EASY",
-        "cloud_demo": "POSSIBLE",
-        "params_b": null
-      },
-      "note": ""
-    },
-    "importance_score": 55,
-    "importance_reasons": [
-      "Published in last 24h",
-      "29,189 GitHub stars",
-      "Open-source",
-      "Free demo available"
-    ],
-    "importance_level": "NORMAL",
-    "trend_score": 55,
-    "trend_status": "RISING",
-    "trend_basis": "history-compared",
-    "ai": {
-      "summary_en": "invoke-ai/InvokeAI (GITHUB) via GitHub. Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution",
-      "summary_ar": "رصد رادار الذكاء الاصطناعي: invoke-ai/InvokeAI عبر GitHub. يمكن تجربته: GitHub repo (code + setup)",
-      "what": "invoke-ai/InvokeAI — reported by GitHub.",
-      "why": "Categorized as GITHUB with importance 55/100: Published in last 24h; 29,189 GitHub stars; Open-source",
-      "whats_new": "Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry-leading application interface, and serves as the foundation ",
-      "who": "AI builders, students, and content creators following open AI releases.",
-      "can_test": "GitHub repo (code + setup)",
-      "content_score": 61,
-      "content_formats": [
-        "LIVE TEST",
-        "TUTORIAL",
-        "SHORT",
-        "NEWS"
-      ],
-      "video_titles": [
-        "I tested invoke-ai/InvokeAI so you don't have to",
-        "invoke-ai/InvokeAI explained in 10 minutes",
-        "Is invoke-ai/InvokeAI actually good? Honest test"
-      ],
-      "video_angles": [
-        "Potentially useful content angle: live first-test + honest verdict.",
-        "Potentially useful content angle: beginner-friendly setup walkthrough."
-      ],
-      "experiment_ideas": [
-        "Try the free option (GitHub repo (code + setup)) and record what breaks.",
-        "Compare against one well-known baseline on the same prompt."
-      ],
-      "creator_opportunity_score": 70,
-      "content_angle": "Hands-on look at invoke-ai/InvokeAI: what it does, who it helps, and whether the free option works.",
-      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
-      "experiment_angle": "Run the free option (GitHub repo (code + setup)) on 3 fixed prompts and score the outputs.",
-      "tutorial_angle": "Beginner setup guide: from zero to first working result with invoke-ai/InvokeAI.",
-      "comparison_angle": "invoke-ai/InvokeAI vs the best-known alternative on the same task, same prompts.",
-      "ai_model": "deterministic-fallback"
-    }
-  },
-  {
-    "id": "14921453914f7dfe",
-    "title": "mlflow/mlflow",
-    "url": "https://github.com/mlflow/mlflow",
-    "source": "GitHub",
-    "source_type": "github",
-    "published_at": "2026-11-29T03:36:49Z",
-    "discovered_at": "2026-11-29T04:16:11+00:00",
-    "category": "AGENT",
-    "subcategories": [
-      "MODEL",
-      "GITHUB",
-      "OPEN_SOURCE"
-    ],
-    "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-    "author": "mlflow",
-    "tags": [
-      "Python"
-    ],
-    "raw_data": {
-      "stars": 29014,
-      "forks": 6680,
-      "language": "Python",
-      "open_issues": 2301,
-      "updated_at": "2026-11-29T14:11:11Z",
-      "pushed_at": "2026-11-29T12:56:30Z"
-    },
-    "cluster_id": "14921453914f7dfe",
-    "merged_sources": [
-      "GitHub"
-    ],
-    "merged_urls": [
-      "https://github.com/mlflow/mlflow"
-    ],
-    "experiment": {
-      "can_test_free": true,
-      "confidence": "medium",
-      "options": [
-        {
-          "name": "GitHub repo (code + setup)",
-          "type": "github_repo",
-          "url": "https://github.com/mlflow/mlflow",
-          "status": "available"
-        }
-      ],
-      "hardware": {
-        "label": "estimated",
-        "cpu": "POSSIBLE",
-        "ram8": "POSSIBLE",
-        "vram8": "POSSIBLE",
-        "vram16": "EASY",
-        "cloud_demo": "POSSIBLE",
-        "params_b": null
-      },
-      "note": ""
-    },
-    "importance_score": 55,
-    "importance_reasons": [
-      "Published in last 24h",
-      "29,014 GitHub stars",
-      "Open-source",
-      "Free demo available"
-    ],
-    "importance_level": "NORMAL",
-    "trend_score": 55,
-    "trend_status": "RISING",
-    "trend_basis": "history-compared",
-    "ai": {
-      "summary_en": "mlflow/mlflow (AGENT) via GitHub. The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing",
-      "summary_ar": "رصد رادار الذكاء الاصطناعي: mlflow/mlflow عبر GitHub. يمكن تجربته: GitHub repo (code + setup)",
-      "what": "mlflow/mlflow — reported by GitHub.",
-      "why": "Categorized as AGENT with importance 55/100: Published in last 24h; 29,014 GitHub stars; Open-source",
-      "whats_new": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-      "who": "AI builders, students, and content creators following open AI releases.",
-      "can_test": "GitHub repo (code + setup)",
-      "content_score": 61,
-      "content_formats": [
-        "LIVE TEST",
-        "TUTORIAL",
-        "SHORT",
-        "NEWS"
-      ],
-      "video_titles": [
-        "I tested mlflow/mlflow so you don't have to",
-        "mlflow/mlflow explained in 10 minutes",
-        "Is mlflow/mlflow actually good? Honest test"
-      ],
-      "video_angles": [
-        "Potentially useful content angle: live first-test + honest verdict.",
-        "Potentially useful content angle: beginner-friendly setup walkthrough."
-      ],
-      "experiment_ideas": [
-        "Try the free option (GitHub repo (code + setup)) and record what breaks.",
-        "Compare against one well-known baseline on the same prompt."
-      ],
-      "creator_opportunity_score": 77,
-      "content_angle": "Hands-on look at mlflow/mlflow: what it does, who it helps, and whether the free option works.",
-      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
-      "experiment_angle": "Run the free option (GitHub repo (code + setup)) on 3 fixed prompts and score the outputs.",
-      "tutorial_angle": "Beginner setup guide: from zero to first working result with mlflow/mlflow.",
-      "comparison_angle": "mlflow/mlflow vs the best-known alternative on the same task, same prompts.",
-      "ai_model": "deterministic-fallback"
-    }
-  },
-  {
     "id": "ba36534c7d6b6c81",
     "title": "Narcooo/inkos",
     "url": "https://github.com/Narcooo/inkos",
@@ -7232,46 +6820,55 @@
     }
   },
   {
-    "id": "c6150f9646a1e64c",
-    "title": "alibaba/spring-ai-alibaba",
-    "url": "https://github.com/alibaba/spring-ai-alibaba",
-    "source": "GitHub",
-    "source_type": "github",
-    "published_at": "2026-11-29T04:14:54Z",
-    "discovered_at": "2026-11-29T04:16:11+00:00",
-    "category": "AGENT",
+    "id": "ca9f8944ee45c0f2",
+    "title": "DeepNarra/Hiraya",
+    "url": "https://huggingface.co/DeepNarra/Hiraya",
+    "source": "Hugging Face",
+    "source_type": "huggingface",
+    "published_at": "2026-11-30T04:49:05.000Z",
+    "discovered_at": "2026-11-30T04:49:35+00:00",
+    "category": "VIDEO",
     "subcategories": [
-      "GITHUB",
-      "OPEN_SOURCE"
+      "MODEL"
     ],
-    "description": "Agentic AI Framework for Java Developers",
-    "author": "alibaba",
+    "description": "Tags: safetensors, deepnarra, hiraya, dit, flow-matching",
+    "author": "DeepNarra",
     "tags": [
-      "Java"
+      "safetensors",
+      "deepnarra",
+      "hiraya",
+      "dit",
+      "flow-matching",
+      "ltx-2",
+      "text-to-image",
+      "text-to-video",
+      "license:apache-2.0",
+      "region:us"
     ],
     "raw_data": {
-      "stars": 11194,
-      "forks": 2479,
-      "language": "Java",
-      "open_issues": 194,
-      "updated_at": "2026-11-29T13:48:23Z",
-      "pushed_at": "2026-11-29T14:35:22Z"
+      "model_id": "DeepNarra/Hiraya",
+      "likes": 0,
+      "downloads": 1652,
+      "pipeline_tag": "text-to-image",
+      "library": "",
+      "last_modified": "2026-11-30T04:49:05.000Z",
+      "gated": false
     },
-    "cluster_id": "c6150f9646a1e64c",
+    "cluster_id": "ca9f8944ee45c0f2",
     "merged_sources": [
-      "GitHub"
+      "Hugging Face"
     ],
     "merged_urls": [
-      "https://github.com/alibaba/spring-ai-alibaba"
+      "https://huggingface.co/DeepNarra/Hiraya"
     ],
     "experiment": {
       "can_test_free": true,
       "confidence": "medium",
       "options": [
         {
-          "name": "GitHub repo (code + setup)",
-          "type": "github_repo",
-          "url": "https://github.com/alibaba/spring-ai-alibaba",
+          "name": "Hugging Face model page",
+          "type": "huggingface_model",
+          "url": "https://huggingface.co/DeepNarra/Hiraya",
           "status": "available"
         }
       ],
@@ -7286,26 +6883,24 @@
       },
       "note": ""
     },
-    "importance_score": 51,
+    "importance_score": 33,
     "importance_reasons": [
       "Published in last 24h",
-      "11,194 GitHub stars",
-      "Open-source",
       "Free demo available"
     ],
-    "importance_level": "NORMAL",
-    "trend_score": 50,
+    "importance_level": "LOW",
+    "trend_score": 48,
     "trend_status": "RISING",
     "trend_basis": "history-compared",
     "ai": {
-      "summary_en": "alibaba/spring-ai-alibaba (AGENT) via GitHub. Agentic AI Framework for Java Developers",
-      "summary_ar": "رصد رادار الذكاء الاصطناعي: alibaba/spring-ai-alibaba عبر GitHub. يمكن تجربته: GitHub repo (code + setup)",
-      "what": "alibaba/spring-ai-alibaba — reported by GitHub.",
-      "why": "Categorized as AGENT with importance 51/100: Published in last 24h; 11,194 GitHub stars; Open-source",
-      "whats_new": "Agentic AI Framework for Java Developers",
+      "summary_en": "DeepNarra/Hiraya (VIDEO) via Hugging Face. Tags: safetensors, deepnarra, hiraya, dit, flow-matching",
+      "summary_ar": "رصد رادار الذكاء الاصطناعي: DeepNarra/Hiraya عبر Hugging Face. يمكن تجربته: Hugging Face model page",
+      "what": "DeepNarra/Hiraya — reported by Hugging Face.",
+      "why": "Categorized as VIDEO with importance 33/100: Published in last 24h; Free demo available",
+      "whats_new": "Tags: safetensors, deepnarra, hiraya, dit, flow-matching",
       "who": "AI builders, students, and content creators following open AI releases.",
-      "can_test": "GitHub repo (code + setup)",
-      "content_score": 57,
+      "can_test": "Hugging Face model page",
+      "content_score": 39,
       "content_formats": [
         "LIVE TEST",
         "TUTORIAL",
@@ -7313,128 +6908,25 @@
         "NEWS"
       ],
       "video_titles": [
-        "I tested alibaba/spring-ai-alibaba so you don't have to",
-        "alibaba/spring-ai-alibaba explained in 10 minutes",
-        "Is alibaba/spring-ai-alibaba actually good? Honest test"
+        "I tested DeepNarra/Hiraya so you don't have to",
+        "DeepNarra/Hiraya explained in 10 minutes",
+        "Is DeepNarra/Hiraya actually good? Honest test"
       ],
       "video_angles": [
         "Potentially useful content angle: live first-test + honest verdict.",
         "Potentially useful content angle: beginner-friendly setup walkthrough."
       ],
       "experiment_ideas": [
-        "Try the free option (GitHub repo (code + setup)) and record what breaks.",
-        "Compare against one well-known baseline on the same prompt."
-      ],
-      "creator_opportunity_score": 77,
-      "content_angle": "Hands-on look at alibaba/spring-ai-alibaba: what it does, who it helps, and whether the free option works.",
-      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
-      "experiment_angle": "Run the free option (GitHub repo (code + setup)) on 3 fixed prompts and score the outputs.",
-      "tutorial_angle": "Beginner setup guide: from zero to first working result with alibaba/spring-ai-alibaba.",
-      "comparison_angle": "alibaba/spring-ai-alibaba vs the best-known alternative on the same task, same prompts.",
-      "ai_model": "deterministic-skipped"
-    }
-  },
-  {
-    "id": "25a50cf301821518",
-    "title": "lucidrains/x-transformers",
-    "url": "https://github.com/lucidrains/x-transformers",
-    "source": "GitHub",
-    "source_type": "github",
-    "published_at": "2026-11-29T00:43:21Z",
-    "discovered_at": "2026-11-29T04:16:11+00:00",
-    "category": "GITHUB",
-    "subcategories": [
-      "RESEARCH",
-      "OPEN_SOURCE"
-    ],
-    "description": "A concise but complete full-attention transformer with a set of promising experimental features from various papers",
-    "author": "lucidrains",
-    "tags": [
-      "Python"
-    ],
-    "raw_data": {
-      "stars": 5969,
-      "forks": 534,
-      "language": "Python",
-      "open_issues": 134,
-      "updated_at": "2026-11-25T15:09:25Z",
-      "pushed_at": "2026-11-29T00:43:21Z"
-    },
-    "cluster_id": "25a50cf301821518",
-    "merged_sources": [
-      "GitHub"
-    ],
-    "merged_urls": [
-      "https://github.com/lucidrains/x-transformers"
-    ],
-    "experiment": {
-      "can_test_free": true,
-      "confidence": "medium",
-      "options": [
-        {
-          "name": "GitHub repo (code + setup)",
-          "type": "github_repo",
-          "url": "https://github.com/lucidrains/x-transformers",
-          "status": "available"
-        }
-      ],
-      "hardware": {
-        "label": "estimated",
-        "cpu": "POSSIBLE",
-        "ram8": "POSSIBLE",
-        "vram8": "POSSIBLE",
-        "vram16": "EASY",
-        "cloud_demo": "POSSIBLE",
-        "params_b": null
-      },
-      "note": ""
-    },
-    "importance_score": 51,
-    "importance_reasons": [
-      "Published in last 24h",
-      "5,969 GitHub stars",
-      "Open-source",
-      "Free demo available"
-    ],
-    "importance_level": "NORMAL",
-    "trend_score": 50,
-    "trend_status": "RISING",
-    "trend_basis": "history-compared",
-    "ai": {
-      "summary_en": "lucidrains/x-transformers (GITHUB) via GitHub. A concise but complete full-attention transformer with a set of promising experimental features from various papers",
-      "summary_ar": "رصد رادار الذكاء الاصطناعي: lucidrains/x-transformers عبر GitHub. يمكن تجربته: GitHub repo (code + setup)",
-      "what": "lucidrains/x-transformers — reported by GitHub.",
-      "why": "Categorized as GITHUB with importance 51/100: Published in last 24h; 5,969 GitHub stars; Open-source",
-      "whats_new": "A concise but complete full-attention transformer with a set of promising experimental features from various papers",
-      "who": "AI builders, students, and content creators following open AI releases.",
-      "can_test": "GitHub repo (code + setup)",
-      "content_score": 57,
-      "content_formats": [
-        "LIVE TEST",
-        "TUTORIAL",
-        "SHORT",
-        "NEWS"
-      ],
-      "video_titles": [
-        "I tested lucidrains/x-transformers so you don't have to",
-        "lucidrains/x-transformers explained in 10 minutes",
-        "Is lucidrains/x-transformers actually good? Honest test"
-      ],
-      "video_angles": [
-        "Potentially useful content angle: live first-test + honest verdict.",
-        "Potentially useful content angle: beginner-friendly setup walkthrough."
-      ],
-      "experiment_ideas": [
-        "Try the free option (GitHub repo (code + setup)) and record what breaks.",
+        "Try the free option (Hugging Face model page) and record what breaks.",
         "Compare against one well-known baseline on the same prompt."
       ],
       "creator_opportunity_score": 70,
-      "content_angle": "Hands-on look at lucidrains/x-transformers: what it does, who it helps, and whether the free option works.",
+      "content_angle": "Hands-on look at DeepNarra/Hiraya: what it does, who it helps, and whether the free option works.",
       "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
-      "experiment_angle": "Run the free option (GitHub repo (code + setup)) on 3 fixed prompts and score the outputs.",
-      "tutorial_angle": "Beginner setup guide: from zero to first working result with lucidrains/x-transformers.",
-      "comparison_angle": "lucidrains/x-transformers vs the best-known alternative on the same task, same prompts.",
-      "ai_model": "deterministic-skipped"
+      "experiment_angle": "Run the free option (Hugging Face model page) on 3 fixed prompts and score the outputs.",
+      "tutorial_angle": "Beginner setup guide: from zero to first working result with DeepNarra/Hiraya.",
+      "comparison_angle": "DeepNarra/Hiraya vs the best-known alternative on the same task, same prompts.",
+      "ai_model": "deterministic-fallback"
     }
   },
   {
@@ -7646,103 +7138,6 @@
       "tutorial_angle": "Beginner setup guide: from zero to first working result with Vxtzq/Crowd-v1.5.",
       "comparison_angle": "Vxtzq/Crowd-v1.5 vs the best-known alternative on the same task, same prompts.",
       "ai_model": "deterministic-fallback"
-    }
-  },
-  {
-    "id": "d722ac158f59e5e1",
-    "title": "Niji Sweet Spot [LORA/MOSS Image]",
-    "url": "https://civitai.com/models/2554999",
-    "source": "Civitai",
-    "source_type": "civitai",
-    "published_at": "2026-11-29T04:11:43.530Z",
-    "discovered_at": "2026-11-29T04:16:10+00:00",
-    "category": "IMAGE",
-    "subcategories": [
-      "MODEL",
-      "OPEN_SOURCE"
-    ],
-    "description": "<p>This Lora <span style=\"color:rgb(212, 212, 212)\">feature high-fidelity digital rendering with a semi-realistic aesthetic, characterized by dramatic cinematic lighting with intricate shadow patterns, luminous emissive eyes as central focal points, and a shallow depth of field that emphasizes sharp facial details and varied material textures. This lora works better for close-ups/portraits</span></p><p><span style=\"color:rgb(212, 212, 212)\">Based on MJ Niji v7</span></p><p><strong>NIJI SWEET SPOT BRANCHES:</strong></p><p><a target=\"_blank\" rel=\"ugc\" href=\"https://civitai.red/models/2853315/zaey-ultra-quality-style?modelVersionId=3222428\">Zaey Ultra Quality Style - Krea2_v1.0 | Krea 2 LoRA | Civitai</a></p><p><a target=\"_blank\" rel=\"ugc\" href=\"https://civitai.red/models/2853342/zaey-painterly-drawing-style?modelVersionId=3222396\">Zaey Painterly Drawing Style - Anima_v1.0 | Anima LoRA | Civitai</a></p><h3 id=\"please-read-the-description\"><span style=\"color:rgb(255, 235, 60)\"><strong>- PL",
-    "author": "ZaeY",
-    "tags": [
-      "LORA",
-      "MOSS Image",
-      "image",
-      "civitai",
-      "anime",
-      "niji",
-      "style",
-      "semi-realistic"
-    ],
-    "raw_data": {
-      "model_id": 2554999,
-      "downloads": 40098,
-      "likes": 2039,
-      "comments": 23,
-      "model_type": "LORA"
-    },
-    "cluster_id": "d722ac158f59e5e1",
-    "merged_sources": [
-      "Civitai"
-    ],
-    "merged_urls": [
-      "https://civitai.com/models/2554999"
-    ],
-    "experiment": {
-      "can_test_free": false,
-      "confidence": "low",
-      "options": [],
-      "hardware": {
-        "label": "estimated",
-        "cpu": "POSSIBLE",
-        "ram8": "POSSIBLE",
-        "vram8": "POSSIBLE",
-        "vram16": "EASY",
-        "cloud_demo": "POSSIBLE",
-        "params_b": null
-      },
-      "note": "No verifiable free testing link found."
-    },
-    "importance_score": 40,
-    "importance_reasons": [
-      "Published in last 24h",
-      "Open-source"
-    ],
-    "importance_level": "NORMAL",
-    "trend_score": 48,
-    "trend_status": "RISING",
-    "trend_basis": "single-run-signal",
-    "ai": {
-      "summary_en": "Niji Sweet Spot [LORA/MOSS Image] (IMAGE) via Civitai. <p>This Lora <span style=\"color:rgb(212, 212, 212)\">feature high-fidelity digital rendering with a semi-realistic aesthetic, characterized by dramatic cinematic lighting with intricate shadow patterns, luminous emissive ",
-      "summary_ar": "رصد رادار الذكاء الاصطناعي: Niji Sweet Spot [LORA/MOSS Image] عبر Civitai. لا يوجد رابط تجربة مجاني مؤكد بعد.",
-      "what": "Niji Sweet Spot [LORA/MOSS Image] — reported by Civitai.",
-      "why": "Categorized as IMAGE with importance 40/100: Published in last 24h; Open-source",
-      "whats_new": "<p>This Lora <span style=\"color:rgb(212, 212, 212)\">feature high-fidelity digital rendering with a semi-realistic aesthetic, characterized by dramatic cinematic lighting with intricate shadow patterns, luminous emissive eyes as central focal points, and a shallow depth of field that emphasizes sharp",
-      "who": "AI builders, students, and content creators following open AI releases.",
-      "can_test": "no verified free demo found yet",
-      "content_score": 40,
-      "content_formats": [
-        "NEWS"
-      ],
-      "video_titles": [
-        "I tested Niji Sweet Spot [LORA/MOSS Image] so you don't have to",
-        "Niji Sweet Spot [LORA/MOSS Image] explained in 10 minutes",
-        "Is Niji Sweet Spot [LORA/MOSS Image] actually good? Honest test"
-      ],
-      "video_angles": [
-        "Potentially useful content angle: live first-test + honest verdict.",
-        "Potentially useful content angle: beginner-friendly setup walkthrough."
-      ],
-      "experiment_ideas": [
-        "Try the free option (no verified free demo found yet) and record what breaks.",
-        "Compare against one well-known baseline on the same prompt."
-      ],
-      "creator_opportunity_score": 55,
-      "content_angle": "Hands-on look at Niji Sweet Spot [LORA/MOSS Image]: what it does, who it helps, and whether the free option works.",
-      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
-      "experiment_angle": "Run the free option (no verified free demo found yet) on 3 fixed prompts and score the outputs.",
-      "tutorial_angle": "Beginner setup guide: from zero to first working result with Niji Sweet Spot [LORA/MOSS Image].",
-      "comparison_angle": "Niji Sweet Spot [LORA/MOSS Image] vs the best-known alternative on the same task, same prompts.",
-      "ai_model": "deterministic-skipped"
     }
   },
   {
@@ -10300,6 +9695,625 @@
       "experiment_angle": "Run the free option (GitHub repo (code + setup)) on 3 fixed prompts and score the outputs.",
       "tutorial_angle": "Beginner setup guide: from zero to first working result with scenario-labs/skills.",
       "comparison_angle": "scenario-labs/skills vs the best-known alternative on the same task, same prompts.",
+      "ai_model": "deterministic-skipped"
+    }
+  },
+  {
+    "id": "d0b3bec7d7099a4c",
+    "title": "LearnPrompt/awesome-seedance",
+    "url": "https://github.com/LearnPrompt/awesome-seedance",
+    "source": "GitHub",
+    "source_type": "github",
+    "published_at": "2026-11-29T08:59:52Z",
+    "discovered_at": "2026-11-29T14:40:10+00:00",
+    "category": "GITHUB",
+    "subcategories": [
+      "OPEN_SOURCE"
+    ],
+    "description": "🎬 Evidence-led Seedance 2.5 / 2.0 prompt library: 1000+ cases traced to original posts, 490+ cross-model retest runs, 27 copy-ready templates, 80+ installable AI-video Skills. Synced daily from goodcase.ai. EN / 中文 / 日本語.",
+    "author": "LearnPrompt",
+    "tags": [
+      "JavaScript"
+    ],
+    "raw_data": {
+      "stars": 2693,
+      "forks": 405,
+      "language": "JavaScript",
+      "open_issues": 0,
+      "updated_at": "2026-11-29T18:51:43Z",
+      "pushed_at": "2026-11-29T22:01:32Z"
+    },
+    "cluster_id": "d0b3bec7d7099a4c",
+    "merged_sources": [
+      "GitHub"
+    ],
+    "merged_urls": [
+      "https://github.com/LearnPrompt/awesome-seedance"
+    ],
+    "experiment": {
+      "can_test_free": true,
+      "confidence": "medium",
+      "options": [
+        {
+          "name": "GitHub repo (code + setup)",
+          "type": "github_repo",
+          "url": "https://github.com/LearnPrompt/awesome-seedance",
+          "status": "available"
+        }
+      ],
+      "hardware": {
+        "label": "estimated",
+        "cpu": "POSSIBLE",
+        "ram8": "POSSIBLE",
+        "vram8": "POSSIBLE",
+        "vram16": "EASY",
+        "cloud_demo": "POSSIBLE",
+        "params_b": null
+      },
+      "note": ""
+    },
+    "importance_score": 47,
+    "importance_reasons": [
+      "Published in last 24h",
+      "Open-source",
+      "Free demo available"
+    ],
+    "importance_level": "NORMAL",
+    "trend_score": 46,
+    "trend_status": "RISING",
+    "trend_basis": "history-compared",
+    "ai": {
+      "summary_en": "LearnPrompt/awesome-seedance (GITHUB) via GitHub. 🎬 Evidence-led Seedance 2.5 / 2.0 prompt library: 1000+ cases traced to original posts, 490+ cross-model retest runs, 27 copy-ready templates, 80+ installable AI-video Skills. Synced daily from goodcase.ai. EN / 中文 / 日本語",
+      "summary_ar": "رصد رادار الذكاء الاصطناعي: LearnPrompt/awesome-seedance عبر GitHub. يمكن تجربته: GitHub repo (code + setup)",
+      "what": "LearnPrompt/awesome-seedance — reported by GitHub.",
+      "why": "Categorized as GITHUB with importance 47/100: Published in last 24h; Open-source; Free demo available",
+      "whats_new": "🎬 Evidence-led Seedance 2.5 / 2.0 prompt library: 1000+ cases traced to original posts, 490+ cross-model retest runs, 27 copy-ready templates, 80+ installable AI-video Skills. Synced daily from goodcase.ai. EN / 中文 / 日本語.",
+      "who": "AI builders, students, and content creators following open AI releases.",
+      "can_test": "GitHub repo (code + setup)",
+      "content_score": 53,
+      "content_formats": [
+        "LIVE TEST",
+        "TUTORIAL",
+        "SHORT",
+        "NEWS"
+      ],
+      "video_titles": [
+        "I tested LearnPrompt/awesome-seedance so you don't have to",
+        "LearnPrompt/awesome-seedance explained in 10 minutes",
+        "Is LearnPrompt/awesome-seedance actually good? Honest test"
+      ],
+      "video_angles": [
+        "Potentially useful content angle: live first-test + honest verdict.",
+        "Potentially useful content angle: beginner-friendly setup walkthrough."
+      ],
+      "experiment_ideas": [
+        "Try the free option (GitHub repo (code + setup)) and record what breaks.",
+        "Compare against one well-known baseline on the same prompt."
+      ],
+      "creator_opportunity_score": 70,
+      "content_angle": "Hands-on look at LearnPrompt/awesome-seedance: what it does, who it helps, and whether the free option works.",
+      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
+      "experiment_angle": "Run the free option (GitHub repo (code + setup)) on 3 fixed prompts and score the outputs.",
+      "tutorial_angle": "Beginner setup guide: from zero to first working result with LearnPrompt/awesome-seedance.",
+      "comparison_angle": "LearnPrompt/awesome-seedance vs the best-known alternative on the same task, same prompts.",
+      "ai_model": "deterministic-skipped"
+    }
+  },
+  {
+    "id": "63028b2ed5b8201b",
+    "title": "he-yufeng/CoreCoder",
+    "url": "https://github.com/he-yufeng/CoreCoder",
+    "source": "GitHub",
+    "source_type": "github",
+    "published_at": "2026-11-29T14:35:03Z",
+    "discovered_at": "2026-11-29T14:40:09+00:00",
+    "category": "AGENT",
+    "subcategories": [
+      "MODEL",
+      "GITHUB",
+      "OPEN_SOURCE"
+    ],
+    "description": "Minimal AI coding agent (~1,000 lines of Python) inspired by Claude Code. Works with any LLM. Think NanoGPT for coding agents. Formerly NanoCoder.",
+    "author": "he-yufeng",
+    "tags": [
+      "Python"
+    ],
+    "raw_data": {
+      "stars": 1982,
+      "forks": 477,
+      "language": "Python",
+      "open_issues": 4,
+      "updated_at": "2026-11-29T05:56:35Z",
+      "pushed_at": "2026-11-29T14:35:03Z"
+    },
+    "cluster_id": "63028b2ed5b8201b",
+    "merged_sources": [
+      "GitHub"
+    ],
+    "merged_urls": [
+      "https://github.com/he-yufeng/CoreCoder"
+    ],
+    "experiment": {
+      "can_test_free": true,
+      "confidence": "medium",
+      "options": [
+        {
+          "name": "GitHub repo (code + setup)",
+          "type": "github_repo",
+          "url": "https://github.com/he-yufeng/CoreCoder",
+          "status": "available"
+        }
+      ],
+      "hardware": {
+        "label": "estimated",
+        "cpu": "POSSIBLE",
+        "ram8": "POSSIBLE",
+        "vram8": "POSSIBLE",
+        "vram16": "EASY",
+        "cloud_demo": "POSSIBLE",
+        "params_b": null
+      },
+      "note": ""
+    },
+    "importance_score": 47,
+    "importance_reasons": [
+      "Published in last 24h",
+      "Open-source",
+      "Free demo available"
+    ],
+    "importance_level": "NORMAL",
+    "trend_score": 46,
+    "trend_status": "RISING",
+    "trend_basis": "history-compared",
+    "ai": {
+      "summary_en": "he-yufeng/CoreCoder (AGENT) via GitHub. Minimal AI coding agent (~1,000 lines of Python) inspired by Claude Code. Works with any LLM. Think NanoGPT for coding agents. Formerly NanoCoder.",
+      "summary_ar": "رصد رادار الذكاء الاصطناعي: he-yufeng/CoreCoder عبر GitHub. يمكن تجربته: GitHub repo (code + setup)",
+      "what": "he-yufeng/CoreCoder — reported by GitHub.",
+      "why": "Categorized as AGENT with importance 47/100: Published in last 24h; Open-source; Free demo available",
+      "whats_new": "Minimal AI coding agent (~1,000 lines of Python) inspired by Claude Code. Works with any LLM. Think NanoGPT for coding agents. Formerly NanoCoder.",
+      "who": "AI builders, students, and content creators following open AI releases.",
+      "can_test": "GitHub repo (code + setup)",
+      "content_score": 53,
+      "content_formats": [
+        "LIVE TEST",
+        "TUTORIAL",
+        "SHORT",
+        "NEWS"
+      ],
+      "video_titles": [
+        "I tested he-yufeng/CoreCoder so you don't have to",
+        "he-yufeng/CoreCoder explained in 10 minutes",
+        "Is he-yufeng/CoreCoder actually good? Honest test"
+      ],
+      "video_angles": [
+        "Potentially useful content angle: live first-test + honest verdict.",
+        "Potentially useful content angle: beginner-friendly setup walkthrough."
+      ],
+      "experiment_ideas": [
+        "Try the free option (GitHub repo (code + setup)) and record what breaks.",
+        "Compare against one well-known baseline on the same prompt."
+      ],
+      "creator_opportunity_score": 77,
+      "content_angle": "Hands-on look at he-yufeng/CoreCoder: what it does, who it helps, and whether the free option works.",
+      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
+      "experiment_angle": "Run the free option (GitHub repo (code + setup)) on 3 fixed prompts and score the outputs.",
+      "tutorial_angle": "Beginner setup guide: from zero to first working result with he-yufeng/CoreCoder.",
+      "comparison_angle": "he-yufeng/CoreCoder vs the best-known alternative on the same task, same prompts.",
+      "ai_model": "deterministic-skipped"
+    }
+  },
+  {
+    "id": "2cf9af1601ea1436",
+    "title": "xalgorix/xalgorix",
+    "url": "https://github.com/xalgorix/xalgorix",
+    "source": "GitHub",
+    "source_type": "github",
+    "published_at": "2026-11-29T14:29:00Z",
+    "discovered_at": "2026-11-29T14:40:09+00:00",
+    "category": "AGENT",
+    "subcategories": [
+      "MODEL",
+      "GITHUB",
+      "OPEN_SOURCE",
+      "API"
+    ],
+    "description": "Open-source AI penetration testing agent that exploit-verifies every finding. Autonomous 22-phase pentests of web apps & APIs with CVSS-scored PDF reports. Self-hosted, bring your own LLM, or run fully local with Ollama.",
+    "author": "xalgorix",
+    "tags": [
+      "Go"
+    ],
+    "raw_data": {
+      "stars": 1528,
+      "forks": 340,
+      "language": "Go",
+      "open_issues": 3,
+      "updated_at": "2026-11-29T14:34:45Z",
+      "pushed_at": "2026-11-29T14:29:00Z"
+    },
+    "cluster_id": "2cf9af1601ea1436",
+    "merged_sources": [
+      "GitHub"
+    ],
+    "merged_urls": [
+      "https://github.com/xalgorix/xalgorix"
+    ],
+    "experiment": {
+      "can_test_free": true,
+      "confidence": "medium",
+      "options": [
+        {
+          "name": "GitHub repo (code + setup)",
+          "type": "github_repo",
+          "url": "https://github.com/xalgorix/xalgorix",
+          "status": "available"
+        }
+      ],
+      "hardware": {
+        "label": "estimated",
+        "cpu": "POSSIBLE",
+        "ram8": "POSSIBLE",
+        "vram8": "POSSIBLE",
+        "vram16": "EASY",
+        "cloud_demo": "POSSIBLE",
+        "params_b": null
+      },
+      "note": ""
+    },
+    "importance_score": 47,
+    "importance_reasons": [
+      "Published in last 24h",
+      "Open-source",
+      "Free demo available"
+    ],
+    "importance_level": "NORMAL",
+    "trend_score": 46,
+    "trend_status": "RISING",
+    "trend_basis": "single-run-signal",
+    "ai": {
+      "summary_en": "xalgorix/xalgorix (AGENT) via GitHub. Open-source AI penetration testing agent that exploit-verifies every finding. Autonomous 22-phase pentests of web apps & APIs with CVSS-scored PDF reports. Self-hosted, bring your own LLM, or run fully local with Ollama.",
+      "summary_ar": "رصد رادار الذكاء الاصطناعي: xalgorix/xalgorix عبر GitHub. يمكن تجربته: GitHub repo (code + setup)",
+      "what": "xalgorix/xalgorix — reported by GitHub.",
+      "why": "Categorized as AGENT with importance 47/100: Published in last 24h; Open-source; Free demo available",
+      "whats_new": "Open-source AI penetration testing agent that exploit-verifies every finding. Autonomous 22-phase pentests of web apps & APIs with CVSS-scored PDF reports. Self-hosted, bring your own LLM, or run fully local with Ollama.",
+      "who": "AI builders, students, and content creators following open AI releases.",
+      "can_test": "GitHub repo (code + setup)",
+      "content_score": 53,
+      "content_formats": [
+        "LIVE TEST",
+        "TUTORIAL",
+        "SHORT",
+        "NEWS"
+      ],
+      "video_titles": [
+        "I tested xalgorix/xalgorix so you don't have to",
+        "xalgorix/xalgorix explained in 10 minutes",
+        "Is xalgorix/xalgorix actually good? Honest test"
+      ],
+      "video_angles": [
+        "Potentially useful content angle: live first-test + honest verdict.",
+        "Potentially useful content angle: beginner-friendly setup walkthrough."
+      ],
+      "experiment_ideas": [
+        "Try the free option (GitHub repo (code + setup)) and record what breaks.",
+        "Compare against one well-known baseline on the same prompt."
+      ],
+      "creator_opportunity_score": 77,
+      "content_angle": "Hands-on look at xalgorix/xalgorix: what it does, who it helps, and whether the free option works.",
+      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
+      "experiment_angle": "Run the free option (GitHub repo (code + setup)) on 3 fixed prompts and score the outputs.",
+      "tutorial_angle": "Beginner setup guide: from zero to first working result with xalgorix/xalgorix.",
+      "comparison_angle": "xalgorix/xalgorix vs the best-known alternative on the same task, same prompts.",
+      "ai_model": "deterministic-skipped"
+    }
+  },
+  {
+    "id": "bbd8175b5245e488",
+    "title": "nejib1/Free-LLM",
+    "url": "https://github.com/nejib1/Free-LLM",
+    "source": "GitHub",
+    "source_type": "github",
+    "published_at": "2026-11-29T14:16:45Z",
+    "discovered_at": "2026-11-29T14:40:09+00:00",
+    "category": "AGENT",
+    "subcategories": [
+      "MODEL",
+      "GITHUB",
+      "API",
+      "OPEN_SOURCE"
+    ],
+    "description": "68 free LLM API providers & 420+ free models — free AI API keys with rate limits & no-card options, verified daily. Gemini, Groq, NVIDIA NIM, OpenRouter, DeepSeek, Qwen… + Free-LLM Router: one OpenAI/Anthropic endpoint with failover for Claude Code, Codex, Cursor. JSON feed + Agent Skill.",
+    "author": "nejib1",
+    "tags": [
+      "JavaScript"
+    ],
+    "raw_data": {
+      "stars": 1173,
+      "forks": 155,
+      "language": "JavaScript",
+      "open_issues": 0,
+      "updated_at": "2026-11-29T14:16:24Z",
+      "pushed_at": "2026-11-29T14:16:45Z"
+    },
+    "cluster_id": "bbd8175b5245e488",
+    "merged_sources": [
+      "GitHub"
+    ],
+    "merged_urls": [
+      "https://github.com/nejib1/Free-LLM"
+    ],
+    "experiment": {
+      "can_test_free": true,
+      "confidence": "medium",
+      "options": [
+        {
+          "name": "GitHub repo (code + setup)",
+          "type": "github_repo",
+          "url": "https://github.com/nejib1/Free-LLM",
+          "status": "available"
+        }
+      ],
+      "hardware": {
+        "label": "estimated",
+        "cpu": "POSSIBLE",
+        "ram8": "POSSIBLE",
+        "vram8": "POSSIBLE",
+        "vram16": "EASY",
+        "cloud_demo": "POSSIBLE",
+        "params_b": null
+      },
+      "note": ""
+    },
+    "importance_score": 47,
+    "importance_reasons": [
+      "Published in last 24h",
+      "Open-source",
+      "Free demo available"
+    ],
+    "importance_level": "NORMAL",
+    "trend_score": 46,
+    "trend_status": "RISING",
+    "trend_basis": "single-run-signal",
+    "ai": {
+      "summary_en": "nejib1/Free-LLM (AGENT) via GitHub. 68 free LLM API providers & 420+ free models — free AI API keys with rate limits & no-card options, verified daily. Gemini, Groq, NVIDIA NIM, OpenRouter, DeepSeek, Qwen… + Free-LLM Router: one OpenAI/Anthropic endpoint w",
+      "summary_ar": "رصد رادار الذكاء الاصطناعي: nejib1/Free-LLM عبر GitHub. يمكن تجربته: GitHub repo (code + setup)",
+      "what": "nejib1/Free-LLM — reported by GitHub.",
+      "why": "Categorized as AGENT with importance 47/100: Published in last 24h; Open-source; Free demo available",
+      "whats_new": "68 free LLM API providers & 420+ free models — free AI API keys with rate limits & no-card options, verified daily. Gemini, Groq, NVIDIA NIM, OpenRouter, DeepSeek, Qwen… + Free-LLM Router: one OpenAI/Anthropic endpoint with failover for Claude Code, Codex, Cursor. JSON feed + Agent Skill.",
+      "who": "AI builders, students, and content creators following open AI releases.",
+      "can_test": "GitHub repo (code + setup)",
+      "content_score": 53,
+      "content_formats": [
+        "LIVE TEST",
+        "TUTORIAL",
+        "SHORT",
+        "NEWS"
+      ],
+      "video_titles": [
+        "I tested nejib1/Free-LLM so you don't have to",
+        "nejib1/Free-LLM explained in 10 minutes",
+        "Is nejib1/Free-LLM actually good? Honest test"
+      ],
+      "video_angles": [
+        "Potentially useful content angle: live first-test + honest verdict.",
+        "Potentially useful content angle: beginner-friendly setup walkthrough."
+      ],
+      "experiment_ideas": [
+        "Try the free option (GitHub repo (code + setup)) and record what breaks.",
+        "Compare against one well-known baseline on the same prompt."
+      ],
+      "creator_opportunity_score": 77,
+      "content_angle": "Hands-on look at nejib1/Free-LLM: what it does, who it helps, and whether the free option works.",
+      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
+      "experiment_angle": "Run the free option (GitHub repo (code + setup)) on 3 fixed prompts and score the outputs.",
+      "tutorial_angle": "Beginner setup guide: from zero to first working result with nejib1/Free-LLM.",
+      "comparison_angle": "nejib1/Free-LLM vs the best-known alternative on the same task, same prompts.",
+      "ai_model": "deterministic-skipped"
+    }
+  },
+  {
+    "id": "d1f57f4987b40cd1",
+    "title": "HolmesGPT/holmesgpt",
+    "url": "https://github.com/HolmesGPT/holmesgpt",
+    "source": "GitHub",
+    "source_type": "github",
+    "published_at": "2026-11-29T13:17:22Z",
+    "discovered_at": "2026-11-29T14:40:09+00:00",
+    "category": "AGENT",
+    "subcategories": [
+      "GITHUB",
+      "OPEN_SOURCE"
+    ],
+    "description": "SRE Agent - CNCF Sandbox Project",
+    "author": "HolmesGPT",
+    "tags": [
+      "Python"
+    ],
+    "raw_data": {
+      "stars": 4009,
+      "forks": 610,
+      "language": "Python",
+      "open_issues": 506,
+      "updated_at": "2026-11-29T13:46:53Z",
+      "pushed_at": "2026-11-29T13:17:22Z"
+    },
+    "cluster_id": "d1f57f4987b40cd1",
+    "merged_sources": [
+      "GitHub"
+    ],
+    "merged_urls": [
+      "https://github.com/HolmesGPT/holmesgpt"
+    ],
+    "experiment": {
+      "can_test_free": true,
+      "confidence": "medium",
+      "options": [
+        {
+          "name": "GitHub repo (code + setup)",
+          "type": "github_repo",
+          "url": "https://github.com/HolmesGPT/holmesgpt",
+          "status": "available"
+        }
+      ],
+      "hardware": {
+        "label": "estimated",
+        "cpu": "POSSIBLE",
+        "ram8": "POSSIBLE",
+        "vram8": "POSSIBLE",
+        "vram16": "EASY",
+        "cloud_demo": "POSSIBLE",
+        "params_b": null
+      },
+      "note": ""
+    },
+    "importance_score": 47,
+    "importance_reasons": [
+      "Published in last 24h",
+      "Open-source",
+      "Free demo available"
+    ],
+    "importance_level": "NORMAL",
+    "trend_score": 46,
+    "trend_status": "RISING",
+    "trend_basis": "single-run-signal",
+    "ai": {
+      "summary_en": "HolmesGPT/holmesgpt (AGENT) via GitHub. SRE Agent - CNCF Sandbox Project",
+      "summary_ar": "رصد رادار الذكاء الاصطناعي: HolmesGPT/holmesgpt عبر GitHub. يمكن تجربته: GitHub repo (code + setup)",
+      "what": "HolmesGPT/holmesgpt — reported by GitHub.",
+      "why": "Categorized as AGENT with importance 47/100: Published in last 24h; Open-source; Free demo available",
+      "whats_new": "SRE Agent - CNCF Sandbox Project",
+      "who": "AI builders, students, and content creators following open AI releases.",
+      "can_test": "GitHub repo (code + setup)",
+      "content_score": 53,
+      "content_formats": [
+        "LIVE TEST",
+        "TUTORIAL",
+        "SHORT",
+        "NEWS"
+      ],
+      "video_titles": [
+        "I tested HolmesGPT/holmesgpt so you don't have to",
+        "HolmesGPT/holmesgpt explained in 10 minutes",
+        "Is HolmesGPT/holmesgpt actually good? Honest test"
+      ],
+      "video_angles": [
+        "Potentially useful content angle: live first-test + honest verdict.",
+        "Potentially useful content angle: beginner-friendly setup walkthrough."
+      ],
+      "experiment_ideas": [
+        "Try the free option (GitHub repo (code + setup)) and record what breaks.",
+        "Compare against one well-known baseline on the same prompt."
+      ],
+      "creator_opportunity_score": 77,
+      "content_angle": "Hands-on look at HolmesGPT/holmesgpt: what it does, who it helps, and whether the free option works.",
+      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
+      "experiment_angle": "Run the free option (GitHub repo (code + setup)) on 3 fixed prompts and score the outputs.",
+      "tutorial_angle": "Beginner setup guide: from zero to first working result with HolmesGPT/holmesgpt.",
+      "comparison_angle": "HolmesGPT/holmesgpt vs the best-known alternative on the same task, same prompts.",
+      "ai_model": "deterministic-skipped"
+    }
+  },
+  {
+    "id": "bcd20358cdcb6c74",
+    "title": "raullenchai/Rapid-MLX",
+    "url": "https://github.com/raullenchai/Rapid-MLX",
+    "source": "GitHub",
+    "source_type": "github",
+    "published_at": "2026-11-29T13:09:09Z",
+    "discovered_at": "2026-11-29T14:40:09+00:00",
+    "category": "AGENT",
+    "subcategories": [
+      "MODEL",
+      "GITHUB",
+      "OPEN_SOURCE",
+      "API",
+      "TOOL"
+    ],
+    "description": "Rapid-MLX is an open-source (Apache 2.0) OpenAI- and Anthropic-compatible LLM inference server for Apple Silicon, built on MLX, focused on reliable tool calling for coding agents. Up to 4× faster than Apple's MLX (mlx-lm) on the same weights.",
+    "author": "raullenchai",
+    "tags": [
+      "Python"
+    ],
+    "raw_data": {
+      "stars": 4190,
+      "forks": 445,
+      "language": "Python",
+      "open_issues": 26,
+      "updated_at": "2026-11-29T13:10:50Z",
+      "pushed_at": "2026-11-29T13:09:09Z"
+    },
+    "cluster_id": "bcd20358cdcb6c74",
+    "merged_sources": [
+      "GitHub"
+    ],
+    "merged_urls": [
+      "https://github.com/raullenchai/Rapid-MLX"
+    ],
+    "experiment": {
+      "can_test_free": true,
+      "confidence": "medium",
+      "options": [
+        {
+          "name": "GitHub repo (code + setup)",
+          "type": "github_repo",
+          "url": "https://github.com/raullenchai/Rapid-MLX",
+          "status": "available"
+        }
+      ],
+      "hardware": {
+        "label": "estimated",
+        "cpu": "POSSIBLE",
+        "ram8": "POSSIBLE",
+        "vram8": "POSSIBLE",
+        "vram16": "EASY",
+        "cloud_demo": "POSSIBLE",
+        "params_b": null
+      },
+      "note": ""
+    },
+    "importance_score": 47,
+    "importance_reasons": [
+      "Published in last 24h",
+      "Open-source",
+      "Free demo available"
+    ],
+    "importance_level": "NORMAL",
+    "trend_score": 46,
+    "trend_status": "RISING",
+    "trend_basis": "history-compared",
+    "ai": {
+      "summary_en": "raullenchai/Rapid-MLX (AGENT) via GitHub. Rapid-MLX is an open-source (Apache 2.0) OpenAI- and Anthropic-compatible LLM inference server for Apple Silicon, built on MLX, focused on reliable tool calling for coding agents. Up to 4× faster than Apple's MLX (mlx-lm",
+      "summary_ar": "رصد رادار الذكاء الاصطناعي: raullenchai/Rapid-MLX عبر GitHub. يمكن تجربته: GitHub repo (code + setup)",
+      "what": "raullenchai/Rapid-MLX — reported by GitHub.",
+      "why": "Categorized as AGENT with importance 47/100: Published in last 24h; Open-source; Free demo available",
+      "whats_new": "Rapid-MLX is an open-source (Apache 2.0) OpenAI- and Anthropic-compatible LLM inference server for Apple Silicon, built on MLX, focused on reliable tool calling for coding agents. Up to 4× faster than Apple's MLX (mlx-lm) on the same weights.",
+      "who": "AI builders, students, and content creators following open AI releases.",
+      "can_test": "GitHub repo (code + setup)",
+      "content_score": 53,
+      "content_formats": [
+        "LIVE TEST",
+        "TUTORIAL",
+        "SHORT",
+        "NEWS"
+      ],
+      "video_titles": [
+        "I tested raullenchai/Rapid-MLX so you don't have to",
+        "raullenchai/Rapid-MLX explained in 10 minutes",
+        "Is raullenchai/Rapid-MLX actually good? Honest test"
+      ],
+      "video_angles": [
+        "Potentially useful content angle: live first-test + honest verdict.",
+        "Potentially useful content angle: beginner-friendly setup walkthrough."
+      ],
+      "experiment_ideas": [
+        "Try the free option (GitHub repo (code + setup)) and record what breaks.",
+        "Compare against one well-known baseline on the same prompt."
+      ],
+      "creator_opportunity_score": 77,
+      "content_angle": "Hands-on look at raullenchai/Rapid-MLX: what it does, who it helps, and whether the free option works.",
+      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
+      "experiment_angle": "Run the free option (GitHub repo (code + setup)) on 3 fixed prompts and score the outputs.",
+      "tutorial_angle": "Beginner setup guide: from zero to first working result with raullenchai/Rapid-MLX.",
+      "comparison_angle": "raullenchai/Rapid-MLX vs the best-known alternative on the same task, same prompts.",
       "ai_model": "deterministic-skipped"
     }
   }
