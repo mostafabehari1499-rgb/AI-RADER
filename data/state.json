@@ -1,9 +1,10 @@
 {
-  "last_run": "2026-12-02T05:28:38+00:00",
+  "last_run": "2026-12-03T05:47:40+00:00",
   "notified_ids": [
     "0eca207836362547",
     "243139ca844eb900",
     "33d1964509bebd23",
+    "5322fa73dc282dcd",
     "55a7b1d2718bbd3d",
     "5ded0eae18819e88",
     "6d58e85a85ba4c1f",
@@ -20,1872 +21,12 @@
     "f19eed0f724e0041"
   ],
   "last_counts": {
-    "total": 293,
-    "unique": 292,
+    "total": 348,
+    "unique": 347,
     "duplicates": 1,
-    "sent": 0
+    "sent": 1
   },
   "history": {
-    "ece2d7f8738357e1": {
-      "first_seen": "2026-11-25T20:46:55+00:00",
-      "last_seen": "2026-11-25T20:46:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "9b46cf55239c9aa3": {
-      "first_seen": "2026-11-25T20:46:55+00:00",
-      "last_seen": "2026-11-25T20:46:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "c33894b2a718146e": {
-      "first_seen": "2026-11-25T20:46:55+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "74991772d3f436cd": {
-      "first_seen": "2026-11-25T20:46:55+00:00",
-      "last_seen": "2026-11-29T14:40:40+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "03c312a6e0be2550": {
-      "first_seen": "2026-11-25T20:46:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "2e5f7cf2b2e21960": {
-      "first_seen": "2026-11-25T20:46:55+00:00",
-      "last_seen": "2026-11-25T20:46:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "1496abd09aa6872c": {
-      "first_seen": "2026-11-25T20:46:55+00:00",
-      "last_seen": "2026-11-25T20:46:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "3e261ec46c155a7a": {
-      "first_seen": "2026-11-25T20:46:55+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "3c6989c4e881aebd": {
-      "first_seen": "2026-11-25T20:46:55+00:00",
-      "last_seen": "2026-11-27T05:38:29+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "d141ecac4aa90d36": {
-      "first_seen": "2026-11-25T20:46:55+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "f22dd7c1d692e7c4": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-12-01T08:00:30+00:00",
-      "metrics": {
-        "stars": 29198,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "4b2445de5dd6cf34": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-12-01T08:00:30+00:00",
-      "metrics": {
-        "stars": 30359,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "e680cf2570215345": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T22:40:43+00:00",
-      "metrics": {
-        "stars": 57039,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "595b5b3898418853": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-28T14:40:06+00:00",
-      "metrics": {
-        "stars": 31243,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "4334dd17e9c74279": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
-      "metrics": {
-        "stars": 28949,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "29710d74a57a2894": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 31458,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "59958c8085efe8d1": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 34496,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "dc4d24de2bededf6": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 24552,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "c15a2b1705a1b702": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T13:18:45+00:00",
-      "metrics": {
-        "stars": 7762,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "97f7f24aa48fccf1": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-28T22:16:59+00:00",
-      "metrics": {
-        "stars": 5058,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "382491d44c2f59b3": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-29T04:16:41+00:00",
-      "metrics": {
-        "stars": 8987,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "ebb5ff48f125e60a": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
-      "metrics": {
-        "stars": 3140,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "abe9bc01580f1eda": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
-      "metrics": {
-        "stars": 3519,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "c21f0052c6897e6b": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T13:18:45+00:00",
-      "metrics": {
-        "stars": 1525,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "a34bab9ccb261c0d": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 1049,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "0f68e85b2e07aa06": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-28T14:40:06+00:00",
-      "metrics": {
-        "stars": 2338,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "c3b1927eaf8d2c6f": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-28T14:40:06+00:00",
-      "metrics": {
-        "stars": 1335,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "d0b3bec7d7099a4c": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
-      "metrics": {
-        "stars": 2727,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "46f1aae51c8e01f9": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-27T05:38:29+00:00",
-      "metrics": {
-        "stars": 4642,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "7067facbe3075ad0": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 3817,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "f9dbe20185017248": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 1051,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "42b38394dd2f69a1": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-28T22:16:59+00:00",
-      "metrics": {
-        "stars": 1683,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "e81781e01fd41739": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
-      "metrics": {
-        "stars": 2026,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "08f31517a7220a58": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-29T22:19:44+00:00",
-      "metrics": {
-        "stars": 1204,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "1825e2e5d7cf9a41": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T13:18:45+00:00",
-      "metrics": {
-        "stars": 1072,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "3df212c170b2abca": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
-      "metrics": {
-        "stars": 337,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "6ed605d84be8958d": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 589,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "d03c3b409042e927": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-12-01T08:00:30+00:00",
-      "metrics": {
-        "stars": 876,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "d43e6447011edc75": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-30T17:37:41+00:00",
-      "metrics": {
-        "stars": 820,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "6a110f44359c2595": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
-      "metrics": {
-        "stars": 587,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "1f5b07650752206e": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 339,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "30cd062d758d707d": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-12-01T08:00:30+00:00",
-      "metrics": {
-        "stars": 882,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "71bfd7c3a70bb565": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 342,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "7e912df058b5b08e": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
-      "metrics": {
-        "stars": 478,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "70265893ed1fa00e": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "25f56d656ae8d0e0": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 119,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "31cdab943615a296": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 117,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "f66143e61a2d3f49": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 135,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "e39bd04b36ba564d": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T13:18:45+00:00",
-      "metrics": {
-        "stars": 155,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "b85017296532eaaa": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 473,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "9ca60f0472b464a7": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "b26e526744a26948": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "9fc1f3216e19dadc": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 523,
-        "likes": 1,
-        "sources": 1
-      }
-    },
-    "6ba5516926eaf353": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 734,
-        "likes": 122,
-        "sources": 1
-      }
-    },
-    "3889349523d29a7a": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 567,
-        "likes": 42,
-        "sources": 1
-      }
-    },
-    "1553a8c59fc1b755": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T13:18:45+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "7e20546e93d3a9e9": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "436aa0787cf4ceaf": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "28769899150dfc17": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "b6a806e9b290ba02": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "99140b907a2fecf2": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "186279f6498c8fec": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "97f349f01ac118a4": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "835b6cad67867c96": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "a3722220e1a5afd8": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "179ed3feb6ffc42b": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "11959e888edf368f": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "24eedc8d09c1579a": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "61131f3098582baa": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "a376d857ed4e512f": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 1,
-        "sources": 1
-      }
-    },
-    "57d659e6e72e1ca2": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "40afe80196ccb013": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "b616c66f17adc8a1": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 1,
-        "sources": 1
-      }
-    },
-    "d326c29ebbe50d27": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "20959e51e334a501": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-28T22:16:59+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "448cadccc26e468e": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 1,
-        "sources": 1
-      }
-    },
-    "1c98398b1a8ab751": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T22:40:43+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "5a5375dd812acda6": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "e69b838dd4b03caf": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "345e95be34f44c00": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 1,
-        "sources": 1
-      }
-    },
-    "a73e0458f7629d0c": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 3,
-        "likes": 1,
-        "sources": 1
-      }
-    },
-    "e7b9cd7bda9386b0": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 5,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "c26cf07ce92d848d": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 5,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "bff9fc7bac41b009": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 7,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "ecd26859fe386c81": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 22,
-        "likes": 27,
-        "sources": 1
-      }
-    },
-    "0485b7d4ab47e02c": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T22:40:43+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 67,
-        "likes": 4,
-        "sources": 1
-      }
-    },
-    "bf8f0ffc1fec3a1c": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 5,
-        "likes": 1,
-        "sources": 1
-      }
-    },
-    "e18dad954736df15": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 3,
-        "likes": 2,
-        "sources": 1
-      }
-    },
-    "e6f9da0031b7db47": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 6,
-        "likes": 2,
-        "sources": 1
-      }
-    },
-    "5140fba05dff5670": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 5,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "a7b65db0d7665ba7": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 12,
-        "likes": 2,
-        "sources": 1
-      }
-    },
-    "f5cbd8a1894e2630": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 87,
-        "likes": 11,
-        "sources": 1
-      }
-    },
-    "ec27a4955177e1f0": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 140,
-        "likes": 24,
-        "sources": 1
-      }
-    },
-    "b3a3e1231e25bb74": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 11,
-        "likes": 1,
-        "sources": 1
-      }
-    },
-    "1462dbf8b6ad0177": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 373,
-        "likes": 63,
-        "sources": 1
-      }
-    },
-    "da1052070eb835ac": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 6,
-        "likes": 1,
-        "sources": 1
-      }
-    },
-    "501aa9bce4cb4617": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 271,
-        "likes": 49,
-        "sources": 1
-      }
-    },
-    "15cfc15e82bbb10a": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 8,
-        "likes": 1,
-        "sources": 1
-      }
-    },
-    "cda39a4701707348": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 67,
-        "likes": 20,
-        "sources": 1
-      }
-    },
-    "bfc572b6ea2d0a68": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 23,
-        "likes": 4,
-        "sources": 1
-      }
-    },
-    "b9ea5abf7ed1fb2d": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 353,
-        "likes": 62,
-        "sources": 1
-      }
-    },
-    "cd6a072c9864e972": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 15,
-        "likes": 2,
-        "sources": 1
-      }
-    },
-    "cbefcf28334e8f07": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "1356bf47bf006255": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "7f3399932cb37918": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "8d4a93d5dde33b72": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "6c10f2fe41e0f315": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "79c11293d3571048": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "480ef86545b26f42": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "239b9801c0dad422": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "3ad1378bb616922a": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "2b0d1f0bb7e12df2": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "9cbe276f102fcbb3": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "c319a76835315b85": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "659ffbf3de839306": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "593d79f75beae6b7": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "102151386ab17161": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "54494b048c9a4aea": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "afe9ba3c8c4a6450": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "1816b2db7579cc8d": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "d469b5de452c6820": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "f80a5468186475ac": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "d3de4e8c2c8b3fb2": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "44864b22c425831b": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "97c5c449026492bb": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "4b24686867945657": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "394c1c9c26ff888c": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "f4b696c482e8e479": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "f4190e04542834e0": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "7f68a104ef1ab50d": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "7a34a4b8d878b41a": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "0d62bd848c6fc810": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "e280f616223cfa6e": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "bb63ec7ebc0669c1": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "2ae5e4638e276227": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "bc3a8f8a5a35cdc0": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "47cf01f07c4f2795": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "0f1db283ca436a4d": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "356299154b156396": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "de066901a6301e96": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "493551fdf3a0fc92": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "065e0de82cd46ebb": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "4b2c0a75bc5d00b0": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "a050ef74d0494954": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "7d0999c4eba7a3f6": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "c0861373ed2c9c64": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "7b463c88fbab7e7d": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "0c7fb2e473cdbb65": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "f1ad1b321a094df5": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "e4a5c30c2b907a7c": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "25e432e492d01ace": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "3cdbe1c2d856931f": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "6f8faaf21d04aff4": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "babbe5a9a8d9f715": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "22e6afa985cdaa02": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "831ccad4b6fef767": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "b319103432e1ac15": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "5b50d48017b9e565": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "482bd3b6369bfa44": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "664f69d23f382c72": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "b1f31f960b89f6b5": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "77c112558637782a": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "56b58aead7f569a4": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "83ff8faf8cde4b3a": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "6dcdc8d2de8829c4": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "fc995d2c5baeae75": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "c81f06bfb1fc3dff": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "27baabe44006b09e": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "ea6a1c40b5eb4489": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "ef32de449f497d7c": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "1ae832953d3a1006": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "d14ba661244d36e8": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "4f796401aa826832": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "b1d5e802dbb604e3": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "0f860d448fac7c54": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "2030de5184209944": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "cb709f7336c941a5": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T03:49:55+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "a665d74a617b492d": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "caf8ce846ad9d606": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-29T22:19:44+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "9af4e13533a87480": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-11-26T22:40:43+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "4150f70e17527d17": {
-      "first_seen": "2026-11-26T03:49:55+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
-      "metrics": {
-        "stars": 0,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "bfc8d8e538cf3fa4": {
-      "first_seen": "2026-11-26T13:18:45+00:00",
-      "last_seen": "2026-12-01T08:00:30+00:00",
-      "metrics": {
-        "stars": 150220,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "55a7b1d2718bbd3d": {
-      "first_seen": "2026-11-26T13:18:45+00:00",
-      "last_seen": "2026-11-26T13:18:45+00:00",
-      "metrics": {
-        "stars": 129142,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "cb43801e6e228815": {
-      "first_seen": "2026-11-26T13:18:45+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
-      "metrics": {
-        "stars": 94718,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "6eeef4d3ef60122a": {
-      "first_seen": "2026-11-26T13:18:45+00:00",
-      "last_seen": "2026-12-01T08:00:30+00:00",
-      "metrics": {
-        "stars": 31961,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
-    "f8d10f3d576b0022": {
-      "first_seen": "2026-11-26T13:18:45+00:00",
-      "last_seen": "2026-11-26T13:18:45+00:00",
-      "metrics": {
-        "stars": 23315,
-        "downloads": 0,
-        "likes": 0,
-        "sources": 1
-      }
-    },
     "5441b4a35a70fe54": {
       "first_seen": "2026-11-26T13:18:45+00:00",
       "last_seen": "2026-11-26T13:18:45+00:00",
@@ -1898,9 +39,9 @@
     },
     "0b105b274929589d": {
       "first_seen": "2026-11-26T13:18:45+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 44513,
+        "stars": 45039,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -1908,9 +49,9 @@
     },
     "64c932b951a63d75": {
       "first_seen": "2026-11-26T13:18:45+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 31077,
+        "stars": 31101,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -2058,9 +199,9 @@
     },
     "7a0d3714d6f73fba": {
       "first_seen": "2026-11-26T13:18:45+00:00",
-      "last_seen": "2026-12-01T08:00:30+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 541,
+        "stars": 548,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -3448,9 +1589,9 @@
     },
     "93d21b4d3b9c81a8": {
       "first_seen": "2026-11-26T22:40:43+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 157058,
+        "stars": 157076,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -3458,9 +1599,9 @@
     },
     "f019a4c01fdc73de": {
       "first_seen": "2026-11-26T22:40:43+00:00",
-      "last_seen": "2026-11-26T22:40:43+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 21763,
+        "stars": 21800,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -3528,9 +1669,9 @@
     },
     "d9b2bf77c6a64257": {
       "first_seen": "2026-11-26T22:40:43+00:00",
-      "last_seen": "2026-11-30T17:37:41+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 6898,
+        "stars": 6923,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -3568,9 +1709,9 @@
     },
     "362b564eebe715d4": {
       "first_seen": "2026-11-26T22:40:43+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 6978,
+        "stars": 7020,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -3588,9 +1729,9 @@
     },
     "7bf3e06315fcbc77": {
       "first_seen": "2026-11-26T22:40:43+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 13451,
+        "stars": 13805,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -3598,9 +1739,9 @@
     },
     "27a8e3fe84c6832b": {
       "first_seen": "2026-11-26T22:40:43+00:00",
-      "last_seen": "2026-12-01T08:00:30+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 10473,
+        "stars": 10850,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -3648,9 +1789,9 @@
     },
     "6395ce9effc0821d": {
       "first_seen": "2026-11-26T22:40:43+00:00",
-      "last_seen": "2026-11-29T14:40:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 6581,
+        "stars": 6624,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -3798,9 +1939,9 @@
     },
     "f9135b18ccc2e0f6": {
       "first_seen": "2026-11-26T22:40:43+00:00",
-      "last_seen": "2026-11-26T22:40:43+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 400,
+        "stars": 455,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -3838,9 +1979,9 @@
     },
     "bebdebb63664c938": {
       "first_seen": "2026-11-26T22:40:43+00:00",
-      "last_seen": "2026-11-26T22:40:43+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 196,
+        "stars": 236,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -3898,7 +2039,7 @@
     },
     "f404128cdb60a36b": {
       "first_seen": "2026-11-26T22:40:43+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -4488,7 +2629,7 @@
     },
     "a1359f23454ac018": {
       "first_seen": "2026-11-26T22:40:43+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -4498,7 +2639,7 @@
     },
     "e76fc86f0e55316e": {
       "first_seen": "2026-11-26T22:40:43+00:00",
-      "last_seen": "2026-12-01T08:00:30+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -4538,7 +2679,7 @@
     },
     "5d50e2de2acdba96": {
       "first_seen": "2026-11-26T22:40:43+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -4558,7 +2699,7 @@
     },
     "4184982dd3f923ca": {
       "first_seen": "2026-11-26T22:40:43+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -4568,9 +2709,9 @@
     },
     "5ded0eae18819e88": {
       "first_seen": "2026-11-27T05:38:29+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 120445,
+        "stars": 121077,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -4638,9 +2779,9 @@
     },
     "398777235da3241b": {
       "first_seen": "2026-11-27T05:38:29+00:00",
-      "last_seen": "2026-11-30T17:37:41+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 9265,
+        "stars": 9648,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -4718,9 +2859,9 @@
     },
     "96559e31e638d160": {
       "first_seen": "2026-11-27T05:38:29+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 4654,
+        "stars": 5013,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -4848,9 +2989,9 @@
     },
     "3c5bade7686550c5": {
       "first_seen": "2026-11-27T05:38:29+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 845,
+        "stars": 849,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -4928,9 +3069,9 @@
     },
     "a783da9140f3bfe9": {
       "first_seen": "2026-11-27T05:38:29+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 380,
+        "stars": 381,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -5598,7 +3739,7 @@
     },
     "f4e0902fd1eafb97": {
       "first_seen": "2026-11-27T05:38:29+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -5608,7 +3749,7 @@
     },
     "d06d322544337b1f": {
       "first_seen": "2026-11-27T05:38:29+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -5658,7 +3799,7 @@
     },
     "f408feb0dd2a4850": {
       "first_seen": "2026-11-27T05:38:29+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -5678,7 +3819,7 @@
     },
     "d2171168b031097d": {
       "first_seen": "2026-11-27T05:38:29+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -5758,9 +3899,9 @@
     },
     "b67fa8168752444c": {
       "first_seen": "2026-11-27T15:44:26+00:00",
-      "last_seen": "2026-12-01T08:00:30+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 10134,
+        "stars": 10174,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -5798,9 +3939,9 @@
     },
     "2cf4017ff65e17a2": {
       "first_seen": "2026-11-27T15:44:26+00:00",
-      "last_seen": "2026-12-01T08:00:30+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 7273,
+        "stars": 7191,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -5808,9 +3949,9 @@
     },
     "2d8756d68814cbfe": {
       "first_seen": "2026-11-27T15:44:26+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 10893,
+        "stars": 10939,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -5858,9 +3999,9 @@
     },
     "5fde80b7574dbda9": {
       "first_seen": "2026-11-27T15:44:26+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 13503,
+        "stars": 13641,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -6628,7 +4769,7 @@
     },
     "73f2f5bad83c998c": {
       "first_seen": "2026-11-27T15:44:26+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -6718,7 +4859,7 @@
     },
     "db8f589f745fd07b": {
       "first_seen": "2026-11-27T15:44:26+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -6748,71 +4889,71 @@
     },
     "75f9cafa15a6a2a5": {
       "first_seen": "2026-11-27T15:44:26+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
-        "likes": 16604,
+        "likes": 16556,
         "sources": 1
       }
     },
     "6d66af263e2456c9": {
       "first_seen": "2026-11-27T15:44:26+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
-        "likes": 14179,
+        "likes": 14166,
         "sources": 1
       }
     },
     "dec2b82eee587487": {
       "first_seen": "2026-11-27T15:44:26+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
-        "likes": 11344,
+        "likes": 11341,
         "sources": 1
       }
     },
     "8db57495d989053d": {
       "first_seen": "2026-11-27T15:44:26+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
-        "likes": 10231,
+        "likes": 10224,
         "sources": 1
       }
     },
     "d4daa85ce9f87151": {
       "first_seen": "2026-11-27T15:44:26+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
-        "likes": 9589,
+        "likes": 9584,
         "sources": 1
       }
     },
     "1c8597a4c2bdc3b1": {
       "first_seen": "2026-11-27T15:44:26+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
-        "likes": 7801,
+        "likes": 7790,
         "sources": 1
       }
     },
     "22afd6078a3252a4": {
       "first_seen": "2026-11-27T15:44:26+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
-        "likes": 5757,
+        "likes": 5752,
         "sources": 1
       }
     },
@@ -6868,9 +5009,9 @@
     },
     "51807d828e01fcaa": {
       "first_seen": "2026-11-27T23:48:19+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 47747,
+        "stars": 47774,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -6908,9 +5049,9 @@
     },
     "0455cc60d8a2324d": {
       "first_seen": "2026-11-27T23:48:19+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 5667,
+        "stars": 5771,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -6918,9 +5059,9 @@
     },
     "e150f46752fea654": {
       "first_seen": "2026-11-27T23:48:19+00:00",
-      "last_seen": "2026-11-29T22:19:44+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 16948,
+        "stars": 17098,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -6928,9 +5069,9 @@
     },
     "6da0d33a38eff46a": {
       "first_seen": "2026-11-27T23:48:19+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 6030,
+        "stars": 6043,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -6988,9 +5129,9 @@
     },
     "d03bf9b4f80379a9": {
       "first_seen": "2026-11-27T23:48:19+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 2143,
+        "stars": 2146,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -7088,9 +5229,9 @@
     },
     "d007e2b52c716b78": {
       "first_seen": "2026-11-27T23:48:19+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 227,
+        "stars": 229,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -7098,7 +5239,7 @@
     },
     "72fee741fe096b2a": {
       "first_seen": "2026-11-27T23:48:19+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 305,
         "downloads": 0,
@@ -7108,9 +5249,9 @@
     },
     "658d2a43e572e279": {
       "first_seen": "2026-11-27T23:48:19+00:00",
-      "last_seen": "2026-11-29T22:19:44+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 275,
+        "stars": 316,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -7168,9 +5309,9 @@
     },
     "014d850d313df037": {
       "first_seen": "2026-11-27T23:48:19+00:00",
-      "last_seen": "2026-11-30T17:37:41+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 1000,
+        "stars": 1020,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -7948,9 +6089,9 @@
     },
     "119c74ef0c27b75b": {
       "first_seen": "2026-11-28T05:15:41+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 9688,
+        "stars": 9698,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -7978,9 +6119,9 @@
     },
     "d5e30ce3d826094c": {
       "first_seen": "2026-11-28T05:15:41+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 5770,
+        "stars": 5914,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -7988,9 +6129,9 @@
     },
     "abf51163b195fd65": {
       "first_seen": "2026-11-28T05:15:41+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 5239,
+        "stars": 5250,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -8088,9 +6229,9 @@
     },
     "7950f821e5291cac": {
       "first_seen": "2026-11-28T05:15:41+00:00",
-      "last_seen": "2026-11-29T22:19:44+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 3395,
+        "stars": 3402,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -8138,9 +6279,9 @@
     },
     "d5f202e99c56c0b8": {
       "first_seen": "2026-11-28T05:15:41+00:00",
-      "last_seen": "2026-11-30T17:37:41+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 622,
+        "stars": 645,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -8248,9 +6389,9 @@
     },
     "964ebf5330804032": {
       "first_seen": "2026-11-28T05:15:41+00:00",
-      "last_seen": "2026-11-28T14:40:06+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 811,
+        "stars": 810,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -8268,9 +6409,9 @@
     },
     "1986f5bbbd6b09e8": {
       "first_seen": "2026-11-28T05:15:41+00:00",
-      "last_seen": "2026-11-28T05:15:41+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 820,
+        "stars": 845,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -8428,10 +6569,10 @@
     },
     "b805b40554263209": {
       "first_seen": "2026-11-28T05:15:41+00:00",
-      "last_seen": "2026-11-28T05:15:41+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
-        "downloads": 170,
+        "downloads": 0,
         "likes": 0,
         "sources": 1
       }
@@ -8968,81 +7109,81 @@
     },
     "5b73f5942ff6ca73": {
       "first_seen": "2026-11-28T05:15:41+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
-        "likes": 5463,
+        "likes": 5454,
         "sources": 1
       }
     },
     "b80644d35ddfe868": {
       "first_seen": "2026-11-28T05:15:41+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
-        "likes": 5170,
+        "likes": 5171,
         "sources": 1
       }
     },
     "688a2abcdd8f158d": {
       "first_seen": "2026-11-28T05:15:41+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
-        "likes": 5120,
+        "likes": 5117,
         "sources": 1
       }
     },
     "e8e984fb6c1b8fd0": {
       "first_seen": "2026-11-28T05:15:41+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
-        "likes": 5047,
+        "likes": 5042,
         "sources": 1
       }
     },
     "c4e2d8d7404d4370": {
       "first_seen": "2026-11-28T05:15:41+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
-        "likes": 4771,
+        "likes": 4769,
         "sources": 1
       }
     },
     "8090b1fa6477473a": {
       "first_seen": "2026-11-28T05:15:41+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
-        "likes": 4302,
+        "likes": 4297,
         "sources": 1
       }
     },
     "be948e4f4524a9cb": {
       "first_seen": "2026-11-28T05:15:41+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
-        "likes": 4167,
+        "likes": 4160,
         "sources": 1
       }
     },
     "8779758295c8e7b1": {
       "first_seen": "2026-11-28T05:15:41+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
-        "likes": 3970,
+        "likes": 3894,
         "sources": 1
       }
     },
@@ -9098,9 +7239,9 @@
     },
     "bb25f6526c21af9d": {
       "first_seen": "2026-11-28T14:40:06+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 30249,
+        "stars": 30255,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -9118,9 +7259,9 @@
     },
     "a865b46c535c3a1f": {
       "first_seen": "2026-11-28T14:40:06+00:00",
-      "last_seen": "2026-12-01T08:00:30+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 37141,
+        "stars": 37462,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -9148,9 +7289,9 @@
     },
     "ab5c23b13e212f64": {
       "first_seen": "2026-11-28T14:40:06+00:00",
-      "last_seen": "2026-12-01T08:00:30+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 36544,
+        "stars": 36877,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -9168,9 +7309,9 @@
     },
     "1c06b5bf76f88937": {
       "first_seen": "2026-11-28T14:40:06+00:00",
-      "last_seen": "2026-11-30T17:37:41+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 17739,
+        "stars": 17751,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -9198,9 +7339,9 @@
     },
     "833333ed0f4723f5": {
       "first_seen": "2026-11-28T14:40:06+00:00",
-      "last_seen": "2026-11-30T17:37:41+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 9632,
+        "stars": 10685,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -9298,9 +7439,9 @@
     },
     "d651f12c0ee5cd3f": {
       "first_seen": "2026-11-28T14:40:06+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 4261,
+        "stars": 4862,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -10328,9 +8469,9 @@
     },
     "24b40218cc20be50": {
       "first_seen": "2026-11-28T22:16:59+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 18805,
+        "stars": 18809,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -10368,9 +8509,9 @@
     },
     "81e62e202953bbda": {
       "first_seen": "2026-11-28T22:16:59+00:00",
-      "last_seen": "2026-11-28T22:16:59+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 1532,
+        "stars": 1534,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -11328,9 +9469,9 @@
     },
     "af1c79fb59b2f172": {
       "first_seen": "2026-11-29T04:16:41+00:00",
-      "last_seen": "2026-11-29T22:19:44+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 4251,
+        "stars": 4284,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -11538,9 +9679,9 @@
     },
     "b9b9ae3bb9cc78ef": {
       "first_seen": "2026-11-29T04:16:41+00:00",
-      "last_seen": "2026-11-29T04:16:41+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 252,
+        "stars": 255,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -12198,9 +10339,9 @@
     },
     "5d4ea9f77a044899": {
       "first_seen": "2026-11-29T14:40:40+00:00",
-      "last_seen": "2026-12-01T08:00:30+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 47796,
+        "stars": 47878,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -12228,9 +10369,9 @@
     },
     "7250aa1785fb0905": {
       "first_seen": "2026-11-29T14:40:40+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 94252,
+        "stars": 94904,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -12238,9 +10379,9 @@
     },
     "71e0e751ef854d35": {
       "first_seen": "2026-11-29T14:40:40+00:00",
-      "last_seen": "2026-12-01T08:00:30+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 22494,
+        "stars": 22513,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -12268,9 +10409,9 @@
     },
     "4f1b948bd2ab347e": {
       "first_seen": "2026-11-29T14:40:40+00:00",
-      "last_seen": "2026-11-29T14:40:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 1073,
+        "stars": 1075,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -12458,7 +10599,7 @@
     },
     "e45620950867b7a9": {
       "first_seen": "2026-11-29T14:40:40+00:00",
-      "last_seen": "2026-12-01T08:00:30+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 392,
         "downloads": 0,
@@ -12598,7 +10739,7 @@
     },
     "a31f859afc072059": {
       "first_seen": "2026-11-29T14:40:40+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -13278,7 +11419,7 @@
     },
     "11f237993598e5e1": {
       "first_seen": "2026-11-29T14:40:40+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -13288,7 +11429,7 @@
     },
     "7fa3c34772c9feab": {
       "first_seen": "2026-11-29T14:40:40+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -13328,9 +11469,9 @@
     },
     "8ef0c68c016994d0": {
       "first_seen": "2026-11-29T22:19:44+00:00",
-      "last_seen": "2026-11-30T17:37:41+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 29021,
+        "stars": 29070,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -13388,9 +11529,9 @@
     },
     "ae8415dab496d4ff": {
       "first_seen": "2026-11-29T22:19:44+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 10981,
+        "stars": 10986,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -13398,9 +11539,9 @@
     },
     "964c27a889386458": {
       "first_seen": "2026-11-29T22:19:44+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 81292,
+        "stars": 81410,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -13668,7 +11809,7 @@
     },
     "4fc9eda4c0ce4a64": {
       "first_seen": "2026-11-29T22:19:44+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 107,
         "downloads": 0,
@@ -14378,7 +12519,7 @@
     },
     "837258c17b4164a1": {
       "first_seen": "2026-11-29T22:19:44+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -15148,7 +13289,7 @@
     },
     "f6d566b7154a9d22": {
       "first_seen": "2026-11-30T04:50:31+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -15168,9 +13309,9 @@
     },
     "1d9ba84f50537976": {
       "first_seen": "2026-11-30T17:37:41+00:00",
-      "last_seen": "2026-11-30T17:37:41+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 91418,
+        "stars": 91891,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -15268,9 +13409,9 @@
     },
     "bcd31d41d538dfa2": {
       "first_seen": "2026-11-30T17:37:41+00:00",
-      "last_seen": "2026-11-30T17:37:41+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 18338,
+        "stars": 18343,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -15298,9 +13439,9 @@
     },
     "c81b110a8542af57": {
       "first_seen": "2026-11-30T17:37:41+00:00",
-      "last_seen": "2026-11-30T17:37:41+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 3433,
+        "stars": 3438,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -15328,9 +13469,9 @@
     },
     "ed1979cfb2147b43": {
       "first_seen": "2026-11-30T17:37:41+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 4499,
+        "stars": 4502,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -15678,7 +13819,7 @@
     },
     "152b6dbfbb19f171": {
       "first_seen": "2026-11-30T17:37:41+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -15708,7 +13849,7 @@
     },
     "7b4e00c1c2794bbc": {
       "first_seen": "2026-11-30T17:37:41+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -15758,7 +13899,7 @@
     },
     "4258b4a7840b55f0": {
       "first_seen": "2026-11-30T17:37:41+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -15768,7 +13909,7 @@
     },
     "afb8d03a7f532470": {
       "first_seen": "2026-11-30T17:37:41+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -15958,7 +14099,7 @@
     },
     "cb742b50977d5cd3": {
       "first_seen": "2026-11-30T17:37:41+00:00",
-      "last_seen": "2026-11-30T17:37:41+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -16068,7 +14209,7 @@
     },
     "190d7accb466b4ca": {
       "first_seen": "2026-11-30T17:37:41+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -16218,7 +14359,7 @@
     },
     "1d3948ee41186cc8": {
       "first_seen": "2026-11-30T17:37:41+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -16228,7 +14369,7 @@
     },
     "f741a643dbaf40c1": {
       "first_seen": "2026-11-30T17:37:41+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -16238,7 +14379,7 @@
     },
     "9d2a6843d7da05d7": {
       "first_seen": "2026-11-30T17:37:41+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -16918,9 +15059,9 @@
     },
     "a4f2d2d1855edb90": {
       "first_seen": "2026-12-01T08:00:30+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 188251,
+        "stars": 188254,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -16928,9 +15069,9 @@
     },
     "258174d1184b1e7c": {
       "first_seen": "2026-12-01T08:00:30+00:00",
-      "last_seen": "2026-12-01T08:00:30+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 23822,
+        "stars": 23855,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -16938,9 +15079,9 @@
     },
     "23a3b12a3e967618": {
       "first_seen": "2026-12-01T08:00:30+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 22186,
+        "stars": 22199,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -16948,9 +15089,9 @@
     },
     "0bc3b810d68d0c62": {
       "first_seen": "2026-12-01T08:00:30+00:00",
-      "last_seen": "2026-12-01T08:00:30+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 36973,
+        "stars": 37091,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -17018,9 +15159,9 @@
     },
     "2525b302960593cf": {
       "first_seen": "2026-12-01T08:00:30+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 6670,
+        "stars": 6675,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -17028,9 +15169,9 @@
     },
     "5cecc71877cd1d0a": {
       "first_seen": "2026-12-01T08:00:30+00:00",
-      "last_seen": "2026-12-01T08:00:30+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 8980,
+        "stars": 9008,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -17258,9 +15399,9 @@
     },
     "8ec226916e9e643b": {
       "first_seen": "2026-12-01T08:00:30+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 262,
+        "stars": 265,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -17288,9 +15429,9 @@
     },
     "095695946109e778": {
       "first_seen": "2026-12-01T08:00:30+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 377,
+        "stars": 378,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -17328,9 +15469,9 @@
     },
     "dac5d0ca3922b5e6": {
       "first_seen": "2026-12-01T08:00:30+00:00",
-      "last_seen": "2026-12-01T08:00:30+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 947,
+        "stars": 1123,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -17348,9 +15489,9 @@
     },
     "4791823db85432f3": {
       "first_seen": "2026-12-01T08:00:30+00:00",
-      "last_seen": "2026-12-01T08:00:30+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 109,
+        "stars": 148,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -17388,9 +15529,9 @@
     },
     "f19e2499cdb830c6": {
       "first_seen": "2026-12-01T08:00:30+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 528,
+        "stars": 534,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -17468,7 +15609,7 @@
     },
     "9e3f5e0c8030a57f": {
       "first_seen": "2026-12-01T08:00:30+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -17478,7 +15619,7 @@
     },
     "5ad8a4f0007a110e": {
       "first_seen": "2026-12-01T08:00:30+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -17488,7 +15629,7 @@
     },
     "7ecdb3a95fc6d446": {
       "first_seen": "2026-12-01T08:00:30+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -17508,7 +15649,7 @@
     },
     "dfad554e414d90c6": {
       "first_seen": "2026-12-01T08:00:30+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -17518,7 +15659,7 @@
     },
     "d9a890e1246b5374": {
       "first_seen": "2026-12-01T08:00:30+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -17528,7 +15669,7 @@
     },
     "97d0a404c81e92a2": {
       "first_seen": "2026-12-01T08:00:30+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -17658,7 +15799,7 @@
     },
     "9269401ade65daa8": {
       "first_seen": "2026-12-01T08:00:30+00:00",
-      "last_seen": "2026-12-01T08:00:30+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -17978,7 +16119,7 @@
     },
     "f84967100da59a39": {
       "first_seen": "2026-12-01T08:00:30+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -18628,7 +16769,7 @@
     },
     "239439f6deb7303d": {
       "first_seen": "2026-12-01T08:00:30+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -18658,7 +16799,7 @@
     },
     "8a11d68e1116fe46": {
       "first_seen": "2026-12-01T08:00:30+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -18668,7 +16809,7 @@
     },
     "ad38b3470325432c": {
       "first_seen": "2026-12-01T08:00:30+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -18678,7 +16819,7 @@
     },
     "1c765b33944a9d65": {
       "first_seen": "2026-12-01T08:00:30+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -18728,7 +16869,7 @@
     },
     "5391a0220ba6a118": {
       "first_seen": "2026-12-01T08:00:30+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -18818,9 +16959,9 @@
     },
     "0626cf7653885e12": {
       "first_seen": "2026-12-02T05:28:38+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 9346,
+        "stars": 9366,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -18878,9 +17019,9 @@
     },
     "d1530489ff5d1ff6": {
       "first_seen": "2026-12-02T05:28:38+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 1243,
+        "stars": 1244,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -18918,9 +17059,9 @@
     },
     "d063e32409d71e02": {
       "first_seen": "2026-12-02T05:28:38+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 1054,
+        "stars": 1059,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -19018,7 +17159,7 @@
     },
     "db841650a3f70a31": {
       "first_seen": "2026-12-02T05:28:38+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 613,
         "downloads": 0,
@@ -19068,9 +17209,9 @@
     },
     "c3204ed111de001f": {
       "first_seen": "2026-12-02T05:28:38+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 279,
+        "stars": 281,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -19088,9 +17229,9 @@
     },
     "5fc28f908e66e15e": {
       "first_seen": "2026-12-02T05:28:38+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 484,
+        "stars": 485,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -19118,9 +17259,9 @@
     },
     "19c583a6089baa4b": {
       "first_seen": "2026-12-02T05:28:38+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 2723,
+        "stars": 2725,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -19138,9 +17279,9 @@
     },
     "bc765dd5003266ac": {
       "first_seen": "2026-12-02T05:28:38+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
-        "stars": 146,
+        "stars": 180,
         "downloads": 0,
         "likes": 0,
         "sources": 1
@@ -19158,7 +17299,7 @@
     },
     "5ab2489cc93a6562": {
       "first_seen": "2026-12-02T05:28:38+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 444,
         "downloads": 0,
@@ -19228,7 +17369,7 @@
     },
     "d904bd8dd0bcc40e": {
       "first_seen": "2026-12-02T05:28:38+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -19248,7 +17389,7 @@
     },
     "b6e93fbfdeb7f678": {
       "first_seen": "2026-12-02T05:28:38+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -19268,7 +17409,7 @@
     },
     "a1b5d7e109ff979e": {
       "first_seen": "2026-12-02T05:28:38+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -19278,7 +17419,7 @@
     },
     "a3e482c75d48a58a": {
       "first_seen": "2026-12-02T05:28:38+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -19288,7 +17429,7 @@
     },
     "987ab1b7c22d37bf": {
       "first_seen": "2026-12-02T05:28:38+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -19368,10 +17509,10 @@
     },
     "b4f62c17c537e88d": {
       "first_seen": "2026-12-02T05:28:38+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
-        "downloads": 0,
+        "downloads": 356,
         "likes": 1,
         "sources": 1
       }
@@ -19528,7 +17669,7 @@
     },
     "120fec60f40e2a5d": {
       "first_seen": "2026-12-02T05:28:38+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -19538,7 +17679,7 @@
     },
     "bb6995541ed9fbbb": {
       "first_seen": "2026-12-02T05:28:38+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -19778,7 +17919,7 @@
     },
     "343e7c89ff35d724": {
       "first_seen": "2026-12-02T05:28:38+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -19948,7 +18089,7 @@
     },
     "d1b7e6f616f036a4": {
       "first_seen": "2026-12-02T05:28:38+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -19968,7 +18109,7 @@
     },
     "2d020893ddc362db": {
       "first_seen": "2026-12-02T05:28:38+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -19978,7 +18119,7 @@
     },
     "536d6c4757dff9e8": {
       "first_seen": "2026-12-02T05:28:38+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -19988,7 +18129,7 @@
     },
     "71945f55f56f2946": {
       "first_seen": "2026-12-02T05:28:38+00:00",
-      "last_seen": "2026-12-02T05:28:38+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
       "metrics": {
         "stars": 0,
         "downloads": 0,
@@ -20025,6 +18166,1866 @@
         "likes": 0,
         "sources": 1
       }
+    },
+    "5322fa73dc282dcd": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 122220,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "f19eed0f724e0041": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 124747,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "12b97c9de76ee1ef": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 71528,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "14921453914f7dfe": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 29058,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "f06be5c83a47a8f2": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 28613,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "21f7954ef67738c6": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 81593,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "c273b2f7b65f73f8": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 7415,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "02b7c9c2b8eff348": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 6677,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "7468af90733561c2": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 5947,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "a0829bd38f9bbf4c": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 5574,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "ec766cc6cd749f56": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 2876,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "afadb37a73a36ee3": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 1429,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "8bffbed1b504a110": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 1269,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "fb346e482422e920": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 3853,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "6c29336e84a2414c": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 2790,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "9e98e98a31224a9a": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 2932,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "6fabe4df5e729932": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 2176,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "ad012a890c9368ca": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 1466,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "2b47cd0e8b42a130": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 1759,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "d429f819fe76ed03": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 752,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "2b7a00fce5f101ff": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 625,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "84e6a48d560946ce": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 532,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "af11377c62c42491": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 623,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "e31caaa69c5fbec3": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 295,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "a76a1ecdc0ddc157": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 665,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "bf56606c6a4ae9eb": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 537,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "e52bc629e2717e93": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 378,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "6868e133336a3fbe": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 593,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "0224d79c142be877": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 919,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "fc28d839f5e87671": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 847,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "6fb0fa29186bc49f": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 659,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "bd204da8cef66326": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 672,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "bb49979d82e04a3e": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 339,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "87f0a0e0cefbe24c": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "cd9f5dfac2175c6f": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "4ca041982ef858ae": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "c3deac4998c5655b": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 166,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "b8385eb37326623a": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 114,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "8ff713aa53e18d07": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 158,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "07db35945945c350": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 140,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "22e165b9c1fb6e50": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 157,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "5f89a34563942215": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 1747,
+        "likes": 218,
+        "sources": 1
+      }
+    },
+    "309c6ef822c589cb": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "0c090ce75b7c167c": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "fe0e55fe5d85c865": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 679,
+        "likes": 57,
+        "sources": 1
+      }
+    },
+    "9c9258f66e68771b": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "f01c35f3e8df48d0": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "5f34ea5609687fd8": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "bfcd6fb48bcd6e05": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "1bc5053927558f87": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "21deb75afd0dd1b5": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "b6ab2df2e47603d9": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "cd02ba6aacc791fc": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "61b38ea132f006e2": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "82847ecfcad2296d": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "db2164657b9f3904": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "773a399bcd6c8503": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "f3f055e2dd801f6d": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "3ce3e4645fe452c5": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "be9ce057958abe09": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "44af1677913d4eaf": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "44c13a26d8655a52": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 2,
+        "sources": 1
+      }
+    },
+    "839d2e80a8f55426": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "ba31fadca946784e": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "54f93b4d2db33d06": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "7d6f75372d93586a": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "129a074427a9cfb4": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "b7b882d0f89cd16d": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "247d1d993b11de90": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "74f484126bad7a93": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "1d909dbcbd46aab4": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "2ddc12afbf6a6e0c": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "702de476403455fd": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 1,
+        "sources": 1
+      }
+    },
+    "bca2368c7cf0aa0b": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "2077a34ae33e9e23": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 1,
+        "sources": 1
+      }
+    },
+    "68e7fa0f40358b83": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "e40163a4db17f147": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "2ae137d644f2069a": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "6555db2f5d66eaef": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "29e567006361d206": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 101,
+        "likes": 14,
+        "sources": 1
+      }
+    },
+    "5d27bbe2f25cc0c9": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "16cf0f984b838381": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 2,
+        "likes": 2,
+        "sources": 1
+      }
+    },
+    "00b2eade1d135f80": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 3,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "8129332ef8712c33": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 6,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "2937680b521bc0c9": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 4,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "59cdcc5e6e79be16": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 403,
+        "likes": 57,
+        "sources": 1
+      }
+    },
+    "6a590059b789ff27": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 3,
+        "likes": 1,
+        "sources": 1
+      }
+    },
+    "a33ec0ae86f84000": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 9,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "3f8239fab6cf26e7": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 119,
+        "likes": 16,
+        "sources": 1
+      }
+    },
+    "e07f29d43d7b1834": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 1,
+        "likes": 3,
+        "sources": 1
+      }
+    },
+    "b8ed36b55b9e4152": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 10,
+        "likes": 3,
+        "sources": 1
+      }
+    },
+    "79f091573b12b26b": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 7,
+        "likes": 10,
+        "sources": 1
+      }
+    },
+    "cee692ecfb0529ee": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 2,
+        "likes": 3,
+        "sources": 1
+      }
+    },
+    "834329d32ab34b21": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 9,
+        "likes": 1,
+        "sources": 1
+      }
+    },
+    "bfc93f83d9b3e5da": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 8,
+        "likes": 1,
+        "sources": 1
+      }
+    },
+    "60ae4fa063bb947a": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 7,
+        "likes": 1,
+        "sources": 1
+      }
+    },
+    "465098e3a64846cb": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 5,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "d369f235e6d806f8": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 1,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "ed78ae77f29885ad": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 6,
+        "likes": 1,
+        "sources": 1
+      }
+    },
+    "c03ee5348e266493": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 12,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "9e5659250707b302": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 2,
+        "sources": 1
+      }
+    },
+    "f33a5ac2dd36fca3": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 11,
+        "likes": 2,
+        "sources": 1
+      }
+    },
+    "d36301da09d15bff": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "c542f13f4627f1ff": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "69c158064d00141d": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "56e3bc9a15a115e3": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "5368f8d185613682": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "f801b9289d7c83ab": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "ab48760921ad12ea": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "a61d2cc51f2a8294": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "9379a34a9fc397e5": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "f53da0b4a48dfc2d": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "683ee98162f27b17": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "0273d55cef6a4ed1": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "c5eb95ba997f9892": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "22ac2bd9949917e9": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "7f0b77652a52d833": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "a01f3621644a5b23": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "4d12513986f97b09": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "eaade6abf1852fa4": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "52df824b0197123c": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "969f9a54f00d098f": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "140ccb71f71440aa": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "b25ede3f4ffa57bf": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "379aab69e93b59e2": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "c245ce965b1f4b04": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "d4a7c2dd37122ee5": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "997a8d0d9c87b6ad": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "d49c6abd0ff1a05c": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "898170d5b6cd0c90": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "e744b6dbd277d050": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "64073e4ccda48849": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "d39278bf55412fa5": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "104b5ba3e8de8cda": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "d60a062dea1998c3": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "5c1de49c8d534e13": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "a1b35a36b458a250": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "7f5075c026bfa7a6": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "bbf591c600993ec8": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "49d2e5f729bef281": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "cf6656ae518ab1c6": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "15b4ffdc40055210": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "f77165d75dec2e95": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "eb601500bcb54f46": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "76fa461431523545": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "ecbe17067abe52fe": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "b00e8cb6fb782d1c": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "cc3495996d4c00c4": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "3fb6c4d4600de9b8": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "6074f304596ba6c7": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "caf27a194e06812a": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "8054896c52819587": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "bb71659be10a1975": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "6ea81fa0319d69e8": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "f12dcb702c6e32cb": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "c15e2df93f6fcbd3": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "0c1abd2663514ce1": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "4c0defa41cbfc551": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "13447fe4b80f42a8": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "99b3e79a351aabd9": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "35981b86b87a21f8": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "191db809ae62489a": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "6bd367c32ec5f03a": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "faf1cbebd3bf32f5": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "9f73a94083f934ac": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "db1e9cfbeb8cd895": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "fdb1373de0972fc2": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "30d939e1a21f366e": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "d2823d73b7b350cc": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "9f50cbfa856a8ee7": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "8eafe22d6ccb4f59": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "9898690b21f0280f": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "99cc80c6b5f10750": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "fcb42ac80be8ec19": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "aeb94c00307dfc80": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "71592edbcc972686": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "152a7342cdab52ab": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "99373e1133c7259c": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "b9311d9749ea25ea": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "4d9568047bdd5721": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "fa74281327acd332": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "00e52d1b41f66c73": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "7428c45cde49847f": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "d14b8c05da755ba5": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "1de20a778a57197a": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
+    },
+    "36a39148c54311fc": {
+      "first_seen": "2026-12-03T05:47:40+00:00",
+      "last_seen": "2026-12-03T05:47:40+00:00",
+      "metrics": {
+        "stars": 0,
+        "downloads": 0,
+        "likes": 0,
+        "sources": 1
+      }
     }
   },
   "notified_urls": [
@@ -20032,6 +20033,7 @@
     "https://github.com/DietrichGebert/ponytail",
     "https://github.com/Leonxlnx/taste-skill",
     "https://github.com/TauricResearch/TradingAgents",
+    "https://github.com/addyosmani/agent-skills",
     "https://github.com/deepseek-ai/deepseek-harness",
     "https://github.com/f/prompts.chat",
     "https://github.com/google-gemini/gemini-cli",

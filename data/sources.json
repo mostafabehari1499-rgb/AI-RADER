@@ -1,12 +1,12 @@
 {
+  "openrouter": "ok",
   "reddit": "disabled",
   "huggingface": "ok",
-  "openrouter": "ok",
-  "youtube": "ok",
   "civitai": "ok",
+  "youtube": "ok",
   "rss": "ok",
-  "arxiv": "query failed: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?search_query=cat%3Acs.CL+AND+%28llm+OR+agent+OR+rag+OR+reasoning%29&start=0&max_results=15&sortBy=submittedDate&sortOrder=descending; query failed: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?search_query=cat%3Acs.CV+AND+%28diffusion+OR+vision-language+OR+text-to-video%29&start=0&max_results=15&sortBy=submittedDate&sortOrder=descending; query failed: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+%28robotics+OR+embodied%29&start=0&max_results=15&sortBy=submittedDate&sortOrder=descending; query failed: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?search_query=cat%3Acs.LG+AND+%28distillation+OR+quantization+OR+efficient%29&start=0&max_results=15&sortBy=submittedDate&sortOrder=descending",
   "official_blogs": "ok",
   "hackernews": "ok",
-  "github": "ok"
+  "github": "ok",
+  "arxiv": "ok"
 }
