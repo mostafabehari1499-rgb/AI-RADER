@@ -1,12 +1,12 @@
 {
-  "openrouter": "ok",
   "reddit": "disabled",
   "huggingface": "ok",
-  "civitai": "ok",
   "youtube": "ok",
+  "openrouter": "ok",
+  "civitai": "ok",
   "rss": "ok",
   "official_blogs": "ok",
+  "arxiv": "ok",
   "hackernews": "ok",
-  "github": "ok",
-  "arxiv": "ok"
+  "github": "rate-limited"
 }
