@@ -1,12 +1,12 @@
 {
   "reddit": "disabled",
   "openrouter": "ok",
-  "huggingface": "ok",
   "youtube": "ok",
   "civitai": "ok",
+  "huggingface": "ok",
   "rss": "ok",
-  "official_blogs": "ok",
-  "github": "rate-limited",
+  "arxiv": "ok",
   "hackernews": "ok",
-  "arxiv": "query failed: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=20); query failed: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=20); query failed: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+%28robotics+OR+embodied%29&start=0&max_results=15&sortBy=submittedDate&sortOrder=descending; query failed: 429 Client Error: Unknown Error for url: https://export.arxiv.org/api/query?search_query=cat%3Acs.LG+AND+%28distillation+OR+quantization+OR+efficient%29&start=0&max_results=15&sortBy=submittedDate&sortOrder=descending"
+  "github": "ok",
+  "official_blogs": "Anthropic — press: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Anthropic%20AI%20announcement&hl=en-US&gl=US&ceid=US:en; DeepMind — press: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Google%20DeepMind&hl=en-US&gl=US&ceid=US:en; Meta AI — press: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Meta%20AI%20announcement&hl=en-US&gl=US&ceid=US:en"
 }
