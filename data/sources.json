@@ -1,12 +1,12 @@
 {
-  "reddit": "disabled",
   "openrouter": "ok",
+  "reddit": "disabled",
   "huggingface": "ok",
-  "youtube": "ok",
   "civitai": "ok",
+  "youtube": "ok",
+  "official_blogs": "DeepMind — press: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Google%20DeepMind&hl=en-US&gl=US&ceid=US:en",
   "rss": "ok",
-  "official_blogs": "ok",
   "arxiv": "ok",
-  "hackernews": "ok",
-  "github": "ok"
+  "github": "ok",
+  "hackernews": "ok"
 }
