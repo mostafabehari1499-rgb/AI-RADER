@@ -2,11 +2,11 @@
   "reddit": "disabled",
   "openrouter": "ok",
   "youtube": "ok",
-  "civitai": "ok",
   "huggingface": "ok",
+  "civitai": "ok",
   "rss": "ok",
-  "arxiv": "ok",
   "official_blogs": "ok",
   "hackernews": "ok",
-  "github": "ok"
+  "github": "ok",
+  "arxiv": "query failed: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=20)"
 }
