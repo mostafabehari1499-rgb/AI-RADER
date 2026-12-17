@@ -1,5 +1,2937 @@
 [
   {
+    "id": "1fbf3118d75209be",
+    "title": "h2oai/h2o-llmstudio",
+    "url": "https://github.com/h2oai/h2o-llmstudio",
+    "source": "GitHub",
+    "source_type": "github",
+    "published_at": "2026-12-17T11:51:20Z",
+    "discovered_at": "2026-12-17T14:42:37+00:00",
+    "category": "MODEL",
+    "subcategories": [
+      "GITHUB",
+      "OPEN_SOURCE"
+    ],
+    "description": "H2O LLM Studio - a framework and no-code GUI for fine-tuning LLMs. Documentation: https://docs.h2o.ai/h2o-llmstudio/",
+    "author": "h2oai",
+    "tags": [
+      "Python"
+    ],
+    "raw_data": {
+      "stars": 5198,
+      "forks": 559,
+      "language": "Python",
+      "open_issues": 31,
+      "updated_at": "2026-12-16T04:07:15Z",
+      "pushed_at": "2026-12-17T11:51:20Z"
+    },
+    "cluster_id": "1fbf3118d75209be",
+    "merged_sources": [
+      "GitHub"
+    ],
+    "merged_urls": [
+      "https://github.com/h2oai/h2o-llmstudio"
+    ],
+    "experiment": {
+      "can_test_free": true,
+      "confidence": "medium",
+      "options": [
+        {
+          "name": "GitHub repo (code + setup)",
+          "type": "github_repo",
+          "url": "https://github.com/h2oai/h2o-llmstudio",
+          "status": "available"
+        }
+      ],
+      "hardware": {
+        "label": "estimated",
+        "cpu": "POSSIBLE",
+        "ram8": "POSSIBLE",
+        "vram8": "POSSIBLE",
+        "vram16": "EASY",
+        "cloud_demo": "POSSIBLE",
+        "params_b": null
+      },
+      "note": ""
+    },
+    "importance_score": 51,
+    "importance_reasons": [
+      "Published in last 24h",
+      "5,198 GitHub stars",
+      "Open-source",
+      "Free demo available"
+    ],
+    "importance_level": "NORMAL",
+    "trend_score": 50,
+    "trend_status": "RISING",
+    "trend_basis": "history-compared",
+    "ai": {
+      "summary_en": "h2oai/h2o-llmstudio (MODEL) via GitHub. H2O LLM Studio - a framework and no-code GUI for fine-tuning LLMs. Documentation: https://docs.h2o.ai/h2o-llmstudio/",
+      "summary_ar": "رصد رادار الذكاء الاصطناعي: h2oai/h2o-llmstudio عبر GitHub. يمكن تجربته: GitHub repo (code + setup)",
+      "what": "h2oai/h2o-llmstudio — reported by GitHub.",
+      "why": "Categorized as MODEL with importance 51/100: Published in last 24h; 5,198 GitHub stars; Open-source",
+      "whats_new": "H2O LLM Studio - a framework and no-code GUI for fine-tuning LLMs. Documentation: https://docs.h2o.ai/h2o-llmstudio/",
+      "who": "AI builders, students, and content creators following open AI releases.",
+      "can_test": "GitHub repo (code + setup)",
+      "content_score": 57,
+      "content_formats": [
+        "LIVE TEST",
+        "TUTORIAL",
+        "SHORT",
+        "COMPARISON"
+      ],
+      "video_titles": [
+        "I tested h2oai/h2o-llmstudio so you don't have to",
+        "h2oai/h2o-llmstudio explained in 10 minutes",
+        "Is h2oai/h2o-llmstudio actually good? Honest test"
+      ],
+      "video_angles": [
+        "Potentially useful content angle: live first-test + honest verdict.",
+        "Potentially useful content angle: beginner-friendly setup walkthrough."
+      ],
+      "experiment_ideas": [
+        "Try the free option (GitHub repo (code + setup)) and record what breaks.",
+        "Compare against one well-known baseline on the same prompt."
+      ],
+      "creator_opportunity_score": 77,
+      "content_angle": "Hands-on look at h2oai/h2o-llmstudio: what it does, who it helps, and whether the free option works.",
+      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
+      "experiment_angle": "Run the free option (GitHub repo (code + setup)) on 3 fixed prompts and score the outputs.",
+      "tutorial_angle": "Beginner setup guide: from zero to first working result with h2oai/h2o-llmstudio.",
+      "comparison_angle": "h2oai/h2o-llmstudio vs the best-known alternative on the same task, same prompts.",
+      "ai_model": "deterministic-skipped"
+    }
+  },
+  {
+    "id": "756ea5e6fc856e6a",
+    "title": "LLM Intuition (Pretraining) [video]",
+    "url": "https://www.youtube.com/shorts/yw8LNtuoqcI",
+    "source": "Hacker News",
+    "source_type": "hackernews",
+    "published_at": "2026-12-17T14:29:14+00:00",
+    "discovered_at": "2026-12-17T14:42:34+00:00",
+    "category": "MODEL",
+    "subcategories": [],
+    "description": "1 points, 0 comments on HN.",
+    "author": "mitenmit",
+    "tags": [
+      "news",
+      "discussion",
+      "hackernews"
+    ],
+    "raw_data": {
+      "hn_id": 50936252,
+      "score": 1,
+      "comments": 0,
+      "hn_url": "https://news.ycombinator.com/item?id=50936252"
+    },
+    "cluster_id": "756ea5e6fc856e6a",
+    "merged_sources": [
+      "Hacker News"
+    ],
+    "merged_urls": [
+      "https://www.youtube.com/shorts/yw8LNtuoqcI"
+    ],
+    "experiment": {
+      "can_test_free": false,
+      "confidence": "low",
+      "options": [],
+      "hardware": {
+        "label": "estimated",
+        "cpu": "POSSIBLE",
+        "ram8": "POSSIBLE",
+        "vram8": "POSSIBLE",
+        "vram16": "EASY",
+        "cloud_demo": "POSSIBLE",
+        "params_b": null
+      },
+      "note": "No verifiable free testing link found."
+    },
+    "importance_score": 22,
+    "importance_reasons": [
+      "Published in last 24h"
+    ],
+    "importance_level": "LOW",
+    "trend_score": 40,
+    "trend_status": "RISING",
+    "trend_basis": "single-run-signal",
+    "ai": {
+      "summary_en": "LLM Intuition (Pretraining) [video] (MODEL) via Hacker News. 1 points, 0 comments on HN.",
+      "summary_ar": "رصد رادار الذكاء الاصطناعي: LLM Intuition (Pretraining) [video] عبر Hacker News. لا يوجد رابط تجربة مجاني مؤكد بعد.",
+      "what": "LLM Intuition (Pretraining) [video] — reported by Hacker News.",
+      "why": "Categorized as MODEL with importance 22/100: Published in last 24h",
+      "whats_new": "1 points, 0 comments on HN.",
+      "who": "AI builders, students, and content creators following open AI releases.",
+      "can_test": "no verified free demo found yet",
+      "content_score": 22,
+      "content_formats": [
+        "COMPARISON",
+        "EXPERIMENT",
+        "NEWS"
+      ],
+      "video_titles": [
+        "I tested LLM Intuition (Pretraining) [video] so you don't have to",
+        "LLM Intuition (Pretraining) [video] explained in 10 minutes",
+        "Is LLM Intuition (Pretraining) [video] actually good? Honest test"
+      ],
+      "video_angles": [
+        "Potentially useful content angle: live first-test + honest verdict.",
+        "Potentially useful content angle: beginner-friendly setup walkthrough."
+      ],
+      "experiment_ideas": [
+        "Try the free option (no verified free demo found yet) and record what breaks.",
+        "Compare against one well-known baseline on the same prompt."
+      ],
+      "creator_opportunity_score": 62,
+      "content_angle": "Hands-on look at LLM Intuition (Pretraining) [video]: what it does, who it helps, and whether the free option works.",
+      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
+      "experiment_angle": "Run the free option (no verified free demo found yet) on 3 fixed prompts and score the outputs.",
+      "tutorial_angle": "Beginner setup guide: from zero to first working result with LLM Intuition (Pretraining) [video].",
+      "comparison_angle": "LLM Intuition (Pretraining) [video] vs the best-known alternative on the same task, same prompts.",
+      "ai_model": "deterministic-fallback"
+    }
+  },
+  {
+    "id": "fbe5081f28068798",
+    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "source": "Hugging Face Blog",
+    "source_type": "rss",
+    "published_at": "Tue, 15 Dec 2026 18:00:53 GMT",
+    "discovered_at": "2026-12-17T14:42:33+00:00",
+    "category": "MODEL",
+    "subcategories": [],
+    "description": "",
+    "author": "",
+    "tags": [],
+    "raw_data": {
+      "feed": "Hugging Face Blog",
+      "feed_url": "https://huggingface.co/blog/feed.xml",
+      "category_hint": "news"
+    },
+    "cluster_id": "fbe5081f28068798",
+    "merged_sources": [
+      "Hugging Face Blog"
+    ],
+    "merged_urls": [
+      "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
+    ],
+    "experiment": {
+      "can_test_free": false,
+      "confidence": "low",
+      "options": [],
+      "hardware": {
+        "label": "estimated",
+        "cpu": "POSSIBLE",
+        "ram8": "POSSIBLE",
+        "vram8": "POSSIBLE",
+        "vram16": "EASY",
+        "cloud_demo": "POSSIBLE",
+        "params_b": null
+      },
+      "note": "No verifiable free testing link found."
+    },
+    "importance_score": 15,
+    "importance_reasons": [
+      "Published in last 48h"
+    ],
+    "importance_level": "LOW",
+    "trend_score": 22,
+    "trend_status": "STABLE",
+    "trend_basis": "history-compared",
+    "ai": {
+      "summary_en": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs (MODEL) via Hugging Face Blog. New AI release tracked by AI RADAR.",
+      "summary_ar": "رصد رادار الذكاء الاصطناعي: NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs عبر Hugging Face Blog. لا يوجد رابط تجربة مجاني مؤكد بعد.",
+      "what": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs — reported by Hugging Face Blog.",
+      "why": "Categorized as MODEL with importance 15/100: Published in last 48h",
+      "whats_new": "See source link for details.",
+      "who": "AI builders, students, and content creators following open AI releases.",
+      "can_test": "no verified free demo found yet",
+      "content_score": 15,
+      "content_formats": [
+        "COMPARISON",
+        "EXPERIMENT",
+        "NEWS"
+      ],
+      "video_titles": [
+        "I tested NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs so you don't have to",
+        "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs explained in 10 minutes",
+        "Is NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs actually good? Honest test"
+      ],
+      "video_angles": [
+        "Potentially useful content angle: live first-test + honest verdict.",
+        "Potentially useful content angle: beginner-friendly setup walkthrough."
+      ],
+      "experiment_ideas": [
+        "Try the free option (no verified free demo found yet) and record what breaks.",
+        "Compare against one well-known baseline on the same prompt."
+      ],
+      "creator_opportunity_score": 47,
+      "content_angle": "Hands-on look at NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs: what it does, who it helps, and whether the free option works.",
+      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
+      "experiment_angle": "Run the free option (no verified free demo found yet) on 3 fixed prompts and score the outputs.",
+      "tutorial_angle": "Beginner setup guide: from zero to first working result with NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs.",
+      "comparison_angle": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs vs the best-known alternative on the same task, same prompts.",
+      "ai_model": "deterministic-fallback"
+    }
+  },
+  {
+    "id": "ed75bf498e47451e",
+    "title": "jingyaogong/minimind",
+    "url": "https://github.com/jingyaogong/minimind",
+    "source": "GitHub",
+    "source_type": "github",
+    "published_at": "2026-12-17T13:10:40Z",
+    "discovered_at": "2026-12-17T14:42:32+00:00",
+    "category": "MODEL",
+    "subcategories": [
+      "GITHUB",
+      "OPEN_SOURCE"
+    ],
+    "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+    "author": "jingyaogong",
+    "tags": [
+      "Python"
+    ],
+    "raw_data": {
+      "stars": 77306,
+      "forks": 10059,
+      "language": "Python",
+      "open_issues": 83,
+      "updated_at": "2026-12-17T13:37:03Z",
+      "pushed_at": "2026-12-17T13:10:40Z"
+    },
+    "cluster_id": "ed75bf498e47451e",
+    "merged_sources": [
+      "GitHub"
+    ],
+    "merged_urls": [
+      "https://github.com/jingyaogong/minimind"
+    ],
+    "experiment": {
+      "can_test_free": true,
+      "confidence": "medium",
+      "options": [
+        {
+          "name": "GitHub repo (code + setup)",
+          "type": "github_repo",
+          "url": "https://github.com/jingyaogong/minimind",
+          "status": "available"
+        }
+      ],
+      "hardware": {
+        "label": "estimated",
+        "cpu": "POSSIBLE",
+        "ram8": "POSSIBLE",
+        "vram8": "POSSIBLE",
+        "vram16": "EASY",
+        "cloud_demo": "POSSIBLE",
+        "params_b": null
+      },
+      "note": ""
+    },
+    "importance_score": 55,
+    "importance_reasons": [
+      "Published in last 24h",
+      "77,306 GitHub stars",
+      "Open-source",
+      "Free demo available"
+    ],
+    "importance_level": "NORMAL",
+    "trend_score": 55,
+    "trend_status": "RISING",
+    "trend_basis": "history-compared",
+    "ai": {
+      "summary_en": "jingyaogong/minimind (MODEL) via GitHub. 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "summary_ar": "رصد رادار الذكاء الاصطناعي: jingyaogong/minimind عبر GitHub. يمكن تجربته: GitHub repo (code + setup)",
+      "what": "jingyaogong/minimind — reported by GitHub.",
+      "why": "Categorized as MODEL with importance 55/100: Published in last 24h; 77,306 GitHub stars; Open-source",
+      "whats_new": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "who": "AI builders, students, and content creators following open AI releases.",
+      "can_test": "GitHub repo (code + setup)",
+      "content_score": 61,
+      "content_formats": [
+        "LIVE TEST",
+        "TUTORIAL",
+        "SHORT",
+        "COMPARISON"
+      ],
+      "video_titles": [
+        "I tested jingyaogong/minimind so you don't have to",
+        "jingyaogong/minimind explained in 10 minutes",
+        "Is jingyaogong/minimind actually good? Honest test"
+      ],
+      "video_angles": [
+        "Potentially useful content angle: live first-test + honest verdict.",
+        "Potentially useful content angle: beginner-friendly setup walkthrough."
+      ],
+      "experiment_ideas": [
+        "Try the free option (GitHub repo (code + setup)) and record what breaks.",
+        "Compare against one well-known baseline on the same prompt."
+      ],
+      "creator_opportunity_score": 77,
+      "content_angle": "Hands-on look at jingyaogong/minimind: what it does, who it helps, and whether the free option works.",
+      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
+      "experiment_angle": "Run the free option (GitHub repo (code + setup)) on 3 fixed prompts and score the outputs.",
+      "tutorial_angle": "Beginner setup guide: from zero to first working result with jingyaogong/minimind.",
+      "comparison_angle": "jingyaogong/minimind vs the best-known alternative on the same task, same prompts.",
+      "ai_model": "deterministic-fallback"
+    }
+  },
+  {
+    "id": "3c1f3e6675a60081",
+    "title": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+    "source": "Hugging Face",
+    "source_type": "huggingface",
+    "published_at": "2026-12-17T14:42:06.000Z",
+    "discovered_at": "2026-12-17T14:42:31+00:00",
+    "category": "MODEL",
+    "subcategories": [],
+    "description": "Tags: transformers, safetensors, ministral3, feature-extraction, nvidia",
+    "author": "nvidia",
+    "tags": [
+      "classification",
+      "custom_code",
+      "decision-model",
+      "feature-extraction",
+      "ministral3",
+      "modelopt",
+      "nemotron-3.5",
+      "nvfp4",
+      "nvidia",
+      "safetensors",
+      "structured-output",
+      "transformers",
+      "vllm"
+    ],
+    "raw_data": {
+      "model_id": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+      "likes": 201,
+      "downloads": 2077,
+      "pipeline_tag": "",
+      "library": "vllm",
+      "last_modified": "2026-12-17T14:41:24.000Z",
+      "gated": false
+    },
+    "cluster_id": "3c1f3e6675a60081",
+    "merged_sources": [
+      "Hugging Face"
+    ],
+    "merged_urls": [
+      "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+      "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4"
+    ],
+    "experiment": {
+      "can_test_free": true,
+      "confidence": "medium",
+      "options": [
+        {
+          "name": "Hugging Face model page",
+          "type": "huggingface_model",
+          "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+          "status": "available"
+        }
+      ],
+      "hardware": {
+        "label": "estimated",
+        "cpu": "DIFFICULT",
+        "ram8": "POSSIBLE",
+        "vram8": "POSSIBLE",
+        "vram16": "EASY",
+        "cloud_demo": "EASY",
+        "params_b": 8.0
+      },
+      "note": ""
+    },
+    "importance_score": 35,
+    "importance_reasons": [
+      "Published in last 24h",
+      "Free demo available"
+    ],
+    "importance_level": "LOW",
+    "trend_score": 40,
+    "trend_status": "RISING",
+    "trend_basis": "single-run-signal",
+    "ai": {
+      "summary_en": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16 (MODEL) via Hugging Face. Tags: transformers, safetensors, ministral3, feature-extraction, nvidia",
+      "summary_ar": "رصد رادار الذكاء الاصطناعي: nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16 عبر Hugging Face. يمكن تجربته: Hugging Face model page",
+      "what": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16 — reported by Hugging Face.",
+      "why": "Categorized as MODEL with importance 35/100: Published in last 24h; Free demo available",
+      "whats_new": "Tags: transformers, safetensors, ministral3, feature-extraction, nvidia",
+      "who": "AI builders, students, and content creators following open AI releases.",
+      "can_test": "Hugging Face model page",
+      "content_score": 41,
+      "content_formats": [
+        "LIVE TEST",
+        "TUTORIAL",
+        "SHORT",
+        "COMPARISON"
+      ],
+      "video_titles": [
+        "I tested nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16 so you don't have to",
+        "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16 explained in 10 minutes",
+        "Is nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16 actually good? Honest test"
+      ],
+      "video_angles": [
+        "Potentially useful content angle: live first-test + honest verdict.",
+        "Potentially useful content angle: beginner-friendly setup walkthrough."
+      ],
+      "experiment_ideas": [
+        "Try the free option (Hugging Face model page) and record what breaks.",
+        "Compare against one well-known baseline on the same prompt."
+      ],
+      "creator_opportunity_score": 77,
+      "content_angle": "Hands-on look at nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16: what it does, who it helps, and whether the free option works.",
+      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
+      "experiment_angle": "Run the free option (Hugging Face model page) on 3 fixed prompts and score the outputs.",
+      "tutorial_angle": "Beginner setup guide: from zero to first working result with nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16.",
+      "comparison_angle": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16 vs the best-known alternative on the same task, same prompts.",
+      "ai_model": "deterministic-fallback"
+    }
+  },
+  {
+    "id": "cb742b50977d5cd3",
+    "title": "resiondy/moe-1.4b-v2-state",
+    "url": "https://huggingface.co/resiondy/moe-1.4b-v2-state",
+    "source": "Hugging Face",
+    "source_type": "huggingface",
+    "published_at": "2026-12-17T14:42:26.000Z",
+    "discovered_at": "2026-12-17T14:42:31+00:00",
+    "category": "MODEL",
+    "subcategories": [],
+    "description": "Tags: region:us",
+    "author": "resiondy",
+    "tags": [
+      "region:us"
+    ],
+    "raw_data": {
+      "model_id": "resiondy/moe-1.4b-v2-state",
+      "likes": 3,
+      "downloads": 0,
+      "pipeline_tag": "",
+      "library": "",
+      "last_modified": "2026-12-17T14:42:26.000Z",
+      "gated": false
+    },
+    "cluster_id": "cb742b50977d5cd3",
+    "merged_sources": [
+      "Hugging Face"
+    ],
+    "merged_urls": [
+      "https://huggingface.co/resiondy/moe-1.4b-v2-state"
+    ],
+    "experiment": {
+      "can_test_free": true,
+      "confidence": "medium",
+      "options": [
+        {
+          "name": "Hugging Face model page",
+          "type": "huggingface_model",
+          "url": "https://huggingface.co/resiondy/moe-1.4b-v2-state",
+          "status": "available"
+        }
+      ],
+      "hardware": {
+        "label": "estimated",
+        "cpu": "POSSIBLE",
+        "ram8": "EASY",
+        "vram8": "EASY",
+        "vram16": "EASY",
+        "cloud_demo": "EASY",
+        "params_b": 1.4
+      },
+      "note": ""
+    },
+    "importance_score": 30,
+    "importance_reasons": [
+      "Published in last 24h",
+      "Free demo available"
+    ],
+    "importance_level": "LOW",
+    "trend_score": 40,
+    "trend_status": "RISING",
+    "trend_basis": "history-compared",
+    "ai": {
+      "summary_en": "resiondy/moe-1.4b-v2-state (MODEL) via Hugging Face. Tags: region:us",
+      "summary_ar": "رصد رادار الذكاء الاصطناعي: resiondy/moe-1.4b-v2-state عبر Hugging Face. يمكن تجربته: Hugging Face model page",
+      "what": "resiondy/moe-1.4b-v2-state — reported by Hugging Face.",
+      "why": "Categorized as MODEL with importance 30/100: Published in last 24h; Free demo available",
+      "whats_new": "Tags: region:us",
+      "who": "AI builders, students, and content creators following open AI releases.",
+      "can_test": "Hugging Face model page",
+      "content_score": 36,
+      "content_formats": [
+        "LIVE TEST",
+        "TUTORIAL",
+        "SHORT",
+        "COMPARISON"
+      ],
+      "video_titles": [
+        "I tested resiondy/moe-1.4b-v2-state so you don't have to",
+        "resiondy/moe-1.4b-v2-state explained in 10 minutes",
+        "Is resiondy/moe-1.4b-v2-state actually good? Honest test"
+      ],
+      "video_angles": [
+        "Potentially useful content angle: live first-test + honest verdict.",
+        "Potentially useful content angle: beginner-friendly setup walkthrough."
+      ],
+      "experiment_ideas": [
+        "Try the free option (Hugging Face model page) and record what breaks.",
+        "Compare against one well-known baseline on the same prompt."
+      ],
+      "creator_opportunity_score": 77,
+      "content_angle": "Hands-on look at resiondy/moe-1.4b-v2-state: what it does, who it helps, and whether the free option works.",
+      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
+      "experiment_angle": "Run the free option (Hugging Face model page) on 3 fixed prompts and score the outputs.",
+      "tutorial_angle": "Beginner setup guide: from zero to first working result with resiondy/moe-1.4b-v2-state.",
+      "comparison_angle": "resiondy/moe-1.4b-v2-state vs the best-known alternative on the same task, same prompts.",
+      "ai_model": "deterministic-fallback"
+    }
+  },
+  {
+    "id": "c825ecf7e1a13880",
+    "title": "mradermacher/chechen-gemma4-26b-a4b-v14-GGUF",
+    "url": "https://huggingface.co/mradermacher/chechen-gemma4-26b-a4b-v14-GGUF",
+    "source": "Hugging Face",
+    "source_type": "huggingface",
+    "published_at": "2026-12-17T14:42:25.000Z",
+    "discovered_at": "2026-12-17T14:42:31+00:00",
+    "category": "MODEL",
+    "subcategories": [],
+    "description": "Tags: gguf, endpoints_compatible, region:us, conversational",
+    "author": "mradermacher",
+    "tags": [
+      "gguf",
+      "endpoints_compatible",
+      "region:us",
+      "conversational"
+    ],
+    "raw_data": {
+      "model_id": "mradermacher/chechen-gemma4-26b-a4b-v14-GGUF",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "",
+      "library": "",
+      "last_modified": "2026-12-17T14:42:25.000Z",
+      "gated": false
+    },
+    "cluster_id": "c825ecf7e1a13880",
+    "merged_sources": [
+      "Hugging Face"
+    ],
+    "merged_urls": [
+      "https://huggingface.co/mradermacher/chechen-gemma4-26b-a4b-v14-GGUF"
+    ],
+    "experiment": {
+      "can_test_free": true,
+      "confidence": "medium",
+      "options": [
+        {
+          "name": "Hugging Face model page",
+          "type": "huggingface_model",
+          "url": "https://huggingface.co/mradermacher/chechen-gemma4-26b-a4b-v14-GGUF",
+          "status": "available"
+        }
+      ],
+      "hardware": {
+        "label": "estimated",
+        "cpu": "NOT PRACTICAL",
+        "ram8": "NOT PRACTICAL",
+        "vram8": "NOT PRACTICAL",
+        "vram16": "DIFFICULT",
+        "cloud_demo": "POSSIBLE",
+        "params_b": 26.0
+      },
+      "note": ""
+    },
+    "importance_score": 30,
+    "importance_reasons": [
+      "Published in last 24h",
+      "Free demo available"
+    ],
+    "importance_level": "LOW",
+    "trend_score": 40,
+    "trend_status": "RISING",
+    "trend_basis": "single-run-signal",
+    "ai": {
+      "summary_en": "mradermacher/chechen-gemma4-26b-a4b-v14-GGUF (MODEL) via Hugging Face. Tags: gguf, endpoints_compatible, region:us, conversational",
+      "summary_ar": "رصد رادار الذكاء الاصطناعي: mradermacher/chechen-gemma4-26b-a4b-v14-GGUF عبر Hugging Face. يمكن تجربته: Hugging Face model page",
+      "what": "mradermacher/chechen-gemma4-26b-a4b-v14-GGUF — reported by Hugging Face.",
+      "why": "Categorized as MODEL with importance 30/100: Published in last 24h; Free demo available",
+      "whats_new": "Tags: gguf, endpoints_compatible, region:us, conversational",
+      "who": "AI builders, students, and content creators following open AI releases.",
+      "can_test": "Hugging Face model page",
+      "content_score": 36,
+      "content_formats": [
+        "LIVE TEST",
+        "TUTORIAL",
+        "SHORT",
+        "COMPARISON"
+      ],
+      "video_titles": [
+        "I tested mradermacher/chechen-gemma4-26b-a4b-v14-GGUF so you don't have to",
+        "mradermacher/chechen-gemma4-26b-a4b-v14-GGUF explained in 10 minutes",
+        "Is mradermacher/chechen-gemma4-26b-a4b-v14-GGUF actually good? Honest test"
+      ],
+      "video_angles": [
+        "Potentially useful content angle: live first-test + honest verdict.",
+        "Potentially useful content angle: beginner-friendly setup walkthrough."
+      ],
+      "experiment_ideas": [
+        "Try the free option (Hugging Face model page) and record what breaks.",
+        "Compare against one well-known baseline on the same prompt."
+      ],
+      "creator_opportunity_score": 77,
+      "content_angle": "Hands-on look at mradermacher/chechen-gemma4-26b-a4b-v14-GGUF: what it does, who it helps, and whether the free option works.",
+      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
+      "experiment_angle": "Run the free option (Hugging Face model page) on 3 fixed prompts and score the outputs.",
+      "tutorial_angle": "Beginner setup guide: from zero to first working result with mradermacher/chechen-gemma4-26b-a4b-v14-GGUF.",
+      "comparison_angle": "mradermacher/chechen-gemma4-26b-a4b-v14-GGUF vs the best-known alternative on the same task, same prompts.",
+      "ai_model": "deterministic-fallback"
+    }
+  },
+  {
+    "id": "df6c612de4a0db9a",
+    "title": "MaratKlimov/COMFI",
+    "url": "https://huggingface.co/MaratKlimov/COMFI",
+    "source": "Hugging Face",
+    "source_type": "huggingface",
+    "published_at": "2026-12-17T14:42:24.000Z",
+    "discovered_at": "2026-12-17T14:42:31+00:00",
+    "category": "MODEL",
+    "subcategories": [],
+    "description": "Tags: region:us",
+    "author": "MaratKlimov",
+    "tags": [
+      "region:us"
+    ],
+    "raw_data": {
+      "model_id": "MaratKlimov/COMFI",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "",
+      "library": "",
+      "last_modified": "2026-12-17T14:42:24.000Z",
+      "gated": false
+    },
+    "cluster_id": "df6c612de4a0db9a",
+    "merged_sources": [
+      "Hugging Face"
+    ],
+    "merged_urls": [
+      "https://huggingface.co/MaratKlimov/COMFI"
+    ],
+    "experiment": {
+      "can_test_free": true,
+      "confidence": "medium",
+      "options": [
+        {
+          "name": "Hugging Face model page",
+          "type": "huggingface_model",
+          "url": "https://huggingface.co/MaratKlimov/COMFI",
+          "status": "available"
+        }
+      ],
+      "hardware": {
+        "label": "estimated",
+        "cpu": "POSSIBLE",
+        "ram8": "POSSIBLE",
+        "vram8": "POSSIBLE",
+        "vram16": "EASY",
+        "cloud_demo": "POSSIBLE",
+        "params_b": null
+      },
+      "note": ""
+    },
+    "importance_score": 30,
+    "importance_reasons": [
+      "Published in last 24h",
+      "Free demo available"
+    ],
+    "importance_level": "LOW",
+    "trend_score": 40,
+    "trend_status": "RISING",
+    "trend_basis": "single-run-signal",
+    "ai": {
+      "summary_en": "MaratKlimov/COMFI (MODEL) via Hugging Face. Tags: region:us",
+      "summary_ar": "رصد رادار الذكاء الاصطناعي: MaratKlimov/COMFI عبر Hugging Face. يمكن تجربته: Hugging Face model page",
+      "what": "MaratKlimov/COMFI — reported by Hugging Face.",
+      "why": "Categorized as MODEL with importance 30/100: Published in last 24h; Free demo available",
+      "whats_new": "Tags: region:us",
+      "who": "AI builders, students, and content creators following open AI releases.",
+      "can_test": "Hugging Face model page",
+      "content_score": 36,
+      "content_formats": [
+        "LIVE TEST",
+        "TUTORIAL",
+        "SHORT",
+        "COMPARISON"
+      ],
+      "video_titles": [
+        "I tested MaratKlimov/COMFI so you don't have to",
+        "MaratKlimov/COMFI explained in 10 minutes",
+        "Is MaratKlimov/COMFI actually good? Honest test"
+      ],
+      "video_angles": [
+        "Potentially useful content angle: live first-test + honest verdict.",
+        "Potentially useful content angle: beginner-friendly setup walkthrough."
+      ],
+      "experiment_ideas": [
+        "Try the free option (Hugging Face model page) and record what breaks.",
+        "Compare against one well-known baseline on the same prompt."
+      ],
+      "creator_opportunity_score": 77,
+      "content_angle": "Hands-on look at MaratKlimov/COMFI: what it does, who it helps, and whether the free option works.",
+      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
+      "experiment_angle": "Run the free option (Hugging Face model page) on 3 fixed prompts and score the outputs.",
+      "tutorial_angle": "Beginner setup guide: from zero to first working result with MaratKlimov/COMFI.",
+      "comparison_angle": "MaratKlimov/COMFI vs the best-known alternative on the same task, same prompts.",
+      "ai_model": "deterministic-fallback"
+    }
+  },
+  {
+    "id": "e6078846a758c54c",
+    "title": "Lucasgitguy-co/LvW-NextCmd",
+    "url": "https://huggingface.co/Lucasgitguy-co/LvW-NextCmd",
+    "source": "Hugging Face",
+    "source_type": "huggingface",
+    "published_at": "2026-12-17T14:42:18.000Z",
+    "discovered_at": "2026-12-17T14:42:31+00:00",
+    "category": "MODEL",
+    "subcategories": [
+      "DATASET"
+    ],
+    "description": "Tags: onnx, safetensors, gguf, shell, dataset:Lucasgitguy-co/LvW-NextCmd",
+    "author": "Lucasgitguy-co",
+    "tags": [
+      "onnx",
+      "safetensors",
+      "gguf",
+      "shell",
+      "dataset:Lucasgitguy-co/LvW-NextCmd",
+      "license:apache-2.0",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "raw_data": {
+      "model_id": "Lucasgitguy-co/LvW-NextCmd",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "",
+      "library": "",
+      "last_modified": "2026-12-17T14:42:18.000Z",
+      "gated": false
+    },
+    "cluster_id": "e6078846a758c54c",
+    "merged_sources": [
+      "Hugging Face"
+    ],
+    "merged_urls": [
+      "https://huggingface.co/Lucasgitguy-co/LvW-NextCmd"
+    ],
+    "experiment": {
+      "can_test_free": true,
+      "confidence": "medium",
+      "options": [
+        {
+          "name": "Hugging Face model page",
+          "type": "huggingface_model",
+          "url": "https://huggingface.co/Lucasgitguy-co/LvW-NextCmd",
+          "status": "available"
+        }
+      ],
+      "hardware": {
+        "label": "estimated",
+        "cpu": "POSSIBLE",
+        "ram8": "POSSIBLE",
+        "vram8": "POSSIBLE",
+        "vram16": "EASY",
+        "cloud_demo": "POSSIBLE",
+        "params_b": null
+      },
+      "note": ""
+    },
+    "importance_score": 30,
+    "importance_reasons": [
+      "Published in last 24h",
+      "Free demo available"
+    ],
+    "importance_level": "LOW",
+    "trend_score": 40,
+    "trend_status": "RISING",
+    "trend_basis": "single-run-signal",
+    "ai": {
+      "summary_en": "Lucasgitguy-co/LvW-NextCmd (MODEL) via Hugging Face. Tags: onnx, safetensors, gguf, shell, dataset:Lucasgitguy-co/LvW-NextCmd",
+      "summary_ar": "رصد رادار الذكاء الاصطناعي: Lucasgitguy-co/LvW-NextCmd عبر Hugging Face. يمكن تجربته: Hugging Face model page",
+      "what": "Lucasgitguy-co/LvW-NextCmd — reported by Hugging Face.",
+      "why": "Categorized as MODEL with importance 30/100: Published in last 24h; Free demo available",
+      "whats_new": "Tags: onnx, safetensors, gguf, shell, dataset:Lucasgitguy-co/LvW-NextCmd",
+      "who": "AI builders, students, and content creators following open AI releases.",
+      "can_test": "Hugging Face model page",
+      "content_score": 36,
+      "content_formats": [
+        "LIVE TEST",
+        "TUTORIAL",
+        "SHORT",
+        "COMPARISON"
+      ],
+      "video_titles": [
+        "I tested Lucasgitguy-co/LvW-NextCmd so you don't have to",
+        "Lucasgitguy-co/LvW-NextCmd explained in 10 minutes",
+        "Is Lucasgitguy-co/LvW-NextCmd actually good? Honest test"
+      ],
+      "video_angles": [
+        "Potentially useful content angle: live first-test + honest verdict.",
+        "Potentially useful content angle: beginner-friendly setup walkthrough."
+      ],
+      "experiment_ideas": [
+        "Try the free option (Hugging Face model page) and record what breaks.",
+        "Compare against one well-known baseline on the same prompt."
+      ],
+      "creator_opportunity_score": 77,
+      "content_angle": "Hands-on look at Lucasgitguy-co/LvW-NextCmd: what it does, who it helps, and whether the free option works.",
+      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
+      "experiment_angle": "Run the free option (Hugging Face model page) on 3 fixed prompts and score the outputs.",
+      "tutorial_angle": "Beginner setup guide: from zero to first working result with Lucasgitguy-co/LvW-NextCmd.",
+      "comparison_angle": "Lucasgitguy-co/LvW-NextCmd vs the best-known alternative on the same task, same prompts.",
+      "ai_model": "deterministic-fallback"
+    }
+  },
+  {
+    "id": "871f330753260f56",
+    "title": "biscet/Qwen4-35B-A3B-Q4-VOLTA",
+    "url": "https://huggingface.co/biscet/Qwen4-35B-A3B-Q4-VOLTA",
+    "source": "Hugging Face",
+    "source_type": "huggingface",
+    "published_at": "2026-12-17T14:42:17.000Z",
+    "discovered_at": "2026-12-17T14:42:31+00:00",
+    "category": "MODEL",
+    "subcategories": [],
+    "description": "Tags: gguf, biscet, volta, bilingual, english",
+    "author": "biscet",
+    "tags": [
+      "gguf",
+      "biscet",
+      "volta",
+      "bilingual",
+      "english",
+      "language-mixing",
+      "qwen4",
+      "qwen4-moe",
+      "qwen4exp",
+      "quantized"
+    ],
+    "raw_data": {
+      "model_id": "biscet/Qwen4-35B-A3B-Q4-VOLTA",
+      "likes": 0,
+      "downloads": 406,
+      "pipeline_tag": "image-text-to-text",
+      "library": "gguf",
+      "last_modified": "2026-12-17T14:42:17.000Z",
+      "gated": false
+    },
+    "cluster_id": "871f330753260f56",
+    "merged_sources": [
+      "Hugging Face"
+    ],
+    "merged_urls": [
+      "https://huggingface.co/biscet/Qwen4-35B-A3B-Q4-VOLTA"
+    ],
+    "experiment": {
+      "can_test_free": true,
+      "confidence": "medium",
+      "options": [
+        {
+          "name": "Hugging Face model page",
+          "type": "huggingface_model",
+          "url": "https://huggingface.co/biscet/Qwen4-35B-A3B-Q4-VOLTA",
+          "status": "available"
+        }
+      ],
+      "hardware": {
+        "label": "estimated",
+        "cpu": "NOT PRACTICAL",
+        "ram8": "NOT PRACTICAL",
+        "vram8": "NOT PRACTICAL",
+        "vram16": "DIFFICULT",
+        "cloud_demo": "POSSIBLE",
+        "params_b": 35.0
+      },
+      "note": ""
+    },
+    "importance_score": 30,
+    "importance_reasons": [
+      "Published in last 24h",
+      "Free demo available"
+    ],
+    "importance_level": "LOW",
+    "trend_score": 40,
+    "trend_status": "RISING",
+    "trend_basis": "single-run-signal",
+    "ai": {
+      "summary_en": "biscet/Qwen4-35B-A3B-Q4-VOLTA (MODEL) via Hugging Face. Tags: gguf, biscet, volta, bilingual, english",
+      "summary_ar": "رصد رادار الذكاء الاصطناعي: biscet/Qwen4-35B-A3B-Q4-VOLTA عبر Hugging Face. يمكن تجربته: Hugging Face model page",
+      "what": "biscet/Qwen4-35B-A3B-Q4-VOLTA — reported by Hugging Face.",
+      "why": "Categorized as MODEL with importance 30/100: Published in last 24h; Free demo available",
+      "whats_new": "Tags: gguf, biscet, volta, bilingual, english",
+      "who": "AI builders, students, and content creators following open AI releases.",
+      "can_test": "Hugging Face model page",
+      "content_score": 36,
+      "content_formats": [
+        "LIVE TEST",
+        "TUTORIAL",
+        "SHORT",
+        "COMPARISON"
+      ],
+      "video_titles": [
+        "I tested biscet/Qwen4-35B-A3B-Q4-VOLTA so you don't have to",
+        "biscet/Qwen4-35B-A3B-Q4-VOLTA explained in 10 minutes",
+        "Is biscet/Qwen4-35B-A3B-Q4-VOLTA actually good? Honest test"
+      ],
+      "video_angles": [
+        "Potentially useful content angle: live first-test + honest verdict.",
+        "Potentially useful content angle: beginner-friendly setup walkthrough."
+      ],
+      "experiment_ideas": [
+        "Try the free option (Hugging Face model page) and record what breaks.",
+        "Compare against one well-known baseline on the same prompt."
+      ],
+      "creator_opportunity_score": 77,
+      "content_angle": "Hands-on look at biscet/Qwen4-35B-A3B-Q4-VOLTA: what it does, who it helps, and whether the free option works.",
+      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
+      "experiment_angle": "Run the free option (Hugging Face model page) on 3 fixed prompts and score the outputs.",
+      "tutorial_angle": "Beginner setup guide: from zero to first working result with biscet/Qwen4-35B-A3B-Q4-VOLTA.",
+      "comparison_angle": "biscet/Qwen4-35B-A3B-Q4-VOLTA vs the best-known alternative on the same task, same prompts.",
+      "ai_model": "deterministic-fallback"
+    }
+  },
+  {
+    "id": "e82dee7893e9a394",
+    "title": "MohsinElis/patch-mfft-tampering-checkpoints",
+    "url": "https://huggingface.co/MohsinElis/patch-mfft-tampering-checkpoints",
+    "source": "Hugging Face",
+    "source_type": "huggingface",
+    "published_at": "2026-12-17T14:42:10.000Z",
+    "discovered_at": "2026-12-17T14:42:31+00:00",
+    "category": "MODEL",
+    "subcategories": [],
+    "description": "Tags: image-forensics, deepfake-detection, inpainting-detection, splicing-detection, patch-mfft",
+    "author": "MohsinElis",
+    "tags": [
+      "image-forensics",
+      "deepfake-detection",
+      "inpainting-detection",
+      "splicing-detection",
+      "patch-mfft",
+      "fourier-transform",
+      "license:mit",
+      "region:us"
+    ],
+    "raw_data": {
+      "model_id": "MohsinElis/patch-mfft-tampering-checkpoints",
+      "likes": 1,
+      "downloads": 0,
+      "pipeline_tag": "",
+      "library": "",
+      "last_modified": "2026-12-17T14:42:10.000Z",
+      "gated": false
+    },
+    "cluster_id": "e82dee7893e9a394",
+    "merged_sources": [
+      "Hugging Face"
+    ],
+    "merged_urls": [
+      "https://huggingface.co/MohsinElis/patch-mfft-tampering-checkpoints"
+    ],
+    "experiment": {
+      "can_test_free": true,
+      "confidence": "medium",
+      "options": [
+        {
+          "name": "Hugging Face model page",
+          "type": "huggingface_model",
+          "url": "https://huggingface.co/MohsinElis/patch-mfft-tampering-checkpoints",
+          "status": "available"
+        }
+      ],
+      "hardware": {
+        "label": "estimated",
+        "cpu": "POSSIBLE",
+        "ram8": "POSSIBLE",
+        "vram8": "POSSIBLE",
+        "vram16": "EASY",
+        "cloud_demo": "POSSIBLE",
+        "params_b": null
+      },
+      "note": ""
+    },
+    "importance_score": 30,
+    "importance_reasons": [
+      "Published in last 24h",
+      "Free demo available"
+    ],
+    "importance_level": "LOW",
+    "trend_score": 40,
+    "trend_status": "RISING",
+    "trend_basis": "single-run-signal",
+    "ai": {
+      "summary_en": "MohsinElis/patch-mfft-tampering-checkpoints (MODEL) via Hugging Face. Tags: image-forensics, deepfake-detection, inpainting-detection, splicing-detection, patch-mfft",
+      "summary_ar": "رصد رادار الذكاء الاصطناعي: MohsinElis/patch-mfft-tampering-checkpoints عبر Hugging Face. يمكن تجربته: Hugging Face model page",
+      "what": "MohsinElis/patch-mfft-tampering-checkpoints — reported by Hugging Face.",
+      "why": "Categorized as MODEL with importance 30/100: Published in last 24h; Free demo available",
+      "whats_new": "Tags: image-forensics, deepfake-detection, inpainting-detection, splicing-detection, patch-mfft",
+      "who": "AI builders, students, and content creators following open AI releases.",
+      "can_test": "Hugging Face model page",
+      "content_score": 36,
+      "content_formats": [
+        "LIVE TEST",
+        "TUTORIAL",
+        "SHORT",
+        "COMPARISON"
+      ],
+      "video_titles": [
+        "I tested MohsinElis/patch-mfft-tampering-checkpoints so you don't have to",
+        "MohsinElis/patch-mfft-tampering-checkpoints explained in 10 minutes",
+        "Is MohsinElis/patch-mfft-tampering-checkpoints actually good? Honest test"
+      ],
+      "video_angles": [
+        "Potentially useful content angle: live first-test + honest verdict.",
+        "Potentially useful content angle: beginner-friendly setup walkthrough."
+      ],
+      "experiment_ideas": [
+        "Try the free option (Hugging Face model page) and record what breaks.",
+        "Compare against one well-known baseline on the same prompt."
+      ],
+      "creator_opportunity_score": 77,
+      "content_angle": "Hands-on look at MohsinElis/patch-mfft-tampering-checkpoints: what it does, who it helps, and whether the free option works.",
+      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
+      "experiment_angle": "Run the free option (Hugging Face model page) on 3 fixed prompts and score the outputs.",
+      "tutorial_angle": "Beginner setup guide: from zero to first working result with MohsinElis/patch-mfft-tampering-checkpoints.",
+      "comparison_angle": "MohsinElis/patch-mfft-tampering-checkpoints vs the best-known alternative on the same task, same prompts.",
+      "ai_model": "deterministic-fallback"
+    }
+  },
+  {
+    "id": "1e6f7e943f625940",
+    "title": "DAIRLab/phystwin_models",
+    "url": "https://huggingface.co/DAIRLab/phystwin_models",
+    "source": "Hugging Face",
+    "source_type": "huggingface",
+    "published_at": "2026-12-17T14:42:07.000Z",
+    "discovered_at": "2026-12-17T14:42:31+00:00",
+    "category": "MODEL",
+    "subcategories": [
+      "DATASET",
+      "ROBOTICS"
+    ],
+    "description": "Tags: dataset:DAIRLab/phystwin_dataset, dataset:serialexperimentsleon/phystwin_dataset_inlab_robot, dataset:DAIRLab/phystwin_dataset_2, dataset:DAIRLab/phystwin_inlab_distilled_appearances, license:mit",
+    "author": "DAIRLab",
+    "tags": [
+      "dataset:DAIRLab/phystwin_dataset",
+      "dataset:serialexperimentsleon/phystwin_dataset_inlab_robot",
+      "dataset:DAIRLab/phystwin_dataset_2",
+      "dataset:DAIRLab/phystwin_inlab_distilled_appearances",
+      "license:mit",
+      "region:us"
+    ],
+    "raw_data": {
+      "model_id": "DAIRLab/phystwin_models",
+      "likes": 2,
+      "downloads": 0,
+      "pipeline_tag": "",
+      "library": "",
+      "last_modified": "2026-12-17T14:42:07.000Z",
+      "gated": false
+    },
+    "cluster_id": "1e6f7e943f625940",
+    "merged_sources": [
+      "Hugging Face"
+    ],
+    "merged_urls": [
+      "https://huggingface.co/DAIRLab/phystwin_models"
+    ],
+    "experiment": {
+      "can_test_free": true,
+      "confidence": "medium",
+      "options": [
+        {
+          "name": "Hugging Face model page",
+          "type": "huggingface_model",
+          "url": "https://huggingface.co/DAIRLab/phystwin_models",
+          "status": "available"
+        }
+      ],
+      "hardware": {
+        "label": "estimated",
+        "cpu": "POSSIBLE",
+        "ram8": "POSSIBLE",
+        "vram8": "POSSIBLE",
+        "vram16": "EASY",
+        "cloud_demo": "POSSIBLE",
+        "params_b": null
+      },
+      "note": ""
+    },
+    "importance_score": 30,
+    "importance_reasons": [
+      "Published in last 24h",
+      "Free demo available"
+    ],
+    "importance_level": "LOW",
+    "trend_score": 40,
+    "trend_status": "RISING",
+    "trend_basis": "single-run-signal",
+    "ai": {
+      "summary_en": "DAIRLab/phystwin_models (MODEL) via Hugging Face. Tags: dataset:DAIRLab/phystwin_dataset, dataset:serialexperimentsleon/phystwin_dataset_inlab_robot, dataset:DAIRLab/phystwin_dataset_2, dataset:DAIRLab/phystwin_inlab_distilled_appearances, license:mit",
+      "summary_ar": "رصد رادار الذكاء الاصطناعي: DAIRLab/phystwin_models عبر Hugging Face. يمكن تجربته: Hugging Face model page",
+      "what": "DAIRLab/phystwin_models — reported by Hugging Face.",
+      "why": "Categorized as MODEL with importance 30/100: Published in last 24h; Free demo available",
+      "whats_new": "Tags: dataset:DAIRLab/phystwin_dataset, dataset:serialexperimentsleon/phystwin_dataset_inlab_robot, dataset:DAIRLab/phystwin_dataset_2, dataset:DAIRLab/phystwin_inlab_distilled_appearances, license:mit",
+      "who": "AI builders, students, and content creators following open AI releases.",
+      "can_test": "Hugging Face model page",
+      "content_score": 36,
+      "content_formats": [
+        "LIVE TEST",
+        "TUTORIAL",
+        "SHORT",
+        "COMPARISON"
+      ],
+      "video_titles": [
+        "I tested DAIRLab/phystwin_models so you don't have to",
+        "DAIRLab/phystwin_models explained in 10 minutes",
+        "Is DAIRLab/phystwin_models actually good? Honest test"
+      ],
+      "video_angles": [
+        "Potentially useful content angle: live first-test + honest verdict.",
+        "Potentially useful content angle: beginner-friendly setup walkthrough."
+      ],
+      "experiment_ideas": [
+        "Try the free option (Hugging Face model page) and record what breaks.",
+        "Compare against one well-known baseline on the same prompt."
+      ],
+      "creator_opportunity_score": 77,
+      "content_angle": "Hands-on look at DAIRLab/phystwin_models: what it does, who it helps, and whether the free option works.",
+      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
+      "experiment_angle": "Run the free option (Hugging Face model page) on 3 fixed prompts and score the outputs.",
+      "tutorial_angle": "Beginner setup guide: from zero to first working result with DAIRLab/phystwin_models.",
+      "comparison_angle": "DAIRLab/phystwin_models vs the best-known alternative on the same task, same prompts.",
+      "ai_model": "deterministic-fallback"
+    }
+  },
+  {
+    "id": "a7f6abd9be1656d0",
+    "title": "Grawnch/qwen4-v80-kf-stats-wip",
+    "url": "https://huggingface.co/Grawnch/qwen4-v80-kf-stats-wip",
+    "source": "Hugging Face",
+    "source_type": "huggingface",
+    "published_at": "2026-12-17T14:42:00.000Z",
+    "discovered_at": "2026-12-17T14:42:31+00:00",
+    "category": "MODEL",
+    "subcategories": [],
+    "description": "Tags: region:us",
+    "author": "Grawnch",
+    "tags": [
+      "region:us"
+    ],
+    "raw_data": {
+      "model_id": "Grawnch/qwen4-v80-kf-stats-wip",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "",
+      "library": "",
+      "last_modified": "2026-12-17T14:42:00.000Z",
+      "gated": false
+    },
+    "cluster_id": "a7f6abd9be1656d0",
+    "merged_sources": [
+      "Hugging Face"
+    ],
+    "merged_urls": [
+      "https://huggingface.co/Grawnch/qwen4-v80-kf-stats-wip"
+    ],
+    "experiment": {
+      "can_test_free": true,
+      "confidence": "medium",
+      "options": [
+        {
+          "name": "Hugging Face model page",
+          "type": "huggingface_model",
+          "url": "https://huggingface.co/Grawnch/qwen4-v80-kf-stats-wip",
+          "status": "available"
+        }
+      ],
+      "hardware": {
+        "label": "estimated",
+        "cpu": "POSSIBLE",
+        "ram8": "POSSIBLE",
+        "vram8": "POSSIBLE",
+        "vram16": "EASY",
+        "cloud_demo": "POSSIBLE",
+        "params_b": null
+      },
+      "note": ""
+    },
+    "importance_score": 30,
+    "importance_reasons": [
+      "Published in last 24h",
+      "Free demo available"
+    ],
+    "importance_level": "LOW",
+    "trend_score": 40,
+    "trend_status": "RISING",
+    "trend_basis": "single-run-signal",
+    "ai": {
+      "summary_en": "Grawnch/qwen4-v80-kf-stats-wip (MODEL) via Hugging Face. Tags: region:us",
+      "summary_ar": "رصد رادار الذكاء الاصطناعي: Grawnch/qwen4-v80-kf-stats-wip عبر Hugging Face. يمكن تجربته: Hugging Face model page",
+      "what": "Grawnch/qwen4-v80-kf-stats-wip — reported by Hugging Face.",
+      "why": "Categorized as MODEL with importance 30/100: Published in last 24h; Free demo available",
+      "whats_new": "Tags: region:us",
+      "who": "AI builders, students, and content creators following open AI releases.",
+      "can_test": "Hugging Face model page",
+      "content_score": 36,
+      "content_formats": [
+        "LIVE TEST",
+        "TUTORIAL",
+        "SHORT",
+        "COMPARISON"
+      ],
+      "video_titles": [
+        "I tested Grawnch/qwen4-v80-kf-stats-wip so you don't have to",
+        "Grawnch/qwen4-v80-kf-stats-wip explained in 10 minutes",
+        "Is Grawnch/qwen4-v80-kf-stats-wip actually good? Honest test"
+      ],
+      "video_angles": [
+        "Potentially useful content angle: live first-test + honest verdict.",
+        "Potentially useful content angle: beginner-friendly setup walkthrough."
+      ],
+      "experiment_ideas": [
+        "Try the free option (Hugging Face model page) and record what breaks.",
+        "Compare against one well-known baseline on the same prompt."
+      ],
+      "creator_opportunity_score": 77,
+      "content_angle": "Hands-on look at Grawnch/qwen4-v80-kf-stats-wip: what it does, who it helps, and whether the free option works.",
+      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
+      "experiment_angle": "Run the free option (Hugging Face model page) on 3 fixed prompts and score the outputs.",
+      "tutorial_angle": "Beginner setup guide: from zero to first working result with Grawnch/qwen4-v80-kf-stats-wip.",
+      "comparison_angle": "Grawnch/qwen4-v80-kf-stats-wip vs the best-known alternative on the same task, same prompts.",
+      "ai_model": "deterministic-fallback"
+    }
+  },
+  {
+    "id": "fcd06222b81a6a81",
+    "title": "Yozamoskyi/f0a918c88e824632",
+    "url": "https://huggingface.co/Yozamoskyi/f0a918c88e824632",
+    "source": "Hugging Face",
+    "source_type": "huggingface",
+    "published_at": "2026-12-17T14:41:53.000Z",
+    "discovered_at": "2026-12-17T14:42:31+00:00",
+    "category": "MODEL",
+    "subcategories": [],
+    "description": "Tags: region:us",
+    "author": "Yozamoskyi",
+    "tags": [
+      "region:us"
+    ],
+    "raw_data": {
+      "model_id": "Yozamoskyi/f0a918c88e824632",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "",
+      "library": "",
+      "last_modified": "2026-12-17T14:41:53.000Z",
+      "gated": false
+    },
+    "cluster_id": "fcd06222b81a6a81",
+    "merged_sources": [
+      "Hugging Face"
+    ],
+    "merged_urls": [
+      "https://huggingface.co/Yozamoskyi/f0a918c88e824632"
+    ],
+    "experiment": {
+      "can_test_free": true,
+      "confidence": "medium",
+      "options": [
+        {
+          "name": "Hugging Face model page",
+          "type": "huggingface_model",
+          "url": "https://huggingface.co/Yozamoskyi/f0a918c88e824632",
+          "status": "available"
+        }
+      ],
+      "hardware": {
+        "label": "estimated",
+        "cpu": "POSSIBLE",
+        "ram8": "POSSIBLE",
+        "vram8": "POSSIBLE",
+        "vram16": "EASY",
+        "cloud_demo": "POSSIBLE",
+        "params_b": null
+      },
+      "note": ""
+    },
+    "importance_score": 30,
+    "importance_reasons": [
+      "Published in last 24h",
+      "Free demo available"
+    ],
+    "importance_level": "LOW",
+    "trend_score": 40,
+    "trend_status": "RISING",
+    "trend_basis": "single-run-signal",
+    "ai": {
+      "summary_en": "Yozamoskyi/f0a918c88e824632 (MODEL) via Hugging Face. Tags: region:us",
+      "summary_ar": "رصد رادار الذكاء الاصطناعي: Yozamoskyi/f0a918c88e824632 عبر Hugging Face. يمكن تجربته: Hugging Face model page",
+      "what": "Yozamoskyi/f0a918c88e824632 — reported by Hugging Face.",
+      "why": "Categorized as MODEL with importance 30/100: Published in last 24h; Free demo available",
+      "whats_new": "Tags: region:us",
+      "who": "AI builders, students, and content creators following open AI releases.",
+      "can_test": "Hugging Face model page",
+      "content_score": 36,
+      "content_formats": [
+        "LIVE TEST",
+        "TUTORIAL",
+        "SHORT",
+        "COMPARISON"
+      ],
+      "video_titles": [
+        "I tested Yozamoskyi/f0a918c88e824632 so you don't have to",
+        "Yozamoskyi/f0a918c88e824632 explained in 10 minutes",
+        "Is Yozamoskyi/f0a918c88e824632 actually good? Honest test"
+      ],
+      "video_angles": [
+        "Potentially useful content angle: live first-test + honest verdict.",
+        "Potentially useful content angle: beginner-friendly setup walkthrough."
+      ],
+      "experiment_ideas": [
+        "Try the free option (Hugging Face model page) and record what breaks.",
+        "Compare against one well-known baseline on the same prompt."
+      ],
+      "creator_opportunity_score": 77,
+      "content_angle": "Hands-on look at Yozamoskyi/f0a918c88e824632: what it does, who it helps, and whether the free option works.",
+      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
+      "experiment_angle": "Run the free option (Hugging Face model page) on 3 fixed prompts and score the outputs.",
+      "tutorial_angle": "Beginner setup guide: from zero to first working result with Yozamoskyi/f0a918c88e824632.",
+      "comparison_angle": "Yozamoskyi/f0a918c88e824632 vs the best-known alternative on the same task, same prompts.",
+      "ai_model": "deterministic-fallback"
+    }
+  },
+  {
+    "id": "df3a6c89dea68223",
+    "title": "liuzhiqian/llm-collusion",
+    "url": "https://huggingface.co/liuzhiqian/llm-collusion",
+    "source": "Hugging Face",
+    "source_type": "huggingface",
+    "published_at": "2026-12-17T14:41:52.000Z",
+    "discovered_at": "2026-12-17T14:42:31+00:00",
+    "category": "MODEL",
+    "subcategories": [],
+    "description": "Tags: safetensors, region:us",
+    "author": "liuzhiqian",
+    "tags": [
+      "safetensors",
+      "region:us"
+    ],
+    "raw_data": {
+      "model_id": "liuzhiqian/llm-collusion",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "",
+      "library": "",
+      "last_modified": "2026-12-17T14:41:52.000Z",
+      "gated": false
+    },
+    "cluster_id": "df3a6c89dea68223",
+    "merged_sources": [
+      "Hugging Face"
+    ],
+    "merged_urls": [
+      "https://huggingface.co/liuzhiqian/llm-collusion"
+    ],
+    "experiment": {
+      "can_test_free": true,
+      "confidence": "medium",
+      "options": [
+        {
+          "name": "Hugging Face model page",
+          "type": "huggingface_model",
+          "url": "https://huggingface.co/liuzhiqian/llm-collusion",
+          "status": "available"
+        }
+      ],
+      "hardware": {
+        "label": "estimated",
+        "cpu": "POSSIBLE",
+        "ram8": "POSSIBLE",
+        "vram8": "POSSIBLE",
+        "vram16": "EASY",
+        "cloud_demo": "POSSIBLE",
+        "params_b": null
+      },
+      "note": ""
+    },
+    "importance_score": 30,
+    "importance_reasons": [
+      "Published in last 24h",
+      "Free demo available"
+    ],
+    "importance_level": "LOW",
+    "trend_score": 40,
+    "trend_status": "RISING",
+    "trend_basis": "single-run-signal",
+    "ai": {
+      "summary_en": "liuzhiqian/llm-collusion (MODEL) via Hugging Face. Tags: safetensors, region:us",
+      "summary_ar": "رصد رادار الذكاء الاصطناعي: liuzhiqian/llm-collusion عبر Hugging Face. يمكن تجربته: Hugging Face model page",
+      "what": "liuzhiqian/llm-collusion — reported by Hugging Face.",
+      "why": "Categorized as MODEL with importance 30/100: Published in last 24h; Free demo available",
+      "whats_new": "Tags: safetensors, region:us",
+      "who": "AI builders, students, and content creators following open AI releases.",
+      "can_test": "Hugging Face model page",
+      "content_score": 36,
+      "content_formats": [
+        "LIVE TEST",
+        "TUTORIAL",
+        "SHORT",
+        "COMPARISON"
+      ],
+      "video_titles": [
+        "I tested liuzhiqian/llm-collusion so you don't have to",
+        "liuzhiqian/llm-collusion explained in 10 minutes",
+        "Is liuzhiqian/llm-collusion actually good? Honest test"
+      ],
+      "video_angles": [
+        "Potentially useful content angle: live first-test + honest verdict.",
+        "Potentially useful content angle: beginner-friendly setup walkthrough."
+      ],
+      "experiment_ideas": [
+        "Try the free option (Hugging Face model page) and record what breaks.",
+        "Compare against one well-known baseline on the same prompt."
+      ],
+      "creator_opportunity_score": 77,
+      "content_angle": "Hands-on look at liuzhiqian/llm-collusion: what it does, who it helps, and whether the free option works.",
+      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
+      "experiment_angle": "Run the free option (Hugging Face model page) on 3 fixed prompts and score the outputs.",
+      "tutorial_angle": "Beginner setup guide: from zero to first working result with liuzhiqian/llm-collusion.",
+      "comparison_angle": "liuzhiqian/llm-collusion vs the best-known alternative on the same task, same prompts.",
+      "ai_model": "deterministic-fallback"
+    }
+  },
+  {
+    "id": "d435f9ac1602321c",
+    "title": "ilkecevik/cogconfig-reproduced",
+    "url": "https://huggingface.co/ilkecevik/cogconfig-reproduced",
+    "source": "Hugging Face",
+    "source_type": "huggingface",
+    "published_at": "2026-12-17T14:41:47.000Z",
+    "discovered_at": "2026-12-17T14:42:31+00:00",
+    "category": "MODEL",
+    "subcategories": [],
+    "description": "Tags: safetensors, region:us",
+    "author": "ilkecevik",
+    "tags": [
+      "safetensors",
+      "region:us"
+    ],
+    "raw_data": {
+      "model_id": "ilkecevik/cogconfig-reproduced",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "",
+      "library": "",
+      "last_modified": "2026-12-17T14:41:47.000Z",
+      "gated": false
+    },
+    "cluster_id": "d435f9ac1602321c",
+    "merged_sources": [
+      "Hugging Face"
+    ],
+    "merged_urls": [
+      "https://huggingface.co/ilkecevik/cogconfig-reproduced"
+    ],
+    "experiment": {
+      "can_test_free": true,
+      "confidence": "medium",
+      "options": [
+        {
+          "name": "Hugging Face model page",
+          "type": "huggingface_model",
+          "url": "https://huggingface.co/ilkecevik/cogconfig-reproduced",
+          "status": "available"
+        }
+      ],
+      "hardware": {
+        "label": "estimated",
+        "cpu": "POSSIBLE",
+        "ram8": "POSSIBLE",
+        "vram8": "POSSIBLE",
+        "vram16": "EASY",
+        "cloud_demo": "POSSIBLE",
+        "params_b": null
+      },
+      "note": ""
+    },
+    "importance_score": 30,
+    "importance_reasons": [
+      "Published in last 24h",
+      "Free demo available"
+    ],
+    "importance_level": "LOW",
+    "trend_score": 40,
+    "trend_status": "RISING",
+    "trend_basis": "single-run-signal",
+    "ai": {
+      "summary_en": "ilkecevik/cogconfig-reproduced (MODEL) via Hugging Face. Tags: safetensors, region:us",
+      "summary_ar": "رصد رادار الذكاء الاصطناعي: ilkecevik/cogconfig-reproduced عبر Hugging Face. يمكن تجربته: Hugging Face model page",
+      "what": "ilkecevik/cogconfig-reproduced — reported by Hugging Face.",
+      "why": "Categorized as MODEL with importance 30/100: Published in last 24h; Free demo available",
+      "whats_new": "Tags: safetensors, region:us",
+      "who": "AI builders, students, and content creators following open AI releases.",
+      "can_test": "Hugging Face model page",
+      "content_score": 36,
+      "content_formats": [
+        "LIVE TEST",
+        "TUTORIAL",
+        "SHORT",
+        "COMPARISON"
+      ],
+      "video_titles": [
+        "I tested ilkecevik/cogconfig-reproduced so you don't have to",
+        "ilkecevik/cogconfig-reproduced explained in 10 minutes",
+        "Is ilkecevik/cogconfig-reproduced actually good? Honest test"
+      ],
+      "video_angles": [
+        "Potentially useful content angle: live first-test + honest verdict.",
+        "Potentially useful content angle: beginner-friendly setup walkthrough."
+      ],
+      "experiment_ideas": [
+        "Try the free option (Hugging Face model page) and record what breaks.",
+        "Compare against one well-known baseline on the same prompt."
+      ],
+      "creator_opportunity_score": 77,
+      "content_angle": "Hands-on look at ilkecevik/cogconfig-reproduced: what it does, who it helps, and whether the free option works.",
+      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
+      "experiment_angle": "Run the free option (Hugging Face model page) on 3 fixed prompts and score the outputs.",
+      "tutorial_angle": "Beginner setup guide: from zero to first working result with ilkecevik/cogconfig-reproduced.",
+      "comparison_angle": "ilkecevik/cogconfig-reproduced vs the best-known alternative on the same task, same prompts.",
+      "ai_model": "deterministic-fallback"
+    }
+  },
+  {
+    "id": "eced9094015d30bc",
+    "title": "mradermacher/hydra-1-flash-GGUF",
+    "url": "https://huggingface.co/mradermacher/hydra-1-flash-GGUF",
+    "source": "Hugging Face",
+    "source_type": "huggingface",
+    "published_at": "2026-12-17T14:41:44.000Z",
+    "discovered_at": "2026-12-17T14:42:31+00:00",
+    "category": "MODEL",
+    "subcategories": [
+      "AGENT"
+    ],
+    "description": "Tags: transformers, gguf, agents, multi-agent, reinforcement-learning",
+    "author": "mradermacher",
+    "tags": [
+      "transformers",
+      "gguf",
+      "agents",
+      "multi-agent",
+      "reinforcement-learning",
+      "deep-research",
+      "fp8",
+      "en",
+      "base_model:perplexity-ai/hydra-1-flash",
+      "base_model:quantized:perplexity-ai/hydra-1-flash"
+    ],
+    "raw_data": {
+      "model_id": "mradermacher/hydra-1-flash-GGUF",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "reinforcement-learning",
+      "library": "transformers",
+      "last_modified": "2026-12-17T14:41:44.000Z",
+      "gated": false
+    },
+    "cluster_id": "eced9094015d30bc",
+    "merged_sources": [
+      "Hugging Face"
+    ],
+    "merged_urls": [
+      "https://huggingface.co/mradermacher/hydra-1-flash-GGUF"
+    ],
+    "experiment": {
+      "can_test_free": true,
+      "confidence": "medium",
+      "options": [
+        {
+          "name": "Hugging Face model page",
+          "type": "huggingface_model",
+          "url": "https://huggingface.co/mradermacher/hydra-1-flash-GGUF",
+          "status": "available"
+        }
+      ],
+      "hardware": {
+        "label": "estimated",
+        "cpu": "POSSIBLE",
+        "ram8": "POSSIBLE",
+        "vram8": "POSSIBLE",
+        "vram16": "EASY",
+        "cloud_demo": "POSSIBLE",
+        "params_b": null
+      },
+      "note": ""
+    },
+    "importance_score": 30,
+    "importance_reasons": [
+      "Published in last 24h",
+      "Free demo available"
+    ],
+    "importance_level": "LOW",
+    "trend_score": 40,
+    "trend_status": "RISING",
+    "trend_basis": "single-run-signal",
+    "ai": {
+      "summary_en": "mradermacher/hydra-1-flash-GGUF (MODEL) via Hugging Face. Tags: transformers, gguf, agents, multi-agent, reinforcement-learning",
+      "summary_ar": "رصد رادار الذكاء الاصطناعي: mradermacher/hydra-1-flash-GGUF عبر Hugging Face. يمكن تجربته: Hugging Face model page",
+      "what": "mradermacher/hydra-1-flash-GGUF — reported by Hugging Face.",
+      "why": "Categorized as MODEL with importance 30/100: Published in last 24h; Free demo available",
+      "whats_new": "Tags: transformers, gguf, agents, multi-agent, reinforcement-learning",
+      "who": "AI builders, students, and content creators following open AI releases.",
+      "can_test": "Hugging Face model page",
+      "content_score": 36,
+      "content_formats": [
+        "LIVE TEST",
+        "TUTORIAL",
+        "SHORT",
+        "COMPARISON"
+      ],
+      "video_titles": [
+        "I tested mradermacher/hydra-1-flash-GGUF so you don't have to",
+        "mradermacher/hydra-1-flash-GGUF explained in 10 minutes",
+        "Is mradermacher/hydra-1-flash-GGUF actually good? Honest test"
+      ],
+      "video_angles": [
+        "Potentially useful content angle: live first-test + honest verdict.",
+        "Potentially useful content angle: beginner-friendly setup walkthrough."
+      ],
+      "experiment_ideas": [
+        "Try the free option (Hugging Face model page) and record what breaks.",
+        "Compare against one well-known baseline on the same prompt."
+      ],
+      "creator_opportunity_score": 77,
+      "content_angle": "Hands-on look at mradermacher/hydra-1-flash-GGUF: what it does, who it helps, and whether the free option works.",
+      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
+      "experiment_angle": "Run the free option (Hugging Face model page) on 3 fixed prompts and score the outputs.",
+      "tutorial_angle": "Beginner setup guide: from zero to first working result with mradermacher/hydra-1-flash-GGUF.",
+      "comparison_angle": "mradermacher/hydra-1-flash-GGUF vs the best-known alternative on the same task, same prompts.",
+      "ai_model": "deterministic-fallback"
+    }
+  },
+  {
+    "id": "a62b2d64e5381d0a",
+    "title": "scoutminer/sn3-mix07-ckpt",
+    "url": "https://huggingface.co/scoutminer/sn3-mix07-ckpt",
+    "source": "Hugging Face",
+    "source_type": "huggingface",
+    "published_at": "2026-12-17T14:41:38.000Z",
+    "discovered_at": "2026-12-17T14:42:31+00:00",
+    "category": "MODEL",
+    "subcategories": [],
+    "description": "Tags: safetensors, region:us",
+    "author": "scoutminer",
+    "tags": [
+      "safetensors",
+      "region:us"
+    ],
+    "raw_data": {
+      "model_id": "scoutminer/sn3-mix07-ckpt",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "",
+      "library": "",
+      "last_modified": "2026-12-17T14:41:38.000Z",
+      "gated": false
+    },
+    "cluster_id": "a62b2d64e5381d0a",
+    "merged_sources": [
+      "Hugging Face"
+    ],
+    "merged_urls": [
+      "https://huggingface.co/scoutminer/sn3-mix07-ckpt"
+    ],
+    "experiment": {
+      "can_test_free": true,
+      "confidence": "medium",
+      "options": [
+        {
+          "name": "Hugging Face model page",
+          "type": "huggingface_model",
+          "url": "https://huggingface.co/scoutminer/sn3-mix07-ckpt",
+          "status": "available"
+        }
+      ],
+      "hardware": {
+        "label": "estimated",
+        "cpu": "POSSIBLE",
+        "ram8": "POSSIBLE",
+        "vram8": "POSSIBLE",
+        "vram16": "EASY",
+        "cloud_demo": "POSSIBLE",
+        "params_b": null
+      },
+      "note": ""
+    },
+    "importance_score": 30,
+    "importance_reasons": [
+      "Published in last 24h",
+      "Free demo available"
+    ],
+    "importance_level": "LOW",
+    "trend_score": 40,
+    "trend_status": "RISING",
+    "trend_basis": "history-compared",
+    "ai": {
+      "summary_en": "scoutminer/sn3-mix07-ckpt (MODEL) via Hugging Face. Tags: safetensors, region:us",
+      "summary_ar": "رصد رادار الذكاء الاصطناعي: scoutminer/sn3-mix07-ckpt عبر Hugging Face. يمكن تجربته: Hugging Face model page",
+      "what": "scoutminer/sn3-mix07-ckpt — reported by Hugging Face.",
+      "why": "Categorized as MODEL with importance 30/100: Published in last 24h; Free demo available",
+      "whats_new": "Tags: safetensors, region:us",
+      "who": "AI builders, students, and content creators following open AI releases.",
+      "can_test": "Hugging Face model page",
+      "content_score": 36,
+      "content_formats": [
+        "LIVE TEST",
+        "TUTORIAL",
+        "SHORT",
+        "COMPARISON"
+      ],
+      "video_titles": [
+        "I tested scoutminer/sn3-mix07-ckpt so you don't have to",
+        "scoutminer/sn3-mix07-ckpt explained in 10 minutes",
+        "Is scoutminer/sn3-mix07-ckpt actually good? Honest test"
+      ],
+      "video_angles": [
+        "Potentially useful content angle: live first-test + honest verdict.",
+        "Potentially useful content angle: beginner-friendly setup walkthrough."
+      ],
+      "experiment_ideas": [
+        "Try the free option (Hugging Face model page) and record what breaks.",
+        "Compare against one well-known baseline on the same prompt."
+      ],
+      "creator_opportunity_score": 77,
+      "content_angle": "Hands-on look at scoutminer/sn3-mix07-ckpt: what it does, who it helps, and whether the free option works.",
+      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
+      "experiment_angle": "Run the free option (Hugging Face model page) on 3 fixed prompts and score the outputs.",
+      "tutorial_angle": "Beginner setup guide: from zero to first working result with scoutminer/sn3-mix07-ckpt.",
+      "comparison_angle": "scoutminer/sn3-mix07-ckpt vs the best-known alternative on the same task, same prompts.",
+      "ai_model": "deterministic-fallback"
+    }
+  },
+  {
+    "id": "611e23a7e756397d",
+    "title": "julianzia/boost-and-broadside-runs",
+    "url": "https://huggingface.co/julianzia/boost-and-broadside-runs",
+    "source": "Hugging Face",
+    "source_type": "huggingface",
+    "published_at": "2026-12-17T14:41:31.000Z",
+    "discovered_at": "2026-12-17T14:42:31+00:00",
+    "category": "MODEL",
+    "subcategories": [],
+    "description": "Tags: region:us",
+    "author": "julianzia",
+    "tags": [
+      "region:us"
+    ],
+    "raw_data": {
+      "model_id": "julianzia/boost-and-broadside-runs",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "",
+      "library": "",
+      "last_modified": "2026-12-17T14:41:31.000Z",
+      "gated": false
+    },
+    "cluster_id": "611e23a7e756397d",
+    "merged_sources": [
+      "Hugging Face"
+    ],
+    "merged_urls": [
+      "https://huggingface.co/julianzia/boost-and-broadside-runs"
+    ],
+    "experiment": {
+      "can_test_free": true,
+      "confidence": "medium",
+      "options": [
+        {
+          "name": "Hugging Face model page",
+          "type": "huggingface_model",
+          "url": "https://huggingface.co/julianzia/boost-and-broadside-runs",
+          "status": "available"
+        }
+      ],
+      "hardware": {
+        "label": "estimated",
+        "cpu": "POSSIBLE",
+        "ram8": "POSSIBLE",
+        "vram8": "POSSIBLE",
+        "vram16": "EASY",
+        "cloud_demo": "POSSIBLE",
+        "params_b": null
+      },
+      "note": ""
+    },
+    "importance_score": 30,
+    "importance_reasons": [
+      "Published in last 24h",
+      "Free demo available"
+    ],
+    "importance_level": "LOW",
+    "trend_score": 40,
+    "trend_status": "RISING",
+    "trend_basis": "history-compared",
+    "ai": {
+      "summary_en": "julianzia/boost-and-broadside-runs (MODEL) via Hugging Face. Tags: region:us",
+      "summary_ar": "رصد رادار الذكاء الاصطناعي: julianzia/boost-and-broadside-runs عبر Hugging Face. يمكن تجربته: Hugging Face model page",
+      "what": "julianzia/boost-and-broadside-runs — reported by Hugging Face.",
+      "why": "Categorized as MODEL with importance 30/100: Published in last 24h; Free demo available",
+      "whats_new": "Tags: region:us",
+      "who": "AI builders, students, and content creators following open AI releases.",
+      "can_test": "Hugging Face model page",
+      "content_score": 36,
+      "content_formats": [
+        "LIVE TEST",
+        "TUTORIAL",
+        "SHORT",
+        "COMPARISON"
+      ],
+      "video_titles": [
+        "I tested julianzia/boost-and-broadside-runs so you don't have to",
+        "julianzia/boost-and-broadside-runs explained in 10 minutes",
+        "Is julianzia/boost-and-broadside-runs actually good? Honest test"
+      ],
+      "video_angles": [
+        "Potentially useful content angle: live first-test + honest verdict.",
+        "Potentially useful content angle: beginner-friendly setup walkthrough."
+      ],
+      "experiment_ideas": [
+        "Try the free option (Hugging Face model page) and record what breaks.",
+        "Compare against one well-known baseline on the same prompt."
+      ],
+      "creator_opportunity_score": 77,
+      "content_angle": "Hands-on look at julianzia/boost-and-broadside-runs: what it does, who it helps, and whether the free option works.",
+      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
+      "experiment_angle": "Run the free option (Hugging Face model page) on 3 fixed prompts and score the outputs.",
+      "tutorial_angle": "Beginner setup guide: from zero to first working result with julianzia/boost-and-broadside-runs.",
+      "comparison_angle": "julianzia/boost-and-broadside-runs vs the best-known alternative on the same task, same prompts.",
+      "ai_model": "deterministic-fallback"
+    }
+  },
+  {
+    "id": "6f1006bf236d3739",
+    "title": "eric-h-christ/clubroom",
+    "url": "https://huggingface.co/eric-h-christ/clubroom",
+    "source": "Hugging Face",
+    "source_type": "huggingface",
+    "published_at": "2026-12-17T14:41:30.000Z",
+    "discovered_at": "2026-12-17T14:42:31+00:00",
+    "category": "MODEL",
+    "subcategories": [],
+    "description": "Tags: region:us",
+    "author": "eric-h-christ",
+    "tags": [
+      "region:us"
+    ],
+    "raw_data": {
+      "model_id": "eric-h-christ/clubroom",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "",
+      "library": "",
+      "last_modified": "2026-12-17T14:41:30.000Z",
+      "gated": false
+    },
+    "cluster_id": "6f1006bf236d3739",
+    "merged_sources": [
+      "Hugging Face"
+    ],
+    "merged_urls": [
+      "https://huggingface.co/eric-h-christ/clubroom"
+    ],
+    "experiment": {
+      "can_test_free": true,
+      "confidence": "medium",
+      "options": [
+        {
+          "name": "Hugging Face model page",
+          "type": "huggingface_model",
+          "url": "https://huggingface.co/eric-h-christ/clubroom",
+          "status": "available"
+        }
+      ],
+      "hardware": {
+        "label": "estimated",
+        "cpu": "POSSIBLE",
+        "ram8": "POSSIBLE",
+        "vram8": "POSSIBLE",
+        "vram16": "EASY",
+        "cloud_demo": "POSSIBLE",
+        "params_b": null
+      },
+      "note": ""
+    },
+    "importance_score": 30,
+    "importance_reasons": [
+      "Published in last 24h",
+      "Free demo available"
+    ],
+    "importance_level": "LOW",
+    "trend_score": 40,
+    "trend_status": "RISING",
+    "trend_basis": "single-run-signal",
+    "ai": {
+      "summary_en": "eric-h-christ/clubroom (MODEL) via Hugging Face. Tags: region:us",
+      "summary_ar": "رصد رادار الذكاء الاصطناعي: eric-h-christ/clubroom عبر Hugging Face. يمكن تجربته: Hugging Face model page",
+      "what": "eric-h-christ/clubroom — reported by Hugging Face.",
+      "why": "Categorized as MODEL with importance 30/100: Published in last 24h; Free demo available",
+      "whats_new": "Tags: region:us",
+      "who": "AI builders, students, and content creators following open AI releases.",
+      "can_test": "Hugging Face model page",
+      "content_score": 36,
+      "content_formats": [
+        "LIVE TEST",
+        "TUTORIAL",
+        "SHORT",
+        "COMPARISON"
+      ],
+      "video_titles": [
+        "I tested eric-h-christ/clubroom so you don't have to",
+        "eric-h-christ/clubroom explained in 10 minutes",
+        "Is eric-h-christ/clubroom actually good? Honest test"
+      ],
+      "video_angles": [
+        "Potentially useful content angle: live first-test + honest verdict.",
+        "Potentially useful content angle: beginner-friendly setup walkthrough."
+      ],
+      "experiment_ideas": [
+        "Try the free option (Hugging Face model page) and record what breaks.",
+        "Compare against one well-known baseline on the same prompt."
+      ],
+      "creator_opportunity_score": 77,
+      "content_angle": "Hands-on look at eric-h-christ/clubroom: what it does, who it helps, and whether the free option works.",
+      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
+      "experiment_angle": "Run the free option (Hugging Face model page) on 3 fixed prompts and score the outputs.",
+      "tutorial_angle": "Beginner setup guide: from zero to first working result with eric-h-christ/clubroom.",
+      "comparison_angle": "eric-h-christ/clubroom vs the best-known alternative on the same task, same prompts.",
+      "ai_model": "deterministic-fallback"
+    }
+  },
+  {
+    "id": "521f9752b2fd5558",
+    "title": "294-288-pretrain-interaction-3/1B-rtp-v2-law-branches",
+    "url": "https://huggingface.co/294-288-pretrain-interaction-3/1B-rtp-v2-law-branches",
+    "source": "Hugging Face",
+    "source_type": "huggingface",
+    "published_at": "2026-12-17T14:41:28.000Z",
+    "discovered_at": "2026-12-17T14:42:31+00:00",
+    "category": "MODEL",
+    "subcategories": [],
+    "description": "Tags: gpt-neox, text-generation, region:us",
+    "author": "294-288-pretrain-interaction-3",
+    "tags": [
+      "gpt-neox",
+      "text-generation",
+      "region:us"
+    ],
+    "raw_data": {
+      "model_id": "294-288-pretrain-interaction-3/1B-rtp-v2-law-branches",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "text-generation",
+      "library": "",
+      "last_modified": "2026-12-17T14:41:28.000Z",
+      "gated": false
+    },
+    "cluster_id": "521f9752b2fd5558",
+    "merged_sources": [
+      "Hugging Face"
+    ],
+    "merged_urls": [
+      "https://huggingface.co/294-288-pretrain-interaction-3/1B-rtp-v2-law-branches"
+    ],
+    "experiment": {
+      "can_test_free": true,
+      "confidence": "medium",
+      "options": [
+        {
+          "name": "Hugging Face model page",
+          "type": "huggingface_model",
+          "url": "https://huggingface.co/294-288-pretrain-interaction-3/1B-rtp-v2-law-branches",
+          "status": "available"
+        }
+      ],
+      "hardware": {
+        "label": "estimated",
+        "cpu": "POSSIBLE",
+        "ram8": "EASY",
+        "vram8": "EASY",
+        "vram16": "EASY",
+        "cloud_demo": "EASY",
+        "params_b": 1.0
+      },
+      "note": ""
+    },
+    "importance_score": 30,
+    "importance_reasons": [
+      "Published in last 24h",
+      "Free demo available"
+    ],
+    "importance_level": "LOW",
+    "trend_score": 40,
+    "trend_status": "RISING",
+    "trend_basis": "history-compared",
+    "ai": {
+      "summary_en": "294-288-pretrain-interaction-3/1B-rtp-v2-law-branches (MODEL) via Hugging Face. Tags: gpt-neox, text-generation, region:us",
+      "summary_ar": "رصد رادار الذكاء الاصطناعي: 294-288-pretrain-interaction-3/1B-rtp-v2-law-branches عبر Hugging Face. يمكن تجربته: Hugging Face model page",
+      "what": "294-288-pretrain-interaction-3/1B-rtp-v2-law-branches — reported by Hugging Face.",
+      "why": "Categorized as MODEL with importance 30/100: Published in last 24h; Free demo available",
+      "whats_new": "Tags: gpt-neox, text-generation, region:us",
+      "who": "AI builders, students, and content creators following open AI releases.",
+      "can_test": "Hugging Face model page",
+      "content_score": 36,
+      "content_formats": [
+        "LIVE TEST",
+        "TUTORIAL",
+        "SHORT",
+        "COMPARISON"
+      ],
+      "video_titles": [
+        "I tested 294-288-pretrain-interaction-3/1B-rtp-v2-law-branches so you don't have to",
+        "294-288-pretrain-interaction-3/1B-rtp-v2-law-branches explained in 10 minutes",
+        "Is 294-288-pretrain-interaction-3/1B-rtp-v2-law-branches actually good? Honest test"
+      ],
+      "video_angles": [
+        "Potentially useful content angle: live first-test + honest verdict.",
+        "Potentially useful content angle: beginner-friendly setup walkthrough."
+      ],
+      "experiment_ideas": [
+        "Try the free option (Hugging Face model page) and record what breaks.",
+        "Compare against one well-known baseline on the same prompt."
+      ],
+      "creator_opportunity_score": 77,
+      "content_angle": "Hands-on look at 294-288-pretrain-interaction-3/1B-rtp-v2-law-branches: what it does, who it helps, and whether the free option works.",
+      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
+      "experiment_angle": "Run the free option (Hugging Face model page) on 3 fixed prompts and score the outputs.",
+      "tutorial_angle": "Beginner setup guide: from zero to first working result with 294-288-pretrain-interaction-3/1B-rtp-v2-law-branches.",
+      "comparison_angle": "294-288-pretrain-interaction-3/1B-rtp-v2-law-branches vs the best-known alternative on the same task, same prompts.",
+      "ai_model": "deterministic-fallback"
+    }
+  },
+  {
+    "id": "2a33e058bc6b0953",
+    "title": "294-288-pretrain-interaction-3/1B-random-v2-law-branches",
+    "url": "https://huggingface.co/294-288-pretrain-interaction-3/1B-random-v2-law-branches",
+    "source": "Hugging Face",
+    "source_type": "huggingface",
+    "published_at": "2026-12-17T14:41:25.000Z",
+    "discovered_at": "2026-12-17T14:42:31+00:00",
+    "category": "MODEL",
+    "subcategories": [],
+    "description": "Tags: gpt-neox, text-generation, region:us",
+    "author": "294-288-pretrain-interaction-3",
+    "tags": [
+      "gpt-neox",
+      "text-generation",
+      "region:us"
+    ],
+    "raw_data": {
+      "model_id": "294-288-pretrain-interaction-3/1B-random-v2-law-branches",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "text-generation",
+      "library": "",
+      "last_modified": "2026-12-17T14:41:25.000Z",
+      "gated": false
+    },
+    "cluster_id": "2a33e058bc6b0953",
+    "merged_sources": [
+      "Hugging Face"
+    ],
+    "merged_urls": [
+      "https://huggingface.co/294-288-pretrain-interaction-3/1B-random-v2-law-branches"
+    ],
+    "experiment": {
+      "can_test_free": true,
+      "confidence": "medium",
+      "options": [
+        {
+          "name": "Hugging Face model page",
+          "type": "huggingface_model",
+          "url": "https://huggingface.co/294-288-pretrain-interaction-3/1B-random-v2-law-branches",
+          "status": "available"
+        }
+      ],
+      "hardware": {
+        "label": "estimated",
+        "cpu": "POSSIBLE",
+        "ram8": "EASY",
+        "vram8": "EASY",
+        "vram16": "EASY",
+        "cloud_demo": "EASY",
+        "params_b": 1.0
+      },
+      "note": ""
+    },
+    "importance_score": 30,
+    "importance_reasons": [
+      "Published in last 24h",
+      "Free demo available"
+    ],
+    "importance_level": "LOW",
+    "trend_score": 40,
+    "trend_status": "RISING",
+    "trend_basis": "single-run-signal",
+    "ai": {
+      "summary_en": "294-288-pretrain-interaction-3/1B-random-v2-law-branches (MODEL) via Hugging Face. Tags: gpt-neox, text-generation, region:us",
+      "summary_ar": "رصد رادار الذكاء الاصطناعي: 294-288-pretrain-interaction-3/1B-random-v2-law-branches عبر Hugging Face. يمكن تجربته: Hugging Face model page",
+      "what": "294-288-pretrain-interaction-3/1B-random-v2-law-branches — reported by Hugging Face.",
+      "why": "Categorized as MODEL with importance 30/100: Published in last 24h; Free demo available",
+      "whats_new": "Tags: gpt-neox, text-generation, region:us",
+      "who": "AI builders, students, and content creators following open AI releases.",
+      "can_test": "Hugging Face model page",
+      "content_score": 36,
+      "content_formats": [
+        "LIVE TEST",
+        "TUTORIAL",
+        "SHORT",
+        "COMPARISON"
+      ],
+      "video_titles": [
+        "I tested 294-288-pretrain-interaction-3/1B-random-v2-law-branches so you don't have to",
+        "294-288-pretrain-interaction-3/1B-random-v2-law-branches explained in 10 minutes",
+        "Is 294-288-pretrain-interaction-3/1B-random-v2-law-branches actually good? Honest test"
+      ],
+      "video_angles": [
+        "Potentially useful content angle: live first-test + honest verdict.",
+        "Potentially useful content angle: beginner-friendly setup walkthrough."
+      ],
+      "experiment_ideas": [
+        "Try the free option (Hugging Face model page) and record what breaks.",
+        "Compare against one well-known baseline on the same prompt."
+      ],
+      "creator_opportunity_score": 77,
+      "content_angle": "Hands-on look at 294-288-pretrain-interaction-3/1B-random-v2-law-branches: what it does, who it helps, and whether the free option works.",
+      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
+      "experiment_angle": "Run the free option (Hugging Face model page) on 3 fixed prompts and score the outputs.",
+      "tutorial_angle": "Beginner setup guide: from zero to first working result with 294-288-pretrain-interaction-3/1B-random-v2-law-branches.",
+      "comparison_angle": "294-288-pretrain-interaction-3/1B-random-v2-law-branches vs the best-known alternative on the same task, same prompts.",
+      "ai_model": "deterministic-fallback"
+    }
+  },
+  {
+    "id": "75757d9cb98046b1",
+    "title": "294-288-pretrain-interaction-3/410M-rtp-v2-law-branches",
+    "url": "https://huggingface.co/294-288-pretrain-interaction-3/410M-rtp-v2-law-branches",
+    "source": "Hugging Face",
+    "source_type": "huggingface",
+    "published_at": "2026-12-17T14:41:16.000Z",
+    "discovered_at": "2026-12-17T14:42:31+00:00",
+    "category": "MODEL",
+    "subcategories": [],
+    "description": "Tags: gpt-neox, text-generation, region:us",
+    "author": "294-288-pretrain-interaction-3",
+    "tags": [
+      "gpt-neox",
+      "text-generation",
+      "region:us"
+    ],
+    "raw_data": {
+      "model_id": "294-288-pretrain-interaction-3/410M-rtp-v2-law-branches",
+      "likes": 1,
+      "downloads": 0,
+      "pipeline_tag": "text-generation",
+      "library": "",
+      "last_modified": "2026-12-17T14:41:16.000Z",
+      "gated": false
+    },
+    "cluster_id": "75757d9cb98046b1",
+    "merged_sources": [
+      "Hugging Face"
+    ],
+    "merged_urls": [
+      "https://huggingface.co/294-288-pretrain-interaction-3/410M-rtp-v2-law-branches"
+    ],
+    "experiment": {
+      "can_test_free": true,
+      "confidence": "medium",
+      "options": [
+        {
+          "name": "Hugging Face model page",
+          "type": "huggingface_model",
+          "url": "https://huggingface.co/294-288-pretrain-interaction-3/410M-rtp-v2-law-branches",
+          "status": "available"
+        }
+      ],
+      "hardware": {
+        "label": "estimated",
+        "cpu": "POSSIBLE",
+        "ram8": "POSSIBLE",
+        "vram8": "POSSIBLE",
+        "vram16": "EASY",
+        "cloud_demo": "POSSIBLE",
+        "params_b": null
+      },
+      "note": ""
+    },
+    "importance_score": 30,
+    "importance_reasons": [
+      "Published in last 24h",
+      "Free demo available"
+    ],
+    "importance_level": "LOW",
+    "trend_score": 40,
+    "trend_status": "RISING",
+    "trend_basis": "history-compared",
+    "ai": {
+      "summary_en": "294-288-pretrain-interaction-3/410M-rtp-v2-law-branches (MODEL) via Hugging Face. Tags: gpt-neox, text-generation, region:us",
+      "summary_ar": "رصد رادار الذكاء الاصطناعي: 294-288-pretrain-interaction-3/410M-rtp-v2-law-branches عبر Hugging Face. يمكن تجربته: Hugging Face model page",
+      "what": "294-288-pretrain-interaction-3/410M-rtp-v2-law-branches — reported by Hugging Face.",
+      "why": "Categorized as MODEL with importance 30/100: Published in last 24h; Free demo available",
+      "whats_new": "Tags: gpt-neox, text-generation, region:us",
+      "who": "AI builders, students, and content creators following open AI releases.",
+      "can_test": "Hugging Face model page",
+      "content_score": 36,
+      "content_formats": [
+        "LIVE TEST",
+        "TUTORIAL",
+        "SHORT",
+        "COMPARISON"
+      ],
+      "video_titles": [
+        "I tested 294-288-pretrain-interaction-3/410M-rtp-v2-law-branches so you don't have to",
+        "294-288-pretrain-interaction-3/410M-rtp-v2-law-branches explained in 10 minutes",
+        "Is 294-288-pretrain-interaction-3/410M-rtp-v2-law-branches actually good? Honest test"
+      ],
+      "video_angles": [
+        "Potentially useful content angle: live first-test + honest verdict.",
+        "Potentially useful content angle: beginner-friendly setup walkthrough."
+      ],
+      "experiment_ideas": [
+        "Try the free option (Hugging Face model page) and record what breaks.",
+        "Compare against one well-known baseline on the same prompt."
+      ],
+      "creator_opportunity_score": 77,
+      "content_angle": "Hands-on look at 294-288-pretrain-interaction-3/410M-rtp-v2-law-branches: what it does, who it helps, and whether the free option works.",
+      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
+      "experiment_angle": "Run the free option (Hugging Face model page) on 3 fixed prompts and score the outputs.",
+      "tutorial_angle": "Beginner setup guide: from zero to first working result with 294-288-pretrain-interaction-3/410M-rtp-v2-law-branches.",
+      "comparison_angle": "294-288-pretrain-interaction-3/410M-rtp-v2-law-branches vs the best-known alternative on the same task, same prompts.",
+      "ai_model": "deterministic-fallback"
+    }
+  },
+  {
+    "id": "556ab0c216e2ae6e",
+    "title": "MohammadGholizadeh/Phi-3.5-mini-instruct-ai_supreme-gen4-s43",
+    "url": "https://huggingface.co/MohammadGholizadeh/Phi-3.5-mini-instruct-ai_supreme-gen4-s43",
+    "source": "Hugging Face",
+    "source_type": "huggingface",
+    "published_at": "2026-12-17T14:41:13.000Z",
+    "discovered_at": "2026-12-17T14:42:31+00:00",
+    "category": "MODEL",
+    "subcategories": [],
+    "description": "Tags: safetensors, region:us",
+    "author": "MohammadGholizadeh",
+    "tags": [
+      "safetensors",
+      "region:us"
+    ],
+    "raw_data": {
+      "model_id": "MohammadGholizadeh/Phi-3.5-mini-instruct-ai_supreme-gen4-s43",
+      "likes": 0,
+      "downloads": 0,
+      "pipeline_tag": "",
+      "library": "",
+      "last_modified": "2026-12-17T14:41:13.000Z",
+      "gated": false
+    },
+    "cluster_id": "556ab0c216e2ae6e",
+    "merged_sources": [
+      "Hugging Face"
+    ],
+    "merged_urls": [
+      "https://huggingface.co/MohammadGholizadeh/Phi-3.5-mini-instruct-ai_supreme-gen4-s43"
+    ],
+    "experiment": {
+      "can_test_free": true,
+      "confidence": "medium",
+      "options": [
+        {
+          "name": "Hugging Face model page",
+          "type": "huggingface_model",
+          "url": "https://huggingface.co/MohammadGholizadeh/Phi-3.5-mini-instruct-ai_supreme-gen4-s43",
+          "status": "available"
+        }
+      ],
+      "hardware": {
+        "label": "estimated",
+        "cpu": "POSSIBLE",
+        "ram8": "POSSIBLE",
+        "vram8": "POSSIBLE",
+        "vram16": "EASY",
+        "cloud_demo": "POSSIBLE",
+        "params_b": null
+      },
+      "note": ""
+    },
+    "importance_score": 30,
+    "importance_reasons": [
+      "Published in last 24h",
+      "Free demo available"
+    ],
+    "importance_level": "LOW",
+    "trend_score": 40,
+    "trend_status": "RISING",
+    "trend_basis": "single-run-signal",
+    "ai": {
+      "summary_en": "MohammadGholizadeh/Phi-3.5-mini-instruct-ai_supreme-gen4-s43 (MODEL) via Hugging Face. Tags: safetensors, region:us",
+      "summary_ar": "رصد رادار الذكاء الاصطناعي: MohammadGholizadeh/Phi-3.5-mini-instruct-ai_supreme-gen4-s43 عبر Hugging Face. يمكن تجربته: Hugging Face model page",
+      "what": "MohammadGholizadeh/Phi-3.5-mini-instruct-ai_supreme-gen4-s43 — reported by Hugging Face.",
+      "why": "Categorized as MODEL with importance 30/100: Published in last 24h; Free demo available",
+      "whats_new": "Tags: safetensors, region:us",
+      "who": "AI builders, students, and content creators following open AI releases.",
+      "can_test": "Hugging Face model page",
+      "content_score": 36,
+      "content_formats": [
+        "LIVE TEST",
+        "TUTORIAL",
+        "SHORT",
+        "COMPARISON"
+      ],
+      "video_titles": [
+        "I tested MohammadGholizadeh/Phi-3.5-mini-instruct-ai_supreme-gen4-s43 so you don't have to",
+        "MohammadGholizadeh/Phi-3.5-mini-instruct-ai_supreme-gen4-s43 explained in 10 minutes",
+        "Is MohammadGholizadeh/Phi-3.5-mini-instruct-ai_supreme-gen4-s43 actually good? Honest test"
+      ],
+      "video_angles": [
+        "Potentially useful content angle: live first-test + honest verdict.",
+        "Potentially useful content angle: beginner-friendly setup walkthrough."
+      ],
+      "experiment_ideas": [
+        "Try the free option (Hugging Face model page) and record what breaks.",
+        "Compare against one well-known baseline on the same prompt."
+      ],
+      "creator_opportunity_score": 77,
+      "content_angle": "Hands-on look at MohammadGholizadeh/Phi-3.5-mini-instruct-ai_supreme-gen4-s43: what it does, who it helps, and whether the free option works.",
+      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
+      "experiment_angle": "Run the free option (Hugging Face model page) on 3 fixed prompts and score the outputs.",
+      "tutorial_angle": "Beginner setup guide: from zero to first working result with MohammadGholizadeh/Phi-3.5-mini-instruct-ai_supreme-gen4-s43.",
+      "comparison_angle": "MohammadGholizadeh/Phi-3.5-mini-instruct-ai_supreme-gen4-s43 vs the best-known alternative on the same task, same prompts.",
+      "ai_model": "deterministic-fallback"
+    }
+  },
+  {
+    "id": "88d317b85d9af027",
+    "title": "DeepSeek: DeepSeek V4.1 Flash 1214",
+    "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+    "source": "OpenRouter",
+    "source_type": "openrouter",
+    "published_at": "2026-12-14T12:23:00+00:00",
+    "discovered_at": "2026-12-17T14:42:31+00:00",
+    "category": "MODEL",
+    "subcategories": [
+      "AGENT"
+    ],
+    "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
+    "author": "deepseek",
+    "tags": [
+      "openrouter",
+      "model"
+    ],
+    "raw_data": {
+      "model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "created": 1797250980,
+      "context_length": 1048576,
+      "prompt_price": "0.000000034",
+      "completion_price": "0.00000046",
+      "free": false,
+      "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    },
+    "cluster_id": "88d317b85d9af027",
+    "merged_sources": [
+      "OpenRouter"
+    ],
+    "merged_urls": [
+      "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214"
+    ],
+    "experiment": {
+      "can_test_free": true,
+      "confidence": "medium",
+      "options": [
+        {
+          "name": "OpenRouter (paid API)",
+          "type": "openrouter_model",
+          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+          "status": "available"
+        }
+      ],
+      "hardware": {
+        "label": "estimated",
+        "cpu": "POSSIBLE",
+        "ram8": "POSSIBLE",
+        "vram8": "POSSIBLE",
+        "vram16": "EASY",
+        "cloud_demo": "POSSIBLE",
+        "params_b": null
+      },
+      "note": ""
+    },
+    "importance_score": 16,
+    "importance_reasons": [
+      "Published this week",
+      "Free demo available"
+    ],
+    "importance_level": "LOW",
+    "trend_score": 12,
+    "trend_status": "STABLE",
+    "trend_basis": "history-compared",
+    "ai": {
+      "summary_en": "DeepSeek: DeepSeek V4.1 Flash 1214 (MODEL) via OpenRouter. DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
+      "summary_ar": "رصد رادار الذكاء الاصطناعي: DeepSeek: DeepSeek V4.1 Flash 1214 عبر OpenRouter. يمكن تجربته: OpenRouter (paid API)",
+      "what": "DeepSeek: DeepSeek V4.1 Flash 1214 — reported by OpenRouter.",
+      "why": "Categorized as MODEL with importance 16/100: Published this week; Free demo available",
+      "whats_new": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
+      "who": "AI builders, students, and content creators following open AI releases.",
+      "can_test": "OpenRouter (paid API)",
+      "content_score": 22,
+      "content_formats": [
+        "LIVE TEST",
+        "TUTORIAL",
+        "SHORT",
+        "COMPARISON"
+      ],
+      "video_titles": [
+        "I tested DeepSeek: DeepSeek V4.1 Flash 1214 so you don't have to",
+        "DeepSeek: DeepSeek V4.1 Flash 1214 explained in 10 minutes",
+        "Is DeepSeek: DeepSeek V4.1 Flash 1214 actually good? Honest test"
+      ],
+      "video_angles": [
+        "Potentially useful content angle: live first-test + honest verdict.",
+        "Potentially useful content angle: beginner-friendly setup walkthrough."
+      ],
+      "experiment_ideas": [
+        "Try the free option (OpenRouter (paid API)) and record what breaks.",
+        "Compare against one well-known baseline on the same prompt."
+      ],
+      "creator_opportunity_score": 77,
+      "content_angle": "Hands-on look at DeepSeek: DeepSeek V4.1 Flash 1214: what it does, who it helps, and whether the free option works.",
+      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
+      "experiment_angle": "Run the free option (OpenRouter (paid API)) on 3 fixed prompts and score the outputs.",
+      "tutorial_angle": "Beginner setup guide: from zero to first working result with DeepSeek: DeepSeek V4.1 Flash 1214.",
+      "comparison_angle": "DeepSeek: DeepSeek V4.1 Flash 1214 vs the best-known alternative on the same task, same prompts.",
+      "ai_model": "deterministic-fallback"
+    }
+  },
+  {
+    "id": "6d66af263e2456c9",
+    "title": "Space: open-llm-leaderboard/open_llm_leaderboard",
+    "url": "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard",
+    "source": "Hugging Face Spaces",
+    "source_type": "huggingface",
+    "published_at": "2023-04-17T11:40:06.000Z",
+    "discovered_at": "2026-12-17T14:42:31+00:00",
+    "category": "MODEL",
+    "subcategories": [
+      "TOOL"
+    ],
+    "description": "",
+    "author": "open-llm-leaderboard",
+    "tags": [
+      "space",
+      "demo"
+    ],
+    "raw_data": {
+      "space_id": "open-llm-leaderboard/open_llm_leaderboard",
+      "likes": 14178,
+      "sdk": "docker",
+      "last_modified": "",
+      "space_url": "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard"
+    },
+    "cluster_id": "6d66af263e2456c9",
+    "merged_sources": [
+      "Hugging Face Spaces"
+    ],
+    "merged_urls": [
+      "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard"
+    ],
+    "experiment": {
+      "can_test_free": true,
+      "confidence": "high",
+      "options": [
+        {
+          "name": "Hugging Face Space",
+          "type": "huggingface_space",
+          "url": "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard",
+          "status": "available"
+        }
+      ],
+      "hardware": {
+        "label": "estimated",
+        "cpu": "POSSIBLE",
+        "ram8": "POSSIBLE",
+        "vram8": "POSSIBLE",
+        "vram16": "EASY",
+        "cloud_demo": "POSSIBLE",
+        "params_b": null
+      },
+      "note": ""
+    },
+    "importance_score": 14,
+    "importance_reasons": [
+      "14,178 HF likes",
+      "Free demo available"
+    ],
+    "importance_level": "LOW",
+    "trend_score": 4,
+    "trend_status": "STABLE",
+    "trend_basis": "history-compared",
+    "ai": {
+      "summary_en": "Space: open-llm-leaderboard/open_llm_leaderboard (MODEL) via Hugging Face Spaces. New AI release tracked by AI RADAR.",
+      "summary_ar": "رصد رادار الذكاء الاصطناعي: Space: open-llm-leaderboard/open_llm_leaderboard عبر Hugging Face Spaces. يمكن تجربته: Hugging Face Space",
+      "what": "Space: open-llm-leaderboard/open_llm_leaderboard — reported by Hugging Face Spaces.",
+      "why": "Categorized as MODEL with importance 14/100: 14,178 HF likes; Free demo available",
+      "whats_new": "See source link for details.",
+      "who": "AI builders, students, and content creators following open AI releases.",
+      "can_test": "Hugging Face Space",
+      "content_score": 20,
+      "content_formats": [
+        "LIVE TEST",
+        "TUTORIAL",
+        "SHORT",
+        "COMPARISON"
+      ],
+      "video_titles": [
+        "I tested Space: open-llm-leaderboard/open_llm_leaderboard so you don't have to",
+        "Space: open-llm-leaderboard/open_llm_leaderboard explained in 10 minutes",
+        "Is Space: open-llm-leaderboard/open_llm_leaderboard actually good? Honest test"
+      ],
+      "video_angles": [
+        "Potentially useful content angle: live first-test + honest verdict.",
+        "Potentially useful content angle: beginner-friendly setup walkthrough."
+      ],
+      "experiment_ideas": [
+        "Try the free option (Hugging Face Space) and record what breaks.",
+        "Compare against one well-known baseline on the same prompt."
+      ],
+      "creator_opportunity_score": 62,
+      "content_angle": "Hands-on look at Space: open-llm-leaderboard/open_llm_leaderboard: what it does, who it helps, and whether the free option works.",
+      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
+      "experiment_angle": "Run the free option (Hugging Face Space) on 3 fixed prompts and score the outputs.",
+      "tutorial_angle": "Beginner setup guide: from zero to first working result with Space: open-llm-leaderboard/open_llm_leaderboard.",
+      "comparison_angle": "Space: open-llm-leaderboard/open_llm_leaderboard vs the best-known alternative on the same task, same prompts.",
+      "ai_model": "deterministic-fallback"
+    }
+  },
+  {
+    "id": "e3184197326d8015",
+    "title": "Google: Nano Banana 3",
+    "url": "https://openrouter.ai/google/gemini-nano-banana-3",
+    "source": "OpenRouter",
+    "source_type": "openrouter",
+    "published_at": "2026-12-08T17:02:46+00:00",
+    "discovered_at": "2026-12-17T14:42:31+00:00",
+    "category": "MODEL",
+    "subcategories": [],
+    "description": "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional text....",
+    "author": "google",
+    "tags": [
+      "openrouter",
+      "model"
+    ],
+    "raw_data": {
+      "model_id": "google/gemini-nano-banana-3",
+      "created": 1796749366,
+      "context_length": 131072,
+      "prompt_price": "0.0000015",
+      "completion_price": "0.0000075",
+      "free": false,
+      "hugging_face_id": ""
+    },
+    "cluster_id": "e3184197326d8015",
+    "merged_sources": [
+      "OpenRouter"
+    ],
+    "merged_urls": [
+      "https://openrouter.ai/google/gemini-nano-banana-3"
+    ],
+    "experiment": {
+      "can_test_free": true,
+      "confidence": "medium",
+      "options": [
+        {
+          "name": "OpenRouter (paid API)",
+          "type": "openrouter_model",
+          "url": "https://openrouter.ai/google/gemini-nano-banana-3",
+          "status": "available"
+        }
+      ],
+      "hardware": {
+        "label": "estimated",
+        "cpu": "POSSIBLE",
+        "ram8": "POSSIBLE",
+        "vram8": "POSSIBLE",
+        "vram16": "EASY",
+        "cloud_demo": "POSSIBLE",
+        "params_b": null
+      },
+      "note": ""
+    },
+    "importance_score": 8,
+    "importance_reasons": [
+      "Free demo available"
+    ],
+    "importance_level": "LOW",
+    "trend_score": 4,
+    "trend_status": "STABLE",
+    "trend_basis": "history-compared",
+    "ai": {
+      "summary_en": "Google: Nano Banana 3 (MODEL) via OpenRouter. Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional text....",
+      "summary_ar": "رصد رادار الذكاء الاصطناعي: Google: Nano Banana 3 عبر OpenRouter. يمكن تجربته: OpenRouter (paid API)",
+      "what": "Google: Nano Banana 3 — reported by OpenRouter.",
+      "why": "Categorized as MODEL with importance 8/100: Free demo available",
+      "whats_new": "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional text....",
+      "who": "AI builders, students, and content creators following open AI releases.",
+      "can_test": "OpenRouter (paid API)",
+      "content_score": 14,
+      "content_formats": [
+        "LIVE TEST",
+        "TUTORIAL",
+        "SHORT",
+        "COMPARISON"
+      ],
+      "video_titles": [
+        "I tested Google: Nano Banana 3 so you don't have to",
+        "Google: Nano Banana 3 explained in 10 minutes",
+        "Is Google: Nano Banana 3 actually good? Honest test"
+      ],
+      "video_angles": [
+        "Potentially useful content angle: live first-test + honest verdict.",
+        "Potentially useful content angle: beginner-friendly setup walkthrough."
+      ],
+      "experiment_ideas": [
+        "Try the free option (OpenRouter (paid API)) and record what breaks.",
+        "Compare against one well-known baseline on the same prompt."
+      ],
+      "creator_opportunity_score": 62,
+      "content_angle": "Hands-on look at Google: Nano Banana 3: what it does, who it helps, and whether the free option works.",
+      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
+      "experiment_angle": "Run the free option (OpenRouter (paid API)) on 3 fixed prompts and score the outputs.",
+      "tutorial_angle": "Beginner setup guide: from zero to first working result with Google: Nano Banana 3.",
+      "comparison_angle": "Google: Nano Banana 3 vs the best-known alternative on the same task, same prompts.",
+      "ai_model": "deterministic-fallback"
+    }
+  },
+  {
+    "id": "ad470960fdee1650",
+    "title": "Meta: Muse Ember 1.1",
+    "url": "https://openrouter.ai/meta/muse-ember-1.1",
+    "source": "OpenRouter",
+    "source_type": "openrouter",
+    "published_at": "2026-12-08T14:53:55+00:00",
+    "discovered_at": "2026-12-17T14:42:31+00:00",
+    "category": "MODEL",
+    "subcategories": [
+      "AGENT"
+    ],
+    "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document...",
+    "author": "meta",
+    "tags": [
+      "openrouter",
+      "model"
+    ],
+    "raw_data": {
+      "model_id": "meta/muse-ember-1.1",
+      "created": 1796741635,
+      "context_length": 1048576,
+      "prompt_price": "0.00000007",
+      "completion_price": "0.00000035",
+      "free": false,
+      "hugging_face_id": ""
+    },
+    "cluster_id": "ad470960fdee1650",
+    "merged_sources": [
+      "OpenRouter"
+    ],
+    "merged_urls": [
+      "https://openrouter.ai/meta/muse-ember-1.1"
+    ],
+    "experiment": {
+      "can_test_free": true,
+      "confidence": "medium",
+      "options": [
+        {
+          "name": "OpenRouter (paid API)",
+          "type": "openrouter_model",
+          "url": "https://openrouter.ai/meta/muse-ember-1.1",
+          "status": "available"
+        }
+      ],
+      "hardware": {
+        "label": "estimated",
+        "cpu": "POSSIBLE",
+        "ram8": "POSSIBLE",
+        "vram8": "POSSIBLE",
+        "vram16": "EASY",
+        "cloud_demo": "POSSIBLE",
+        "params_b": null
+      },
+      "note": ""
+    },
+    "importance_score": 8,
+    "importance_reasons": [
+      "Free demo available"
+    ],
+    "importance_level": "LOW",
+    "trend_score": 4,
+    "trend_status": "STABLE",
+    "trend_basis": "history-compared",
+    "ai": {
+      "summary_en": "Meta: Muse Ember 1.1 (MODEL) via OpenRouter. Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document...",
+      "summary_ar": "رصد رادار الذكاء الاصطناعي: Meta: Muse Ember 1.1 عبر OpenRouter. يمكن تجربته: OpenRouter (paid API)",
+      "what": "Meta: Muse Ember 1.1 — reported by OpenRouter.",
+      "why": "Categorized as MODEL with importance 8/100: Free demo available",
+      "whats_new": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document...",
+      "who": "AI builders, students, and content creators following open AI releases.",
+      "can_test": "OpenRouter (paid API)",
+      "content_score": 14,
+      "content_formats": [
+        "LIVE TEST",
+        "TUTORIAL",
+        "SHORT",
+        "COMPARISON"
+      ],
+      "video_titles": [
+        "I tested Meta: Muse Ember 1.1 so you don't have to",
+        "Meta: Muse Ember 1.1 explained in 10 minutes",
+        "Is Meta: Muse Ember 1.1 actually good? Honest test"
+      ],
+      "video_angles": [
+        "Potentially useful content angle: live first-test + honest verdict.",
+        "Potentially useful content angle: beginner-friendly setup walkthrough."
+      ],
+      "experiment_ideas": [
+        "Try the free option (OpenRouter (paid API)) and record what breaks.",
+        "Compare against one well-known baseline on the same prompt."
+      ],
+      "creator_opportunity_score": 62,
+      "content_angle": "Hands-on look at Meta: Muse Ember 1.1: what it does, who it helps, and whether the free option works.",
+      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
+      "experiment_angle": "Run the free option (OpenRouter (paid API)) on 3 fixed prompts and score the outputs.",
+      "tutorial_angle": "Beginner setup guide: from zero to first working result with Meta: Muse Ember 1.1.",
+      "comparison_angle": "Meta: Muse Ember 1.1 vs the best-known alternative on the same task, same prompts.",
+      "ai_model": "deterministic-fallback"
+    }
+  },
+  {
+    "id": "99c9bab517ec1b11",
+    "title": "Qwen: Qwen4 35B A3B",
+    "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
+    "source": "OpenRouter",
+    "source_type": "openrouter",
+    "published_at": "2026-12-04T02:21:08+00:00",
+    "discovered_at": "2026-12-17T14:42:31+00:00",
+    "category": "MODEL",
+    "subcategories": [
+      "AGENT"
+    ],
+    "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...",
+    "author": "qwen",
+    "tags": [
+      "openrouter",
+      "model"
+    ],
+    "raw_data": {
+      "model_id": "qwen/qwen4-35b-a3b",
+      "created": 1796350868,
+      "context_length": 1048576,
+      "prompt_price": "0.00000002",
+      "completion_price": "0.00000015",
+      "free": false,
+      "hugging_face_id": "Qwen/Qwen4-35B-A3B"
+    },
+    "cluster_id": "99c9bab517ec1b11",
+    "merged_sources": [
+      "OpenRouter"
+    ],
+    "merged_urls": [
+      "https://openrouter.ai/qwen/qwen4-35b-a3b"
+    ],
+    "experiment": {
+      "can_test_free": true,
+      "confidence": "medium",
+      "options": [
+        {
+          "name": "OpenRouter (paid API)",
+          "type": "openrouter_model",
+          "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
+          "status": "available"
+        }
+      ],
+      "hardware": {
+        "label": "estimated",
+        "cpu": "NOT PRACTICAL",
+        "ram8": "NOT PRACTICAL",
+        "vram8": "NOT PRACTICAL",
+        "vram16": "DIFFICULT",
+        "cloud_demo": "POSSIBLE",
+        "params_b": 35.0
+      },
+      "note": ""
+    },
+    "importance_score": 8,
+    "importance_reasons": [
+      "Free demo available"
+    ],
+    "importance_level": "LOW",
+    "trend_score": 4,
+    "trend_status": "STABLE",
+    "trend_basis": "history-compared",
+    "ai": {
+      "summary_en": "Qwen: Qwen4 35B A3B (MODEL) via OpenRouter. Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...",
+      "summary_ar": "رصد رادار الذكاء الاصطناعي: Qwen: Qwen4 35B A3B عبر OpenRouter. يمكن تجربته: OpenRouter (paid API)",
+      "what": "Qwen: Qwen4 35B A3B — reported by OpenRouter.",
+      "why": "Categorized as MODEL with importance 8/100: Free demo available",
+      "whats_new": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...",
+      "who": "AI builders, students, and content creators following open AI releases.",
+      "can_test": "OpenRouter (paid API)",
+      "content_score": 14,
+      "content_formats": [
+        "LIVE TEST",
+        "TUTORIAL",
+        "SHORT",
+        "COMPARISON"
+      ],
+      "video_titles": [
+        "I tested Qwen: Qwen4 35B A3B so you don't have to",
+        "Qwen: Qwen4 35B A3B explained in 10 minutes",
+        "Is Qwen: Qwen4 35B A3B actually good? Honest test"
+      ],
+      "video_angles": [
+        "Potentially useful content angle: live first-test + honest verdict.",
+        "Potentially useful content angle: beginner-friendly setup walkthrough."
+      ],
+      "experiment_ideas": [
+        "Try the free option (OpenRouter (paid API)) and record what breaks.",
+        "Compare against one well-known baseline on the same prompt."
+      ],
+      "creator_opportunity_score": 62,
+      "content_angle": "Hands-on look at Qwen: Qwen4 35B A3B: what it does, who it helps, and whether the free option works.",
+      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
+      "experiment_angle": "Run the free option (OpenRouter (paid API)) on 3 fixed prompts and score the outputs.",
+      "tutorial_angle": "Beginner setup guide: from zero to first working result with Qwen: Qwen4 35B A3B.",
+      "comparison_angle": "Qwen: Qwen4 35B A3B vs the best-known alternative on the same task, same prompts.",
+      "ai_model": "deterministic-fallback"
+    }
+  },
+  {
     "id": "79706807fd1a3ae8",
     "title": "microsoft/prompty",
     "url": "https://github.com/microsoft/prompty",
@@ -252,7 +3184,7 @@
     "importance_level": "LOW",
     "trend_score": 32,
     "trend_status": "STABLE",
-    "trend_basis": "single-run-signal",
+    "trend_basis": "history-compared",
     "ai": {
       "summary_en": "Trading Loops for Layers: Distilling Recurrent-Depth Transformers into Feed-Forward Students (MODEL) via arXiv. Recurrent-depth transformers such as Ouro and Huginn apply a shared block of layers several times. This buys depth without adding parameters, and it charges a full pass through the block for every loop at inference. We s",
       "summary_ar": "رصد رادار الذكاء الاصطناعي: Trading Loops for Layers: Distilling Recurrent-Depth Transformers into Feed-Forward Students عبر arXiv. لا يوجد رابط تجربة مجاني مؤكد بعد.",
@@ -351,7 +3283,7 @@
     "importance_level": "LOW",
     "trend_score": 32,
     "trend_status": "STABLE",
-    "trend_basis": "single-run-signal",
+    "trend_basis": "history-compared",
     "ai": {
       "summary_en": "Improving Shot Efficiency of a Perceptron-inspired Quantum Neural Network (MODEL) via arXiv. The output of a quantum neural network (QNN) is typically an expectation value estimated from a finite number of measurement repetitions, or shots, making the required shot count a central practical cost. How this cost d",
       "summary_ar": "رصد رادار الذكاء الاصطناعي: Improving Shot Efficiency of a Perceptron-inspired Quantum Neural Network عبر arXiv. لا يوجد رابط تجربة مجاني مؤكد بعد.",
@@ -439,24 +3371,24 @@
       },
       "note": "Paper only — no demo link found in metadata."
     },
-    "importance_score": 27,
+    "importance_score": 20,
     "importance_reasons": [
-      "Published in last 24h",
+      "Published in last 48h",
       "Peer-track research paper"
     ],
     "importance_level": "LOW",
-    "trend_score": 32,
+    "trend_score": 22,
     "trend_status": "STABLE",
-    "trend_basis": "single-run-signal",
+    "trend_basis": "history-compared",
     "ai": {
       "summary_en": "The Calibration Forward Is Part of the Artifact: Build Nondeterminism and Calibration-Execution Sensitivity in Weight-Only LLM Quantization (MODEL) via arXiv. Weight-only post-training quantization (PTQ) is usually treated as a deterministic map from base model, calibration data, and hyperparameters to a quantized checkpoint. We show that the artifact is also a function of how",
       "summary_ar": "رصد رادار الذكاء الاصطناعي: The Calibration Forward Is Part of the Artifact: Build Nondeterminism and Calibration-Execution Sensitivity in Weight-Only LLM Quantization عبر arXiv. لا يوجد رابط تجربة مجاني مؤكد بعد.",
       "what": "The Calibration Forward Is Part of the Artifact: Build Nondeterminism and Calibration-Execution Sensitivity in Weight-Only LLM Quantization — reported by arXiv.",
-      "why": "Categorized as MODEL with importance 27/100: Published in last 24h; Peer-track research paper",
+      "why": "Categorized as MODEL with importance 20/100: Published in last 48h; Peer-track research paper",
       "whats_new": "Weight-only post-training quantization (PTQ) is usually treated as a deterministic map from base model, calibration data, and hyperparameters to a quantized checkpoint. We show that the artifact is also a function of how its calibration forward pass executes. On Llama-3.1-8B-Instruct with GPTQ W4A16",
       "who": "AI builders, students, and content creators following open AI releases.",
       "can_test": "no verified free demo found yet",
-      "content_score": 27,
+      "content_score": 20,
       "content_formats": [
         "DEEP DIVE",
         "BEGINNER GUIDE",
@@ -546,7 +3478,7 @@
     "importance_level": "LOW",
     "trend_score": 32,
     "trend_status": "STABLE",
-    "trend_basis": "single-run-signal",
+    "trend_basis": "history-compared",
     "ai": {
       "summary_en": "Focused Diffusion: Improving Diffusion Vision-Language Models through Modality-Aware Masking (MODEL) via arXiv. Discrete diffusion vision-language models (VLMs) have recently shown strong potential in vision-language understanding. However, during training, diffusion models receive a loss signal only for masked tokens, leading to ",
       "summary_ar": "رصد رادار الذكاء الاصطناعي: Focused Diffusion: Improving Diffusion Vision-Language Models through Modality-Aware Masking عبر arXiv. لا يوجد رابط تجربة مجاني مؤكد بعد.",
@@ -2250,7 +5182,7 @@
       "downloads": 0,
       "pipeline_tag": "",
       "library": "",
-      "last_modified": "2026-12-17T07:51:30.000Z",
+      "last_modified": "2026-12-17T14:42:20.000Z",
       "gated": false
     },
     "cluster_id": "adc0aca45110b6a6",
@@ -3125,7 +6057,7 @@
     "importance_level": "LOW",
     "trend_score": 32,
     "trend_status": "STABLE",
-    "trend_basis": "single-run-signal",
+    "trend_basis": "history-compared",
     "ai": {
       "summary_en": "Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels (MODEL) via arXiv. Medical researchers rely heavily on case reports for tracking rare diseases. These documents are the richest resources for applications such as finding early drug side effects, yet manual annotation of free-text reports ",
       "summary_ar": "رصد رادار الذكاء الاصطناعي: Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels عبر arXiv. لا يوجد رابط تجربة مجاني مؤكد بعد.",
@@ -3223,7 +6155,7 @@
     "importance_level": "LOW",
     "trend_score": 32,
     "trend_status": "STABLE",
-    "trend_basis": "single-run-signal",
+    "trend_basis": "history-compared",
     "ai": {
       "summary_en": "PathMark: Structured Encoding and Two-Stage List Decoding for Multi-Bit LLM Watermarking (MODEL) via arXiv. Multi-bit watermarking enables source tracing of large language model (LLM) outputs. However, even a single bit error can lead to incorrect attribution. Reliable source tracing therefore requires accurate recovery of the",
       "summary_ar": "رصد رادار الذكاء الاصطناعي: PathMark: Structured Encoding and Two-Stage List Decoding for Multi-Bit LLM Watermarking عبر arXiv. لا يوجد رابط تجربة مجاني مؤكد بعد.",
@@ -3324,7 +6256,7 @@
     "importance_level": "LOW",
     "trend_score": 32,
     "trend_status": "STABLE",
-    "trend_basis": "single-run-signal",
+    "trend_basis": "history-compared",
     "ai": {
       "summary_en": "NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex (MODEL) via arXiv. Synthesizing tabular data sets with structured columns (numerical and categorical) alongside free-text columns (unconstrained-length text) presents challenges in fidelity, privacy, and computational and monetary cost. Pr",
       "summary_ar": "رصد رادار الذكاء الاصطناعي: NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex عبر arXiv. لا يوجد رابط تجربة مجاني مؤكد بعد.",
@@ -3425,7 +6357,7 @@
     "importance_level": "LOW",
     "trend_score": 32,
     "trend_status": "STABLE",
-    "trend_basis": "single-run-signal",
+    "trend_basis": "history-compared",
     "ai": {
       "summary_en": "Skydive Duo: Bridge, Don't Swallow -- A Differentiable Latent Harness for Frozen-LM Multimodality and Full-Duplex Speech (MODEL) via arXiv. Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either f",
       "summary_ar": "رصد رادار الذكاء الاصطناعي: Skydive Duo: Bridge, Don't Swallow -- A Differentiable Latent Harness for Frozen-LM Multimodality and Full-Duplex Speech عبر arXiv. لا يوجد رابط تجربة مجاني مؤكد بعد.",
@@ -3526,7 +6458,7 @@
     "importance_level": "LOW",
     "trend_score": 32,
     "trend_status": "STABLE",
-    "trend_basis": "single-run-signal",
+    "trend_basis": "history-compared",
     "ai": {
       "summary_en": "Do Language Models Cite What They Say? Evidence from ViOMuRe, a Vietnamese Benchmark for Citation-Grounded Question Answering (MODEL) via arXiv. Question answering systems increasingly cite the passages they read, yet few resources can check whether each statement is supported by the sentences it cites, and none exists for Vietnamese. We present ViOMuRe, to the b",
       "summary_ar": "رصد رادار الذكاء الاصطناعي: Do Language Models Cite What They Say? Evidence from ViOMuRe, a Vietnamese Benchmark for Citation-Grounded Question Answering عبر arXiv. لا يوجد رابط تجربة مجاني مؤكد بعد.",
@@ -3625,7 +6557,7 @@
     "importance_level": "LOW",
     "trend_score": 32,
     "trend_status": "STABLE",
-    "trend_basis": "single-run-signal",
+    "trend_basis": "history-compared",
     "ai": {
       "summary_en": "SPAL-EU: Measuring Multilingual Alignment with Minimal Pairs in Twelve European Languages (MODEL) via arXiv. Safety evaluations of large language models (LLMs) typically measure one failure at a time. Over-refusal (OR) benchmarks count refusals of harmless requests, while harm benchmarks count answers to harmful ones (under-ref",
       "summary_ar": "رصد رادار الذكاء الاصطناعي: SPAL-EU: Measuring Multilingual Alignment with Minimal Pairs in Twelve European Languages عبر arXiv. لا يوجد رابط تجربة مجاني مؤكد بعد.",
@@ -3726,7 +6658,7 @@
     "importance_level": "LOW",
     "trend_score": 32,
     "trend_status": "STABLE",
-    "trend_basis": "single-run-signal",
+    "trend_basis": "history-compared",
     "ai": {
       "summary_en": "Are we aligned yet? (MODEL) via arXiv. Large language models (LLMs) are the first artifacts capable of producing open-ended, human-like language. A growing body of research suggests that their activation patterns can predict human neural responses. These find",
       "summary_ar": "رصد رادار الذكاء الاصطناعي: Are we aligned yet? عبر arXiv. لا يوجد رابط تجربة مجاني مؤكد بعد.",
@@ -3823,7 +6755,7 @@
     "importance_level": "LOW",
     "trend_score": 32,
     "trend_status": "STABLE",
-    "trend_basis": "single-run-signal",
+    "trend_basis": "history-compared",
     "ai": {
       "summary_en": "Characterizing Paraphrase Inconsistency through Representational Geometry in LLM-Based Clinical Triage (MODEL) via arXiv. Large language models (LLMs) can generate inconsistent outputs across meaning-preserving paraphrases of the same input. While this is a known safety risk for clinical applications, much less is understood about how this ",
       "summary_ar": "رصد رادار الذكاء الاصطناعي: Characterizing Paraphrase Inconsistency through Representational Geometry in LLM-Based Clinical Triage عبر arXiv. لا يوجد رابط تجربة مجاني مؤكد بعد.",
@@ -3919,7 +6851,7 @@
     "importance_level": "LOW",
     "trend_score": 32,
     "trend_status": "STABLE",
-    "trend_basis": "single-run-signal",
+    "trend_basis": "history-compared",
     "ai": {
       "summary_en": "From Macro to Micro: Intent-Aware Micro-Assessment Generation (MODEL) via arXiv. Complex assessment questions often combine multiple concepts and skills, limiting the granularity of instructional feedback and competency evaluation. This paper introduces an intent-aware micro-assessment generation fra",
       "summary_ar": "رصد رادار الذكاء الاصطناعي: From Macro to Micro: Intent-Aware Micro-Assessment Generation عبر arXiv. لا يوجد رابط تجربة مجاني مؤكد بعد.",
@@ -5082,7 +8014,7 @@
       "downloads": 739,
       "pipeline_tag": "",
       "library": "",
-      "last_modified": "2026-12-17T01:10:25.000Z",
+      "last_modified": "2026-12-17T14:41:16.000Z",
       "gated": false
     },
     "cluster_id": "179e17a85e2d5f2f",
@@ -5122,7 +8054,7 @@
     "importance_level": "LOW",
     "trend_score": 40,
     "trend_status": "RISING",
-    "trend_basis": "history-compared",
+    "trend_basis": "single-run-signal",
     "ai": {
       "summary_en": "Thengbeo/titi-bot (MODEL) via Hugging Face. Tags: onnx, titi_filter_bot, region:us",
       "summary_ar": "رصد رادار الذكاء الاصطناعي: Thengbeo/titi-bot عبر Hugging Face. يمكن تجربته: Hugging Face model page",
@@ -5287,7 +8219,7 @@
       "downloads": 0,
       "pipeline_tag": "",
       "library": "",
-      "last_modified": "2026-12-17T07:51:51.000Z",
+      "last_modified": "2026-12-17T14:42:07.000Z",
       "gated": false
     },
     "cluster_id": "2664e73c6b9040d0",
@@ -5327,7 +8259,7 @@
     "importance_level": "LOW",
     "trend_score": 40,
     "trend_status": "RISING",
-    "trend_basis": "history-compared",
+    "trend_basis": "single-run-signal",
     "ai": {
       "summary_en": "smart-force/xandra-training-state (MODEL) via Hugging Face. Tags: region:us",
       "summary_ar": "رصد رادار الذكاء الاصطناعي: smart-force/xandra-training-state عبر Hugging Face. يمكن تجربته: Hugging Face model page",
@@ -6604,1228 +9536,6 @@
       "experiment_angle": "Run the free option (Hugging Face model page) on 3 fixed prompts and score the outputs.",
       "tutorial_angle": "Beginner setup guide: from zero to first working result with Tsotchke-Corporation/Selenite-Qwen4-35B-A3B-Abliterated-Clear.",
       "comparison_angle": "Tsotchke-Corporation/Selenite-Qwen4-35B-A3B-Abliterated-Clear vs the best-known alternative on the same task, same prompts.",
-      "ai_model": "deterministic-fallback"
-    }
-  },
-  {
-    "id": "b25a5c5b666cb7a8",
-    "title": "Tsotchke-Corporation/Selenite-Qwen4-35B-A3B-Clear",
-    "url": "https://huggingface.co/Tsotchke-Corporation/Selenite-Qwen4-35B-A3B-Clear",
-    "source": "Hugging Face",
-    "source_type": "huggingface",
-    "published_at": "2026-12-17T01:09:50.000Z",
-    "discovered_at": "2026-12-17T01:11:03+00:00",
-    "category": "MODEL",
-    "subcategories": [],
-    "description": "Tags: transformers, qwen4_moe, image-text-to-text, selenite, georefine",
-    "author": "Tsotchke-Corporation",
-    "tags": [
-      "transformers",
-      "qwen4_moe",
-      "image-text-to-text",
-      "selenite",
-      "georefine",
-      "clear",
-      "lossless-compression",
-      "bit-exact",
-      "bf16",
-      "bctx"
-    ],
-    "raw_data": {
-      "model_id": "Tsotchke-Corporation/Selenite-Qwen4-35B-A3B-Clear",
-      "likes": 8,
-      "downloads": 321,
-      "pipeline_tag": "image-text-to-text",
-      "library": "transformers",
-      "last_modified": "2026-12-17T01:09:50.000Z",
-      "gated": false
-    },
-    "cluster_id": "b25a5c5b666cb7a8",
-    "merged_sources": [
-      "Hugging Face"
-    ],
-    "merged_urls": [
-      "https://huggingface.co/Tsotchke-Corporation/Selenite-Qwen4-35B-A3B-Clear"
-    ],
-    "experiment": {
-      "can_test_free": true,
-      "confidence": "medium",
-      "options": [
-        {
-          "name": "Hugging Face model page",
-          "type": "huggingface_model",
-          "url": "https://huggingface.co/Tsotchke-Corporation/Selenite-Qwen4-35B-A3B-Clear",
-          "status": "available"
-        }
-      ],
-      "hardware": {
-        "label": "estimated",
-        "cpu": "NOT PRACTICAL",
-        "ram8": "NOT PRACTICAL",
-        "vram8": "NOT PRACTICAL",
-        "vram16": "DIFFICULT",
-        "cloud_demo": "POSSIBLE",
-        "params_b": 35.0
-      },
-      "note": ""
-    },
-    "importance_score": 30,
-    "importance_reasons": [
-      "Published in last 24h",
-      "Free demo available"
-    ],
-    "importance_level": "LOW",
-    "trend_score": 40,
-    "trend_status": "RISING",
-    "trend_basis": "single-run-signal",
-    "ai": {
-      "summary_en": "Tsotchke-Corporation/Selenite-Qwen4-35B-A3B-Clear (MODEL) via Hugging Face. Tags: transformers, qwen4_moe, image-text-to-text, selenite, georefine",
-      "summary_ar": "رصد رادار الذكاء الاصطناعي: Tsotchke-Corporation/Selenite-Qwen4-35B-A3B-Clear عبر Hugging Face. يمكن تجربته: Hugging Face model page",
-      "what": "Tsotchke-Corporation/Selenite-Qwen4-35B-A3B-Clear — reported by Hugging Face.",
-      "why": "Categorized as MODEL with importance 30/100: Published in last 24h; Free demo available",
-      "whats_new": "Tags: transformers, qwen4_moe, image-text-to-text, selenite, georefine",
-      "who": "AI builders, students, and content creators following open AI releases.",
-      "can_test": "Hugging Face model page",
-      "content_score": 36,
-      "content_formats": [
-        "LIVE TEST",
-        "TUTORIAL",
-        "SHORT",
-        "COMPARISON"
-      ],
-      "video_titles": [
-        "I tested Tsotchke-Corporation/Selenite-Qwen4-35B-A3B-Clear so you don't have to",
-        "Tsotchke-Corporation/Selenite-Qwen4-35B-A3B-Clear explained in 10 minutes",
-        "Is Tsotchke-Corporation/Selenite-Qwen4-35B-A3B-Clear actually good? Honest test"
-      ],
-      "video_angles": [
-        "Potentially useful content angle: live first-test + honest verdict.",
-        "Potentially useful content angle: beginner-friendly setup walkthrough."
-      ],
-      "experiment_ideas": [
-        "Try the free option (Hugging Face model page) and record what breaks.",
-        "Compare against one well-known baseline on the same prompt."
-      ],
-      "creator_opportunity_score": 77,
-      "content_angle": "Hands-on look at Tsotchke-Corporation/Selenite-Qwen4-35B-A3B-Clear: what it does, who it helps, and whether the free option works.",
-      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
-      "experiment_angle": "Run the free option (Hugging Face model page) on 3 fixed prompts and score the outputs.",
-      "tutorial_angle": "Beginner setup guide: from zero to first working result with Tsotchke-Corporation/Selenite-Qwen4-35B-A3B-Clear.",
-      "comparison_angle": "Tsotchke-Corporation/Selenite-Qwen4-35B-A3B-Clear vs the best-known alternative on the same task, same prompts.",
-      "ai_model": "deterministic-fallback"
-    }
-  },
-  {
-    "id": "fc97e8f6c01b0fdc",
-    "title": "Tsotchke-Corporation/Selenite-Qwen3.8-27B-Abliterated-Facet",
-    "url": "https://huggingface.co/Tsotchke-Corporation/Selenite-Qwen3.8-27B-Abliterated-Facet",
-    "source": "Hugging Face",
-    "source_type": "huggingface",
-    "published_at": "2026-12-17T01:09:50.000Z",
-    "discovered_at": "2026-12-17T01:11:03+00:00",
-    "category": "MODEL",
-    "subcategories": [],
-    "description": "Tags: transformers, qwen3_5, image-text-to-text, selenite, selenite-facet",
-    "author": "Tsotchke-Corporation",
-    "tags": [
-      "transformers",
-      "qwen3_5",
-      "image-text-to-text",
-      "selenite",
-      "selenite-facet",
-      "georefine",
-      "facet",
-      "abliterated",
-      "uncensored",
-      "mpoa"
-    ],
-    "raw_data": {
-      "model_id": "Tsotchke-Corporation/Selenite-Qwen3.8-27B-Abliterated-Facet",
-      "likes": 0,
-      "downloads": 1,
-      "pipeline_tag": "image-text-to-text",
-      "library": "transformers",
-      "last_modified": "2026-12-17T01:09:50.000Z",
-      "gated": false
-    },
-    "cluster_id": "fc97e8f6c01b0fdc",
-    "merged_sources": [
-      "Hugging Face"
-    ],
-    "merged_urls": [
-      "https://huggingface.co/Tsotchke-Corporation/Selenite-Qwen3.8-27B-Abliterated-Facet"
-    ],
-    "experiment": {
-      "can_test_free": true,
-      "confidence": "medium",
-      "options": [
-        {
-          "name": "Hugging Face model page",
-          "type": "huggingface_model",
-          "url": "https://huggingface.co/Tsotchke-Corporation/Selenite-Qwen3.8-27B-Abliterated-Facet",
-          "status": "available"
-        }
-      ],
-      "hardware": {
-        "label": "estimated",
-        "cpu": "NOT PRACTICAL",
-        "ram8": "NOT PRACTICAL",
-        "vram8": "NOT PRACTICAL",
-        "vram16": "DIFFICULT",
-        "cloud_demo": "POSSIBLE",
-        "params_b": 27.0
-      },
-      "note": ""
-    },
-    "importance_score": 30,
-    "importance_reasons": [
-      "Published in last 24h",
-      "Free demo available"
-    ],
-    "importance_level": "LOW",
-    "trend_score": 40,
-    "trend_status": "RISING",
-    "trend_basis": "single-run-signal",
-    "ai": {
-      "summary_en": "Tsotchke-Corporation/Selenite-Qwen3.8-27B-Abliterated-Facet (MODEL) via Hugging Face. Tags: transformers, qwen3_5, image-text-to-text, selenite, selenite-facet",
-      "summary_ar": "رصد رادار الذكاء الاصطناعي: Tsotchke-Corporation/Selenite-Qwen3.8-27B-Abliterated-Facet عبر Hugging Face. يمكن تجربته: Hugging Face model page",
-      "what": "Tsotchke-Corporation/Selenite-Qwen3.8-27B-Abliterated-Facet — reported by Hugging Face.",
-      "why": "Categorized as MODEL with importance 30/100: Published in last 24h; Free demo available",
-      "whats_new": "Tags: transformers, qwen3_5, image-text-to-text, selenite, selenite-facet",
-      "who": "AI builders, students, and content creators following open AI releases.",
-      "can_test": "Hugging Face model page",
-      "content_score": 36,
-      "content_formats": [
-        "LIVE TEST",
-        "TUTORIAL",
-        "SHORT",
-        "COMPARISON"
-      ],
-      "video_titles": [
-        "I tested Tsotchke-Corporation/Selenite-Qwen3.8-27B-Abliterated-Facet so you don't have to",
-        "Tsotchke-Corporation/Selenite-Qwen3.8-27B-Abliterated-Facet explained in 10 minutes",
-        "Is Tsotchke-Corporation/Selenite-Qwen3.8-27B-Abliterated-Facet actually good? Honest test"
-      ],
-      "video_angles": [
-        "Potentially useful content angle: live first-test + honest verdict.",
-        "Potentially useful content angle: beginner-friendly setup walkthrough."
-      ],
-      "experiment_ideas": [
-        "Try the free option (Hugging Face model page) and record what breaks.",
-        "Compare against one well-known baseline on the same prompt."
-      ],
-      "creator_opportunity_score": 77,
-      "content_angle": "Hands-on look at Tsotchke-Corporation/Selenite-Qwen3.8-27B-Abliterated-Facet: what it does, who it helps, and whether the free option works.",
-      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
-      "experiment_angle": "Run the free option (Hugging Face model page) on 3 fixed prompts and score the outputs.",
-      "tutorial_angle": "Beginner setup guide: from zero to first working result with Tsotchke-Corporation/Selenite-Qwen3.8-27B-Abliterated-Facet.",
-      "comparison_angle": "Tsotchke-Corporation/Selenite-Qwen3.8-27B-Abliterated-Facet vs the best-known alternative on the same task, same prompts.",
-      "ai_model": "deterministic-fallback"
-    }
-  },
-  {
-    "id": "133ec75b5228414d",
-    "title": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-    "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch",
-    "source": "OpenRouter",
-    "source_type": "openrouter",
-    "published_at": "2026-12-14T12:23:00+00:00",
-    "discovered_at": "2026-12-17T01:11:03+00:00",
-    "category": "MODEL",
-    "subcategories": [
-      "AGENT"
-    ],
-    "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
-    "author": "deepseek",
-    "tags": [
-      "openrouter",
-      "model"
-    ],
-    "raw_data": {
-      "model_id": "deepseek/deepseek-v4.1-flash-1214:batch",
-      "created": 1797250980,
-      "context_length": 1048576,
-      "prompt_price": "0.00000005",
-      "completion_price": "0.00000015",
-      "free": false,
-      "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214"
-    },
-    "cluster_id": "133ec75b5228414d",
-    "merged_sources": [
-      "OpenRouter"
-    ],
-    "merged_urls": [
-      "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch"
-    ],
-    "experiment": {
-      "can_test_free": true,
-      "confidence": "medium",
-      "options": [
-        {
-          "name": "OpenRouter (paid API)",
-          "type": "openrouter_model",
-          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch",
-          "status": "available"
-        }
-      ],
-      "hardware": {
-        "label": "estimated",
-        "cpu": "POSSIBLE",
-        "ram8": "POSSIBLE",
-        "vram8": "POSSIBLE",
-        "vram16": "EASY",
-        "cloud_demo": "POSSIBLE",
-        "params_b": null
-      },
-      "note": ""
-    },
-    "importance_score": 16,
-    "importance_reasons": [
-      "Published this week",
-      "Free demo available"
-    ],
-    "importance_level": "LOW",
-    "trend_score": 22,
-    "trend_status": "STABLE",
-    "trend_basis": "history-compared",
-    "ai": {
-      "summary_en": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch) (MODEL) via OpenRouter. DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
-      "summary_ar": "رصد رادار الذكاء الاصطناعي: DeepSeek: DeepSeek V4.1 Flash 1214 (batch) عبر OpenRouter. يمكن تجربته: OpenRouter (paid API)",
-      "what": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch) — reported by OpenRouter.",
-      "why": "Categorized as MODEL with importance 16/100: Published this week; Free demo available",
-      "whats_new": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
-      "who": "AI builders, students, and content creators following open AI releases.",
-      "can_test": "OpenRouter (paid API)",
-      "content_score": 22,
-      "content_formats": [
-        "LIVE TEST",
-        "TUTORIAL",
-        "SHORT",
-        "COMPARISON"
-      ],
-      "video_titles": [
-        "I tested DeepSeek: DeepSeek V4.1 Flash 1214 (batch) so you don't have to",
-        "DeepSeek: DeepSeek V4.1 Flash 1214 (batch) explained in 10 minutes",
-        "Is DeepSeek: DeepSeek V4.1 Flash 1214 (batch) actually good? Honest test"
-      ],
-      "video_angles": [
-        "Potentially useful content angle: live first-test + honest verdict.",
-        "Potentially useful content angle: beginner-friendly setup walkthrough."
-      ],
-      "experiment_ideas": [
-        "Try the free option (OpenRouter (paid API)) and record what breaks.",
-        "Compare against one well-known baseline on the same prompt."
-      ],
-      "creator_opportunity_score": 77,
-      "content_angle": "Hands-on look at DeepSeek: DeepSeek V4.1 Flash 1214 (batch): what it does, who it helps, and whether the free option works.",
-      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
-      "experiment_angle": "Run the free option (OpenRouter (paid API)) on 3 fixed prompts and score the outputs.",
-      "tutorial_angle": "Beginner setup guide: from zero to first working result with DeepSeek: DeepSeek V4.1 Flash 1214 (batch).",
-      "comparison_angle": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch) vs the best-known alternative on the same task, same prompts.",
-      "ai_model": "deterministic-fallback"
-    }
-  },
-  {
-    "id": "0de1f4aa7bccef8e",
-    "title": "Qwen: Qwen4 35B A3B (TEE)",
-    "url": "https://openrouter.ai/qwen/qwen4-35b-a3b:tee",
-    "source": "OpenRouter",
-    "source_type": "openrouter",
-    "published_at": "2026-12-04T02:21:08+00:00",
-    "discovered_at": "2026-12-17T01:11:03+00:00",
-    "category": "MODEL",
-    "subcategories": [
-      "AGENT"
-    ],
-    "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...",
-    "author": "qwen",
-    "tags": [
-      "openrouter",
-      "model"
-    ],
-    "raw_data": {
-      "model_id": "qwen/qwen4-35b-a3b:tee",
-      "created": 1796350868,
-      "context_length": 1048576,
-      "prompt_price": "0.000000029",
-      "completion_price": "0.000000175",
-      "free": false,
-      "hugging_face_id": "Qwen/Qwen4-35B-A3B"
-    },
-    "cluster_id": "0de1f4aa7bccef8e",
-    "merged_sources": [
-      "OpenRouter"
-    ],
-    "merged_urls": [
-      "https://openrouter.ai/qwen/qwen4-35b-a3b:tee"
-    ],
-    "experiment": {
-      "can_test_free": true,
-      "confidence": "medium",
-      "options": [
-        {
-          "name": "OpenRouter (paid API)",
-          "type": "openrouter_model",
-          "url": "https://openrouter.ai/qwen/qwen4-35b-a3b:tee",
-          "status": "available"
-        }
-      ],
-      "hardware": {
-        "label": "estimated",
-        "cpu": "NOT PRACTICAL",
-        "ram8": "NOT PRACTICAL",
-        "vram8": "NOT PRACTICAL",
-        "vram16": "DIFFICULT",
-        "cloud_demo": "POSSIBLE",
-        "params_b": 35.0
-      },
-      "note": ""
-    },
-    "importance_score": 8,
-    "importance_reasons": [
-      "Free demo available"
-    ],
-    "importance_level": "LOW",
-    "trend_score": 4,
-    "trend_status": "STABLE",
-    "trend_basis": "history-compared",
-    "ai": {
-      "summary_en": "Qwen: Qwen4 35B A3B (TEE) (MODEL) via OpenRouter. Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...",
-      "summary_ar": "رصد رادار الذكاء الاصطناعي: Qwen: Qwen4 35B A3B (TEE) عبر OpenRouter. يمكن تجربته: OpenRouter (paid API)",
-      "what": "Qwen: Qwen4 35B A3B (TEE) — reported by OpenRouter.",
-      "why": "Categorized as MODEL with importance 8/100: Free demo available",
-      "whats_new": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...",
-      "who": "AI builders, students, and content creators following open AI releases.",
-      "can_test": "OpenRouter (paid API)",
-      "content_score": 14,
-      "content_formats": [
-        "LIVE TEST",
-        "TUTORIAL",
-        "SHORT",
-        "COMPARISON"
-      ],
-      "video_titles": [
-        "I tested Qwen: Qwen4 35B A3B (TEE) so you don't have to",
-        "Qwen: Qwen4 35B A3B (TEE) explained in 10 minutes",
-        "Is Qwen: Qwen4 35B A3B (TEE) actually good? Honest test"
-      ],
-      "video_angles": [
-        "Potentially useful content angle: live first-test + honest verdict.",
-        "Potentially useful content angle: beginner-friendly setup walkthrough."
-      ],
-      "experiment_ideas": [
-        "Try the free option (OpenRouter (paid API)) and record what breaks.",
-        "Compare against one well-known baseline on the same prompt."
-      ],
-      "creator_opportunity_score": 62,
-      "content_angle": "Hands-on look at Qwen: Qwen4 35B A3B (TEE): what it does, who it helps, and whether the free option works.",
-      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
-      "experiment_angle": "Run the free option (OpenRouter (paid API)) on 3 fixed prompts and score the outputs.",
-      "tutorial_angle": "Beginner setup guide: from zero to first working result with Qwen: Qwen4 35B A3B (TEE).",
-      "comparison_angle": "Qwen: Qwen4 35B A3B (TEE) vs the best-known alternative on the same task, same prompts.",
-      "ai_model": "deterministic-fallback"
-    }
-  },
-  {
-    "id": "db7726b6d81aa60c",
-    "title": "MiniMax: MiniMax M4",
-    "url": "https://openrouter.ai/minimax/minimax-m4",
-    "source": "OpenRouter",
-    "source_type": "openrouter",
-    "published_at": "2026-12-03T15:24:49+00:00",
-    "discovered_at": "2026-12-17T01:11:03+00:00",
-    "category": "MODEL",
-    "subcategories": [
-      "AGENT"
-    ],
-    "description": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon...",
-    "author": "minimax",
-    "tags": [
-      "openrouter",
-      "model"
-    ],
-    "raw_data": {
-      "model_id": "minimax/minimax-m4",
-      "created": 1796311489,
-      "context_length": 1000000,
-      "prompt_price": "0.0000008",
-      "completion_price": "0.0000031",
-      "free": false,
-      "hugging_face_id": ""
-    },
-    "cluster_id": "db7726b6d81aa60c",
-    "merged_sources": [
-      "OpenRouter"
-    ],
-    "merged_urls": [
-      "https://openrouter.ai/minimax/minimax-m4"
-    ],
-    "experiment": {
-      "can_test_free": true,
-      "confidence": "medium",
-      "options": [
-        {
-          "name": "OpenRouter (paid API)",
-          "type": "openrouter_model",
-          "url": "https://openrouter.ai/minimax/minimax-m4",
-          "status": "available"
-        }
-      ],
-      "hardware": {
-        "label": "estimated",
-        "cpu": "NOT PRACTICAL",
-        "ram8": "NOT PRACTICAL",
-        "vram8": "NOT PRACTICAL",
-        "vram16": "DIFFICULT",
-        "cloud_demo": "POSSIBLE",
-        "params_b": 66.0
-      },
-      "note": ""
-    },
-    "importance_score": 8,
-    "importance_reasons": [
-      "Free demo available"
-    ],
-    "importance_level": "LOW",
-    "trend_score": 4,
-    "trend_status": "STABLE",
-    "trend_basis": "history-compared",
-    "ai": {
-      "summary_en": "MiniMax: MiniMax M4 (MODEL) via OpenRouter. MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon..",
-      "summary_ar": "رصد رادار الذكاء الاصطناعي: MiniMax: MiniMax M4 عبر OpenRouter. يمكن تجربته: OpenRouter (paid API)",
-      "what": "MiniMax: MiniMax M4 — reported by OpenRouter.",
-      "why": "Categorized as MODEL with importance 8/100: Free demo available",
-      "whats_new": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon...",
-      "who": "AI builders, students, and content creators following open AI releases.",
-      "can_test": "OpenRouter (paid API)",
-      "content_score": 14,
-      "content_formats": [
-        "LIVE TEST",
-        "TUTORIAL",
-        "SHORT",
-        "COMPARISON"
-      ],
-      "video_titles": [
-        "I tested MiniMax: MiniMax M4 so you don't have to",
-        "MiniMax: MiniMax M4 explained in 10 minutes",
-        "Is MiniMax: MiniMax M4 actually good? Honest test"
-      ],
-      "video_angles": [
-        "Potentially useful content angle: live first-test + honest verdict.",
-        "Potentially useful content angle: beginner-friendly setup walkthrough."
-      ],
-      "experiment_ideas": [
-        "Try the free option (OpenRouter (paid API)) and record what breaks.",
-        "Compare against one well-known baseline on the same prompt."
-      ],
-      "creator_opportunity_score": 62,
-      "content_angle": "Hands-on look at MiniMax: MiniMax M4: what it does, who it helps, and whether the free option works.",
-      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
-      "experiment_angle": "Run the free option (OpenRouter (paid API)) on 3 fixed prompts and score the outputs.",
-      "tutorial_angle": "Beginner setup guide: from zero to first working result with MiniMax: MiniMax M4.",
-      "comparison_angle": "MiniMax: MiniMax M4 vs the best-known alternative on the same task, same prompts.",
-      "ai_model": "deterministic-fallback"
-    }
-  },
-  {
-    "id": "b35c99b6f81d04b3",
-    "title": "kodustech/kodus-ai",
-    "url": "https://github.com/kodustech/kodus-ai",
-    "source": "GitHub",
-    "source_type": "github",
-    "published_at": "2026-12-16T18:29:13Z",
-    "discovered_at": "2026-12-16T18:29:29+00:00",
-    "category": "MODEL",
-    "subcategories": [
-      "GITHUB",
-      "OPEN_SOURCE"
-    ],
-    "description": "Open source, self-hosted AI code review. Bring your own LLM.",
-    "author": "kodustech",
-    "tags": [
-      "TypeScript"
-    ],
-    "raw_data": {
-      "stars": 1733,
-      "forks": 223,
-      "language": "TypeScript",
-      "open_issues": 284,
-      "updated_at": "2026-12-16T22:01:10Z",
-      "pushed_at": "2026-12-17T01:05:30Z"
-    },
-    "cluster_id": "b35c99b6f81d04b3",
-    "merged_sources": [
-      "GitHub"
-    ],
-    "merged_urls": [
-      "https://github.com/kodustech/kodus-ai"
-    ],
-    "experiment": {
-      "can_test_free": true,
-      "confidence": "medium",
-      "options": [
-        {
-          "name": "GitHub repo (code + setup)",
-          "type": "github_repo",
-          "url": "https://github.com/kodustech/kodus-ai",
-          "status": "available"
-        }
-      ],
-      "hardware": {
-        "label": "estimated",
-        "cpu": "POSSIBLE",
-        "ram8": "POSSIBLE",
-        "vram8": "POSSIBLE",
-        "vram16": "EASY",
-        "cloud_demo": "POSSIBLE",
-        "params_b": null
-      },
-      "note": ""
-    },
-    "importance_score": 47,
-    "importance_reasons": [
-      "Published in last 24h",
-      "Open-source",
-      "Free demo available"
-    ],
-    "importance_level": "NORMAL",
-    "trend_score": 46,
-    "trend_status": "RISING",
-    "trend_basis": "history-compared",
-    "ai": {
-      "summary_en": "kodustech/kodus-ai (MODEL) via GitHub. Open source, self-hosted AI code review. Bring your own LLM.",
-      "summary_ar": "رصد رادار الذكاء الاصطناعي: kodustech/kodus-ai عبر GitHub. يمكن تجربته: GitHub repo (code + setup)",
-      "what": "kodustech/kodus-ai — reported by GitHub.",
-      "why": "Categorized as MODEL with importance 47/100: Published in last 24h; Open-source; Free demo available",
-      "whats_new": "Open source, self-hosted AI code review. Bring your own LLM.",
-      "who": "AI builders, students, and content creators following open AI releases.",
-      "can_test": "GitHub repo (code + setup)",
-      "content_score": 53,
-      "content_formats": [
-        "LIVE TEST",
-        "TUTORIAL",
-        "SHORT",
-        "COMPARISON"
-      ],
-      "video_titles": [
-        "I tested kodustech/kodus-ai so you don't have to",
-        "kodustech/kodus-ai explained in 10 minutes",
-        "Is kodustech/kodus-ai actually good? Honest test"
-      ],
-      "video_angles": [
-        "Potentially useful content angle: live first-test + honest verdict.",
-        "Potentially useful content angle: beginner-friendly setup walkthrough."
-      ],
-      "experiment_ideas": [
-        "Try the free option (GitHub repo (code + setup)) and record what breaks.",
-        "Compare against one well-known baseline on the same prompt."
-      ],
-      "creator_opportunity_score": 77,
-      "content_angle": "Hands-on look at kodustech/kodus-ai: what it does, who it helps, and whether the free option works.",
-      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
-      "experiment_angle": "Run the free option (GitHub repo (code + setup)) on 3 fixed prompts and score the outputs.",
-      "tutorial_angle": "Beginner setup guide: from zero to first working result with kodustech/kodus-ai.",
-      "comparison_angle": "kodustech/kodus-ai vs the best-known alternative on the same task, same prompts.",
-      "ai_model": "deterministic-skipped"
-    }
-  },
-  {
-    "id": "0626cf7653885e12",
-    "title": "0xPlaygrounds/rig",
-    "url": "https://github.com/0xPlaygrounds/rig",
-    "source": "GitHub",
-    "source_type": "github",
-    "published_at": "2026-12-16T16:47:04Z",
-    "discovered_at": "2026-12-16T18:29:23+00:00",
-    "category": "MODEL",
-    "subcategories": [
-      "GITHUB",
-      "OPEN_SOURCE"
-    ],
-    "description": "⚙️🦀 Build modular and scalable LLM Applications in Rust",
-    "author": "0xPlaygrounds",
-    "tags": [
-      "Rust"
-    ],
-    "raw_data": {
-      "stars": 9472,
-      "forks": 1056,
-      "language": "Rust",
-      "open_issues": 107,
-      "updated_at": "2026-12-16T15:31:16Z",
-      "pushed_at": "2026-12-16T16:47:04Z"
-    },
-    "cluster_id": "0626cf7653885e12",
-    "merged_sources": [
-      "GitHub"
-    ],
-    "merged_urls": [
-      "https://github.com/0xPlaygrounds/rig"
-    ],
-    "experiment": {
-      "can_test_free": true,
-      "confidence": "medium",
-      "options": [
-        {
-          "name": "GitHub repo (code + setup)",
-          "type": "github_repo",
-          "url": "https://github.com/0xPlaygrounds/rig",
-          "status": "available"
-        }
-      ],
-      "hardware": {
-        "label": "estimated",
-        "cpu": "POSSIBLE",
-        "ram8": "POSSIBLE",
-        "vram8": "POSSIBLE",
-        "vram16": "EASY",
-        "cloud_demo": "POSSIBLE",
-        "params_b": null
-      },
-      "note": ""
-    },
-    "importance_score": 51,
-    "importance_reasons": [
-      "Published in last 24h",
-      "9,472 GitHub stars",
-      "Open-source",
-      "Free demo available"
-    ],
-    "importance_level": "NORMAL",
-    "trend_score": 50,
-    "trend_status": "RISING",
-    "trend_basis": "history-compared",
-    "ai": {
-      "summary_en": "0xPlaygrounds/rig (MODEL) via GitHub. ⚙️🦀 Build modular and scalable LLM Applications in Rust",
-      "summary_ar": "رصد رادار الذكاء الاصطناعي: 0xPlaygrounds/rig عبر GitHub. يمكن تجربته: GitHub repo (code + setup)",
-      "what": "0xPlaygrounds/rig — reported by GitHub.",
-      "why": "Categorized as MODEL with importance 51/100: Published in last 24h; 9,472 GitHub stars; Open-source",
-      "whats_new": "⚙️🦀 Build modular and scalable LLM Applications in Rust",
-      "who": "AI builders, students, and content creators following open AI releases.",
-      "can_test": "GitHub repo (code + setup)",
-      "content_score": 57,
-      "content_formats": [
-        "LIVE TEST",
-        "TUTORIAL",
-        "SHORT",
-        "COMPARISON"
-      ],
-      "video_titles": [
-        "I tested 0xPlaygrounds/rig so you don't have to",
-        "0xPlaygrounds/rig explained in 10 minutes",
-        "Is 0xPlaygrounds/rig actually good? Honest test"
-      ],
-      "video_angles": [
-        "Potentially useful content angle: live first-test + honest verdict.",
-        "Potentially useful content angle: beginner-friendly setup walkthrough."
-      ],
-      "experiment_ideas": [
-        "Try the free option (GitHub repo (code + setup)) and record what breaks.",
-        "Compare against one well-known baseline on the same prompt."
-      ],
-      "creator_opportunity_score": 77,
-      "content_angle": "Hands-on look at 0xPlaygrounds/rig: what it does, who it helps, and whether the free option works.",
-      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
-      "experiment_angle": "Run the free option (GitHub repo (code + setup)) on 3 fixed prompts and score the outputs.",
-      "tutorial_angle": "Beginner setup guide: from zero to first working result with 0xPlaygrounds/rig.",
-      "comparison_angle": "0xPlaygrounds/rig vs the best-known alternative on the same task, same prompts.",
-      "ai_model": "deterministic-skipped"
-    }
-  },
-  {
-    "id": "f6cff2b00abaaf75",
-    "title": "Moody Vivid Mix - Moss Image （免费下载 Free Download） [Checkpoint/MOSS Image]",
-    "url": "https://civitai.com/models/3014653",
-    "source": "Civitai",
-    "source_type": "civitai",
-    "published_at": "2026-12-16T18:08:50.427Z",
-    "discovered_at": "2026-12-16T18:29:22+00:00",
-    "category": "MODEL",
-    "subcategories": [
-      "IMAGE",
-      "OPEN_SOURCE"
-    ],
-    "description": "<div data-type=\"blurb\" data-id=\"94\"><p><strong>Drop in my </strong><a target=\"_blank\" rel=\"ugc\" href=\"https://discord.gg/kF7mPKFtRt\"><strong>Discord</strong></a><strong> or </strong><a target=\"_blank\" rel=\"ugc\" href=\"https://t.me/+8NsAFHBG2tRhZTZh\"><strong>Telegram</strong></a><strong> group (</strong><a target=\"_blank\" rel=\"ugc\" href=\"https://t.me/+VQViPB_YlH5jMzgx\"><strong>TG Back up Group</strong></a><strong>) for chats, questions, feedbacks. 欢迎加入</strong><a target=\"_blank\" rel=\"ugc\" href=\"https://discord.gg/kF7mPKFtRt\"><strong>Discord </strong></a><strong>或者 </strong><a target=\"_blank\" rel=\"ugc\" href=\"https://t.me/+8NsAFHBG2tRhZTZh\"><strong>TG</strong></a><strong> 新群组 (</strong><a target=\"_blank\" rel=\"ugc\" href=\"https://t.me/+VQViPB_YlH5jMzgx\"><strong>TG 备用组</strong></a><strong>）。</strong></p><p><span style=\"color:rgb(255, 255, 255)\">RH体验地址（邀请码Invite Code: cptpovgo）：</span><a target=\"_blank\" rel=\"ugc\" href=\"https://www.runninghub.ai/user-center/1993809672580788226?inviteCode=cptpov",
-    "author": "catlover1937",
-    "tags": [
-      "Checkpoint",
-      "MOSS Image",
-      "image",
-      "civitai",
-      "base model"
-    ],
-    "raw_data": {
-      "model_id": 3014653,
-      "downloads": 5896,
-      "likes": 361,
-      "comments": 12,
-      "model_type": "Checkpoint"
-    },
-    "cluster_id": "f6cff2b00abaaf75",
-    "merged_sources": [
-      "Civitai"
-    ],
-    "merged_urls": [
-      "https://civitai.com/models/3014653"
-    ],
-    "experiment": {
-      "can_test_free": false,
-      "confidence": "low",
-      "options": [],
-      "hardware": {
-        "label": "estimated",
-        "cpu": "POSSIBLE",
-        "ram8": "POSSIBLE",
-        "vram8": "POSSIBLE",
-        "vram16": "EASY",
-        "cloud_demo": "POSSIBLE",
-        "params_b": null
-      },
-      "note": "No verifiable free testing link found."
-    },
-    "importance_score": 38,
-    "importance_reasons": [
-      "Published in last 24h",
-      "Open-source"
-    ],
-    "importance_level": "LOW",
-    "trend_score": 40,
-    "trend_status": "RISING",
-    "trend_basis": "single-run-signal",
-    "ai": {
-      "summary_en": "Moody Vivid Mix - Moss Image （免费下载 Free Download） [Checkpoint/MOSS Image] (MODEL) via Civitai. <div data-type=\"blurb\" data-id=\"94\"><p><strong>Drop in my </strong><a target=\"_blank\" rel=\"ugc\" href=\"https://discord.gg/kF7mPKFtRt\"><strong>Discord</strong></a><strong> or </strong><a target=\"_blank\" rel=\"ugc\" href=\"htt",
-      "summary_ar": "رصد رادار الذكاء الاصطناعي: Moody Vivid Mix - Moss Image （免费下载 Free Download） [Checkpoint/MOSS Image] عبر Civitai. لا يوجد رابط تجربة مجاني مؤكد بعد.",
-      "what": "Moody Vivid Mix - Moss Image （免费下载 Free Download） [Checkpoint/MOSS Image] — reported by Civitai.",
-      "why": "Categorized as MODEL with importance 38/100: Published in last 24h; Open-source",
-      "whats_new": "<div data-type=\"blurb\" data-id=\"94\"><p><strong>Drop in my </strong><a target=\"_blank\" rel=\"ugc\" href=\"https://discord.gg/kF7mPKFtRt\"><strong>Discord</strong></a><strong> or </strong><a target=\"_blank\" rel=\"ugc\" href=\"https://t.me/+8NsAFHBG2tRhZTZh\"><strong>Telegram</strong></a><strong> group (</stro",
-      "who": "AI builders, students, and content creators following open AI releases.",
-      "can_test": "no verified free demo found yet",
-      "content_score": 38,
-      "content_formats": [
-        "COMPARISON",
-        "EXPERIMENT",
-        "NEWS"
-      ],
-      "video_titles": [
-        "I tested Moody Vivid Mix - Moss Image （免费下载 Free Download） [Checkpoint/MOSS Image] so you don't have to",
-        "Moody Vivid Mix - Moss Image （免费下载 Free Download） [Checkpoint/MOSS Image] explained in 10 minutes",
-        "Is Moody Vivid Mix - Moss Image （免费下载 Free Download） [Checkpoint/MOSS Image] actually good? Honest test"
-      ],
-      "video_angles": [
-        "Potentially useful content angle: live first-test + honest verdict.",
-        "Potentially useful content angle: beginner-friendly setup walkthrough."
-      ],
-      "experiment_ideas": [
-        "Try the free option (no verified free demo found yet) and record what breaks.",
-        "Compare against one well-known baseline on the same prompt."
-      ],
-      "creator_opportunity_score": 62,
-      "content_angle": "Hands-on look at Moody Vivid Mix - Moss Image （免费下载 Free Download） [Checkpoint/MOSS Image]: what it does, who it helps, and whether the free option works.",
-      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
-      "experiment_angle": "Run the free option (no verified free demo found yet) on 3 fixed prompts and score the outputs.",
-      "tutorial_angle": "Beginner setup guide: from zero to first working result with Moody Vivid Mix - Moss Image （免费下载 Free Download） [Checkpoint/MOSS Image].",
-      "comparison_angle": "Moody Vivid Mix - Moss Image （免费下载 Free Download） [Checkpoint/MOSS Image] vs the best-known alternative on the same task, same prompts.",
-      "ai_model": "deterministic-fallback"
-    }
-  },
-  {
-    "id": "38e3e0f810233770",
-    "title": "Anima Custom [Checkpoint/Anima]",
-    "url": "https://civitai.com/models/2884908",
-    "source": "Civitai",
-    "source_type": "civitai",
-    "published_at": "2026-12-16T17:31:51.059Z",
-    "discovered_at": "2026-12-16T18:29:22+00:00",
-    "category": "MODEL",
-    "subcategories": [
-      "IMAGE",
-      "OPEN_SOURCE"
-    ],
-    "description": "<p>Well, after a long time I'm back with a new model, this time it's a merged Anima checkpoint. Let me know what you think.</p><p>The configurations I recommend for the model are the following:</p><p>cfg scale: 4.5</p><p>steps: 24-30</p><p>sampler: euler a</p><p></p><p>If you liked my work, you can buy me a <a target=\"_blank\" rel=\"ugc\" href=\"https://ko-fi.com/danielgs20019\">ko-fi</a> </p><p></p><p><a rel=\"ugc\" href=\"https://ko-fi.com/danielgs20019\"><img src=\"https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/f1329c57-b976-4010-88e1-11969481a530/original=true/f1329c57-b976-4010-88e1-11969481a530.jpeg\" /></a></p><p></p><p>but if you don't want to, no problem, just sharing the model with your friends helps me a lot.</p><p></p><p></p>",
-    "author": "daniel20019",
-    "tags": [
-      "Checkpoint",
-      "Anima",
-      "image",
-      "civitai",
-      "base model"
-    ],
-    "raw_data": {
-      "model_id": 2884908,
-      "downloads": 3124,
-      "likes": 226,
-      "comments": 6,
-      "model_type": "Checkpoint"
-    },
-    "cluster_id": "38e3e0f810233770",
-    "merged_sources": [
-      "Civitai"
-    ],
-    "merged_urls": [
-      "https://civitai.com/models/2884908"
-    ],
-    "experiment": {
-      "can_test_free": false,
-      "confidence": "low",
-      "options": [],
-      "hardware": {
-        "label": "estimated",
-        "cpu": "POSSIBLE",
-        "ram8": "POSSIBLE",
-        "vram8": "POSSIBLE",
-        "vram16": "EASY",
-        "cloud_demo": "POSSIBLE",
-        "params_b": null
-      },
-      "note": "No verifiable free testing link found."
-    },
-    "importance_score": 35,
-    "importance_reasons": [
-      "Published in last 24h",
-      "Open-source"
-    ],
-    "importance_level": "LOW",
-    "trend_score": 40,
-    "trend_status": "RISING",
-    "trend_basis": "single-run-signal",
-    "ai": {
-      "summary_en": "Anima Custom [Checkpoint/Anima] (MODEL) via Civitai. <p>Well, after a long time I'm back with a new model, this time it's a merged Anima checkpoint. Let me know what you think.</p><p>The configurations I recommend for the model are the following:</p><p>cfg scale: 4.5</p><p",
-      "summary_ar": "رصد رادار الذكاء الاصطناعي: Anima Custom [Checkpoint/Anima] عبر Civitai. لا يوجد رابط تجربة مجاني مؤكد بعد.",
-      "what": "Anima Custom [Checkpoint/Anima] — reported by Civitai.",
-      "why": "Categorized as MODEL with importance 35/100: Published in last 24h; Open-source",
-      "whats_new": "<p>Well, after a long time I'm back with a new model, this time it's a merged Anima checkpoint. Let me know what you think.</p><p>The configurations I recommend for the model are the following:</p><p>cfg scale: 4.5</p><p>steps: 24-30</p><p>sampler: euler a</p><p></p><p>If you liked my work, you can ",
-      "who": "AI builders, students, and content creators following open AI releases.",
-      "can_test": "no verified free demo found yet",
-      "content_score": 35,
-      "content_formats": [
-        "COMPARISON",
-        "EXPERIMENT",
-        "NEWS"
-      ],
-      "video_titles": [
-        "I tested Anima Custom [Checkpoint/Anima] so you don't have to",
-        "Anima Custom [Checkpoint/Anima] explained in 10 minutes",
-        "Is Anima Custom [Checkpoint/Anima] actually good? Honest test"
-      ],
-      "video_angles": [
-        "Potentially useful content angle: live first-test + honest verdict.",
-        "Potentially useful content angle: beginner-friendly setup walkthrough."
-      ],
-      "experiment_ideas": [
-        "Try the free option (no verified free demo found yet) and record what breaks.",
-        "Compare against one well-known baseline on the same prompt."
-      ],
-      "creator_opportunity_score": 62,
-      "content_angle": "Hands-on look at Anima Custom [Checkpoint/Anima]: what it does, who it helps, and whether the free option works.",
-      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
-      "experiment_angle": "Run the free option (no verified free demo found yet) on 3 fixed prompts and score the outputs.",
-      "tutorial_angle": "Beginner setup guide: from zero to first working result with Anima Custom [Checkpoint/Anima].",
-      "comparison_angle": "Anima Custom [Checkpoint/Anima] vs the best-known alternative on the same task, same prompts.",
-      "ai_model": "deterministic-fallback"
-    }
-  },
-  {
-    "id": "0cd3206c6eb91fe9",
-    "title": "Xylolabs/DeepSeek-V4.1-Flash-1214-Sushi-STQ-2.7bpw",
-    "url": "https://huggingface.co/Xylolabs/DeepSeek-V4.1-Flash-1214-Sushi-STQ-2.7bpw",
-    "source": "Hugging Face",
-    "source_type": "huggingface",
-    "published_at": "2026-12-16T18:27:54.000Z",
-    "discovered_at": "2026-12-16T18:29:22+00:00",
-    "category": "MODEL",
-    "subcategories": [],
-    "description": "Tags: trellis, safetensors, deepseek_v41, deepseek, sushi",
-    "author": "Xylolabs",
-    "tags": [
-      "trellis",
-      "safetensors",
-      "deepseek_v41",
-      "deepseek",
-      "sushi",
-      "stq",
-      "apple-silicon",
-      "quantized",
-      "xylolabs",
-      "image-text-to-text"
-    ],
-    "raw_data": {
-      "model_id": "Xylolabs/DeepSeek-V4.1-Flash-1214-Sushi-STQ-2.7bpw",
-      "likes": 0,
-      "downloads": 1797,
-      "pipeline_tag": "image-text-to-text",
-      "library": "trellis",
-      "last_modified": "2026-12-16T18:27:54.000Z",
-      "gated": false
-    },
-    "cluster_id": "0cd3206c6eb91fe9",
-    "merged_sources": [
-      "Hugging Face"
-    ],
-    "merged_urls": [
-      "https://huggingface.co/Xylolabs/DeepSeek-V4.1-Flash-1214-Sushi-STQ-2.7bpw"
-    ],
-    "experiment": {
-      "can_test_free": true,
-      "confidence": "medium",
-      "options": [
-        {
-          "name": "Hugging Face model page",
-          "type": "huggingface_model",
-          "url": "https://huggingface.co/Xylolabs/DeepSeek-V4.1-Flash-1214-Sushi-STQ-2.7bpw",
-          "status": "available"
-        }
-      ],
-      "hardware": {
-        "label": "estimated",
-        "cpu": "POSSIBLE",
-        "ram8": "POSSIBLE",
-        "vram8": "POSSIBLE",
-        "vram16": "EASY",
-        "cloud_demo": "POSSIBLE",
-        "params_b": null
-      },
-      "note": ""
-    },
-    "importance_score": 33,
-    "importance_reasons": [
-      "Published in last 24h",
-      "Free demo available"
-    ],
-    "importance_level": "LOW",
-    "trend_score": 40,
-    "trend_status": "RISING",
-    "trend_basis": "single-run-signal",
-    "ai": {
-      "summary_en": "Xylolabs/DeepSeek-V4.1-Flash-1214-Sushi-STQ-2.7bpw (MODEL) via Hugging Face. Tags: trellis, safetensors, deepseek_v41, deepseek, sushi",
-      "summary_ar": "رصد رادار الذكاء الاصطناعي: Xylolabs/DeepSeek-V4.1-Flash-1214-Sushi-STQ-2.7bpw عبر Hugging Face. يمكن تجربته: Hugging Face model page",
-      "what": "Xylolabs/DeepSeek-V4.1-Flash-1214-Sushi-STQ-2.7bpw — reported by Hugging Face.",
-      "why": "Categorized as MODEL with importance 33/100: Published in last 24h; Free demo available",
-      "whats_new": "Tags: trellis, safetensors, deepseek_v41, deepseek, sushi",
-      "who": "AI builders, students, and content creators following open AI releases.",
-      "can_test": "Hugging Face model page",
-      "content_score": 39,
-      "content_formats": [
-        "LIVE TEST",
-        "TUTORIAL",
-        "SHORT",
-        "COMPARISON"
-      ],
-      "video_titles": [
-        "I tested Xylolabs/DeepSeek-V4.1-Flash-1214-Sushi-STQ-2.7bpw so you don't have to",
-        "Xylolabs/DeepSeek-V4.1-Flash-1214-Sushi-STQ-2.7bpw explained in 10 minutes",
-        "Is Xylolabs/DeepSeek-V4.1-Flash-1214-Sushi-STQ-2.7bpw actually good? Honest test"
-      ],
-      "video_angles": [
-        "Potentially useful content angle: live first-test + honest verdict.",
-        "Potentially useful content angle: beginner-friendly setup walkthrough."
-      ],
-      "experiment_ideas": [
-        "Try the free option (Hugging Face model page) and record what breaks.",
-        "Compare against one well-known baseline on the same prompt."
-      ],
-      "creator_opportunity_score": 77,
-      "content_angle": "Hands-on look at Xylolabs/DeepSeek-V4.1-Flash-1214-Sushi-STQ-2.7bpw: what it does, who it helps, and whether the free option works.",
-      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
-      "experiment_angle": "Run the free option (Hugging Face model page) on 3 fixed prompts and score the outputs.",
-      "tutorial_angle": "Beginner setup guide: from zero to first working result with Xylolabs/DeepSeek-V4.1-Flash-1214-Sushi-STQ-2.7bpw.",
-      "comparison_angle": "Xylolabs/DeepSeek-V4.1-Flash-1214-Sushi-STQ-2.7bpw vs the best-known alternative on the same task, same prompts.",
-      "ai_model": "deterministic-fallback"
-    }
-  },
-  {
-    "id": "9f802ad5589e9f66",
-    "title": "QwenKiller [Checkpoint/Krea 2]",
-    "url": "https://civitai.com/models/2996992",
-    "source": "Civitai",
-    "source_type": "civitai",
-    "published_at": "2026-12-16T17:39:03.511Z",
-    "discovered_at": "2026-12-16T18:29:22+00:00",
-    "category": "MODEL",
-    "subcategories": [
-      "IMAGE",
-      "OPEN_SOURCE"
-    ],
-    "description": "<p>Krea2 checkpoint - merged needs intermediate prompts at least. </p>",
-    "author": "8stepmafia",
-    "tags": [
-      "Checkpoint",
-      "Krea 2",
-      "image",
-      "civitai",
-      "base model"
-    ],
-    "raw_data": {
-      "model_id": 2996992,
-      "downloads": 11,
-      "likes": 22,
-      "comments": 0,
-      "model_type": "Checkpoint"
-    },
-    "cluster_id": "9f802ad5589e9f66",
-    "merged_sources": [
-      "Civitai"
-    ],
-    "merged_urls": [
-      "https://civitai.com/models/2996992"
-    ],
-    "experiment": {
-      "can_test_free": false,
-      "confidence": "low",
-      "options": [],
-      "hardware": {
-        "label": "estimated",
-        "cpu": "POSSIBLE",
-        "ram8": "POSSIBLE",
-        "vram8": "POSSIBLE",
-        "vram16": "EASY",
-        "cloud_demo": "POSSIBLE",
-        "params_b": null
-      },
-      "note": "No verifiable free testing link found."
-    },
-    "importance_score": 30,
-    "importance_reasons": [
-      "Published in last 24h",
-      "Open-source"
-    ],
-    "importance_level": "LOW",
-    "trend_score": 40,
-    "trend_status": "RISING",
-    "trend_basis": "single-run-signal",
-    "ai": {
-      "summary_en": "QwenKiller [Checkpoint/Krea 2] (MODEL) via Civitai. <p>Krea2 checkpoint - merged needs intermediate prompts at least. </p>",
-      "summary_ar": "رصد رادار الذكاء الاصطناعي: QwenKiller [Checkpoint/Krea 2] عبر Civitai. لا يوجد رابط تجربة مجاني مؤكد بعد.",
-      "what": "QwenKiller [Checkpoint/Krea 2] — reported by Civitai.",
-      "why": "Categorized as MODEL with importance 30/100: Published in last 24h; Open-source",
-      "whats_new": "<p>Krea2 checkpoint - merged needs intermediate prompts at least. </p>",
-      "who": "AI builders, students, and content creators following open AI releases.",
-      "can_test": "no verified free demo found yet",
-      "content_score": 30,
-      "content_formats": [
-        "COMPARISON",
-        "EXPERIMENT",
-        "NEWS"
-      ],
-      "video_titles": [
-        "I tested QwenKiller [Checkpoint/Krea 2] so you don't have to",
-        "QwenKiller [Checkpoint/Krea 2] explained in 10 minutes",
-        "Is QwenKiller [Checkpoint/Krea 2] actually good? Honest test"
-      ],
-      "video_angles": [
-        "Potentially useful content angle: live first-test + honest verdict.",
-        "Potentially useful content angle: beginner-friendly setup walkthrough."
-      ],
-      "experiment_ideas": [
-        "Try the free option (no verified free demo found yet) and record what breaks.",
-        "Compare against one well-known baseline on the same prompt."
-      ],
-      "creator_opportunity_score": 62,
-      "content_angle": "Hands-on look at QwenKiller [Checkpoint/Krea 2]: what it does, who it helps, and whether the free option works.",
-      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
-      "experiment_angle": "Run the free option (no verified free demo found yet) on 3 fixed prompts and score the outputs.",
-      "tutorial_angle": "Beginner setup guide: from zero to first working result with QwenKiller [Checkpoint/Krea 2].",
-      "comparison_angle": "QwenKiller [Checkpoint/Krea 2] vs the best-known alternative on the same task, same prompts.",
-      "ai_model": "deterministic-fallback"
-    }
-  },
-  {
-    "id": "f100df643f850ca6",
-    "title": "50 Shades of Gray [Checkpoint/Anima]",
-    "url": "https://civitai.com/models/1675114",
-    "source": "Civitai",
-    "source_type": "civitai",
-    "published_at": "2026-12-16T17:13:07.527Z",
-    "discovered_at": "2026-12-16T18:29:22+00:00",
-    "category": "MODEL",
-    "subcategories": [
-      "IMAGE",
-      "OPEN_SOURCE"
-    ],
-    "description": "<p><span class=\"flex justify-center gap-0\"><span class=\"min-w-0\"><a target=\"_blank\" rel=\"ugc\" href=\"https://ko-fi.com/s/21ad9565aa\"><img src=\"https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e27d86dc-dd50-4d6f-90c6-3a9c158e8141/original=true/e27d86dc-dd50-4d6f-90c6-3a9c158e8141.jpeg\" alt=\"Download on Ko-fi\" width=\"350\" /></a></span><span class=\"min-w-0\"><a target=\"_blank\" rel=\"ugc\" href=\"https://ko-fi.com/aixfunestudio/tiers\"><img src=\"https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/027bf247-c9f5-407c-a90b-5160622c9193/original=true/027bf247-c9f5-407c-a90b-5160622c9193.jpeg\" alt=\"Subscribe on Ko-fi\" width=\"350\" /></a></span></span><span class=\"flex justify-center\"><span class=\"min-w-0\"><a target=\"_blank\" rel=\"ugc\" href=\"https://ko-fi.com/aixfunestudio/tiers\"><img src=\"https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/b6abab35-b882-43df-8d9c-41222625301c/original=true/b6abab35-b882-43df-8d9c-41222625301c.jpeg\" alt=\"View Ko-fi subscription tiers\" width=\"700\" /></a></span></span></p>\n\n<p>",
-    "author": "alexds9",
-    "tags": [
-      "Checkpoint",
-      "Anima",
-      "image",
-      "civitai",
-      "base model",
-      "comic book style",
-      "dramatic lighting",
-      "stylized portrait",
-      "clean line art",
-      "glossy texture"
-    ],
-    "raw_data": {
-      "model_id": 1675114,
-      "downloads": 166,
-      "likes": 41,
-      "comments": 0,
-      "model_type": "Checkpoint"
-    },
-    "cluster_id": "f100df643f850ca6",
-    "merged_sources": [
-      "Civitai"
-    ],
-    "merged_urls": [
-      "https://civitai.com/models/1675114"
-    ],
-    "experiment": {
-      "can_test_free": false,
-      "confidence": "low",
-      "options": [],
-      "hardware": {
-        "label": "estimated",
-        "cpu": "NOT PRACTICAL",
-        "ram8": "NOT PRACTICAL",
-        "vram8": "NOT PRACTICAL",
-        "vram16": "DIFFICULT",
-        "cloud_demo": "POSSIBLE",
-        "params_b": 90.0
-      },
-      "note": "No verifiable free testing link found."
-    },
-    "importance_score": 30,
-    "importance_reasons": [
-      "Published in last 24h",
-      "Open-source"
-    ],
-    "importance_level": "LOW",
-    "trend_score": 40,
-    "trend_status": "RISING",
-    "trend_basis": "single-run-signal",
-    "ai": {
-      "summary_en": "50 Shades of Gray [Checkpoint/Anima] (MODEL) via Civitai. <p><span class=\"flex justify-center gap-0\"><span class=\"min-w-0\"><a target=\"_blank\" rel=\"ugc\" href=\"https://ko-fi.com/s/21ad9565aa\"><img src=\"https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e27d86dc-dd50-4d6f-90c6-3a9c1",
-      "summary_ar": "رصد رادار الذكاء الاصطناعي: 50 Shades of Gray [Checkpoint/Anima] عبر Civitai. لا يوجد رابط تجربة مجاني مؤكد بعد.",
-      "what": "50 Shades of Gray [Checkpoint/Anima] — reported by Civitai.",
-      "why": "Categorized as MODEL with importance 30/100: Published in last 24h; Open-source",
-      "whats_new": "<p><span class=\"flex justify-center gap-0\"><span class=\"min-w-0\"><a target=\"_blank\" rel=\"ugc\" href=\"https://ko-fi.com/s/21ad9565aa\"><img src=\"https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e27d86dc-dd50-4d6f-90c6-3a9c158e8141/original=true/e27d86dc-dd50-4d6f-90c6-3a9c158e8141.jpeg\" alt=\"Download o",
-      "who": "AI builders, students, and content creators following open AI releases.",
-      "can_test": "no verified free demo found yet",
-      "content_score": 30,
-      "content_formats": [
-        "COMPARISON",
-        "EXPERIMENT",
-        "NEWS"
-      ],
-      "video_titles": [
-        "I tested 50 Shades of Gray [Checkpoint/Anima] so you don't have to",
-        "50 Shades of Gray [Checkpoint/Anima] explained in 10 minutes",
-        "Is 50 Shades of Gray [Checkpoint/Anima] actually good? Honest test"
-      ],
-      "video_angles": [
-        "Potentially useful content angle: live first-test + honest verdict.",
-        "Potentially useful content angle: beginner-friendly setup walkthrough."
-      ],
-      "experiment_ideas": [
-        "Try the free option (no verified free demo found yet) and record what breaks.",
-        "Compare against one well-known baseline on the same prompt."
-      ],
-      "creator_opportunity_score": 62,
-      "content_angle": "Hands-on look at 50 Shades of Gray [Checkpoint/Anima]: what it does, who it helps, and whether the free option works.",
-      "target_audience": "AI-curious builders, students, and practitioners following open AI releases.",
-      "experiment_angle": "Run the free option (no verified free demo found yet) on 3 fixed prompts and score the outputs.",
-      "tutorial_angle": "Beginner setup guide: from zero to first working result with 50 Shades of Gray [Checkpoint/Anima].",
-      "comparison_angle": "50 Shades of Gray [Checkpoint/Anima] vs the best-known alternative on the same task, same prompts.",
       "ai_model": "deterministic-fallback"
     }
   }
