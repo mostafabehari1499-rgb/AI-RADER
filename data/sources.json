@@ -1,12 +1,12 @@
 {
   "reddit": "disabled",
   "openrouter": "ok",
+  "youtube": "ok",
   "huggingface": "ok",
   "civitai": "ok",
-  "youtube": "Example AI Channel: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCbfYPyITQ-7l4upoX8nvctg",
   "rss": "ok",
-  "official_blogs": "ok",
+  "official_blogs": "DeepMind — press: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Google%20DeepMind&hl=en-US&gl=US&ceid=US:en",
   "arxiv": "ok",
   "hackernews": "ok",
-  "github": "ok"
+  "github": "rate-limited"
 }
